@@ -93,7 +93,35 @@ def installed():
         p=subprocess.run(['dpkg-query','-W','-f=${Package}\t${Status}\t${Version}\n','axion-*'],capture_output=True,text=True,timeout=10)
         return {parts[0]:parts[2] for line in p.stdout.splitlines() if len(parts:=line.split('\t'))==3 and parts[1]=='install ok installed'}
     except (OSError,subprocess.SubprocessError):return {}
-def collect(contracts,registry,samples,interval):
+def observer_health(packages,contracts,profile_dir=BASE.parent/'observers',budget=45):
+    """Use installed, reviewed profiles only. Record availability, never raw values."""
+    import sys
+    sys.path.insert(0,str(BASE.parent))
+    try:
+        from observer import observe
+    except ImportError:
+        from compat.observer import observe # repository unit tests only
+    cache={};results={};deadline=time.monotonic()+budget
+    for a in contracts:
+        package=a.get('package')
+        if a.get('scope')!='native-observer' or not package or package not in packages:continue
+        status={'status':'pending','package_checks':{},'service_checks':{},'probe_checks':{}}
+        results[package]=status
+        if time.monotonic()>=deadline:
+            status['status']='budget-exhausted';continue
+        try:
+            if not re.fullmatch(r'axion-luci-(?:app|proto|theme)-[a-z0-9+.-]+-observer',package):raise ValueError('Invalid package name')
+            profile=json.loads((profile_dir/(package+'.json')).read_text())
+            observed=observe(profile,cache=cache,deadline=deadline)
+            status['package_checks']={name:value.startswith('install ok installed ') for name,value in observed['packages'].items()}
+            status['service_checks']={name:None if value is None else {k:value.get(k) for k in ('LoadState','ActiveState','SubState')} for name,value in observed['services'].items()}
+            status['probe_checks']={key:('unavailable' if value is None else 'readable') for key,value in observed['observations'].items()}
+            status['status']='read-only-exercised'
+        except TimeoutError:status['status']='budget-exhausted'
+        except (OSError,ValueError,TypeError,KeyError,AttributeError):status['status']='profile-error'
+    return results
+
+def collect(contracts,registry,samples,interval,quick=False):
     k=Kernel(release());drivers={key:k.capability(key,value) for key,value in registry.items()}
     for a in contracts:
         for key in a['required_capabilities']:
@@ -102,23 +130,25 @@ def collect(contracts,registry,samples,interval):
     history=[sample()]
     for _ in range(samples-1):
         time.sleep(interval);history.append(sample())
+    observer_checks={} if quick else observer_health(packages,contracts)
     applications=[]
     for a in contracts:
         caps={key:drivers[key]['status'] for key in a['required_capabilities']}
         applications.append(dict(name=a['name'],scope=a['scope'],package=a['package'],installed_version=packages.get(a['package']),
             driver_candidates=caps,drivers_ready=all(v=='available-evidence' for v in caps.values()) if caps else None,
-            full_port_certified=False,read_write_control='requires individual functional test'))
-    return dict(schema=1,generated_utc=datetime.now(timezone.utc).isoformat(),board=board(),driver_candidates=drivers,
+            full_port_certified=False,observer_test=observer_checks.get(a['package']),read_write_control='requires individual functional test'))
+    return dict(schema=2,observer_tests={'mode':'skipped' if quick else 'bounded cached native observations','exercised':sum(x['status']=='read-only-exercised' for x in observer_checks.values()),'pending':sum(x['status']!='read-only-exercised' for x in observer_checks.values())},generated_utc=datetime.now(timezone.utc).isoformat(),board=board(),driver_candidates=drivers,
         live_samples=history,packages=packages,applications=applications,certification='none; local read-only preflight')
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--stdout',action='store_true',help='Print redacted JSON without persisting it')
     parser.add_argument('--samples',type=int,choices=range(2,6),default=2)
     parser.add_argument('--interval',type=int,choices=range(1,11),default=1)
+    parser.add_argument('--quick',action='store_true',help='Skip per-application observer probes')
     args=parser.parse_args()
     contracts=json.loads((BASE/'contracts.json').read_text())
     registry=json.loads((BASE/'kernel-capabilities.json').read_text())
-    data=json.dumps(collect(contracts,registry,args.samples,args.interval),indent=2)+'\n'
+    data=json.dumps(collect(contracts,registry,args.samples,args.interval,args.quick),indent=2)+'\n'
     if args.stdout:print(data,end='');return
     if os.geteuid()!=0:parser.error('Run with sudo to update the protected local report, or use --stdout.')
     DEST.mkdir(mode=0o700,parents=True,exist_ok=True)

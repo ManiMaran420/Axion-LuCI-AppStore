@@ -130,7 +130,7 @@ def main():
         LIB+'hardware.py':Path('compat/hardware.py').read_text(),LIB+'drivers.json':Path('manifests/drivers.json').read_text(),
         **{'usr/lib/systemd/system/'+p.name:p.read_text() for p in Path('compat').glob('axion-driver-check.*')}},'python3, util-linux')
     build('axion-appstore',{LIB+'catalog.json':catalog,LIB+'apps.json':json.dumps(apps,ensure_ascii=False),LIB+'recommended.json':plan,LIB+'categories.webp':Path('appstore/assets/categories.webp').read_bytes(),LIB+'index.html':Path('appstore/index.html').read_text(),
-        'usr/bin/axion-appstore':Path('appstore/server.py').read_text(),
+        'usr/bin/axion-appstore':Path('appstore/server.py').read_text(),LIB+'apt_sources.py':Path('appstore/apt_sources.py').read_text(),
         PREFIX+'luci/menu.d/axion-store.json':Path('appstore/menu.json').read_text(),
         PREFIX+'ucode/luci/template/axion-store.ut':Path('appstore/view.ut').read_text()},'axion-compat, apt, dpkg')
     build('axion-actf',{LIB+'actf/contracts.json':contract_json,

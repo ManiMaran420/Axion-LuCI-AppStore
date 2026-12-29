@@ -13,7 +13,8 @@ def run(*args):
         return p.stdout[:32768].decode(errors='replace').strip()
     except (OSError,subprocess.SubprocessError):return None
 def read(p):
-    try:return Path(p).read_text()[:4096].strip()
+    try:
+        with Path(p).open(errors='replace') as stream:return stream.read(4096).strip()
     except OSError:return None
 def parse_json(value):
     try:return json.loads(value or 'null')
@@ -58,6 +59,13 @@ def command(*args):return lambda:run(*args)
 PROBES={
  'modem':modems,'links':links,'traffic':traffic,'storage':storage,'load':load,'thermal':thermal,'usbdrivers':usbdrivers,
  'wifi':wifi,'os':os_info,'cpufreq':cpufreq,
+ 'wired':command('/usr/bin/nmcli','-t','-f','DEVICE,TYPE,STATE','device','status'),
+ 'neighbors':command('/usr/sbin/ip','neigh','show'),
+ 'xfrm':lambda:read('/proc/net/xfrm_stat'), # counters only, never ip xfrm state (keys)
+ 'leds':lambda:values(Path('/sys/class/leds').glob('*'),['brightness','max_brightness','trigger']),
+ 'audio':lambda:read('/proc/asound/cards'),
+ 'printer':lambda:[p.name for p in Path('/sys/class/usbmisc').glob('lp*')],
+ 'video':lambda:[p.name for p in Path('/sys/class/video4linux').glob('video*')],
  'routes':command('/usr/sbin/ip','route','show'),
  'rules':command('/usr/sbin/ip','rule','show'),
  'ipv6':command('/usr/sbin/ip','-6','route','show'),
@@ -70,18 +78,27 @@ PROBES={
  'vnstat':command('/usr/bin/vnstat','--json','s'),
  'serial':lambda:[p.name for p in Path('/dev').glob('ttyUSB*')]+[p.name for p in Path('/dev').glob('ttyACM*')]
 }
-def observe(profile):
+def observe(profile,cache=None,deadline=None):
     packages=profile['packages'];units=profile['units'];probes=profile['probes']
     if not all(VALID.fullmatch(x) for x in packages) or not all(UNIT.fullmatch(x) for x in units) or not all(x in PROBES for x in probes):
         raise ValueError('Unapproved observation profile')
+    import time
+    cache={} if cache is None else cache
+    def once(kind,key,fn):
+        ck=(kind,key)
+        if ck not in cache:
+            if deadline is not None and time.monotonic()>=deadline:raise TimeoutError('Observer budget exhausted')
+            cache[ck]=fn()
+        return cache[ck]
     result={'scope':'Native read-only observer. No upstream configuration features or hardware certification.','packages':{},'services':{},'observations':{}}
     for p in packages:
-        raw=run('/usr/bin/dpkg-query','-W','-f=${Status} ${Version}',p)
+        raw=once('package',p,lambda:run('/usr/bin/dpkg-query','-W','-f=${Status} ${Version}',p))
         result['packages'][p]=raw if raw and raw.startswith('install ok installed ') else 'not installed'
     for u in units:
-        raw=run('/usr/bin/systemctl','show','--no-pager','--property=LoadState,ActiveState,SubState',u)
+        raw=once('unit',u,lambda:run('/usr/bin/systemctl','show','--no-pager','--property=LoadState,ActiveState,SubState',u))
         result['services'][u]=dict(x.split('=',1) for x in raw.splitlines() if '=' in x) if raw else None
     for p in probes:
-        try:result['observations'][p]=PROBES[p]()
+        try:result['observations'][p]=once('probe',p,PROBES[p])
+        except TimeoutError:raise
         except (OSError,TypeError,ValueError,AttributeError):result['observations'][p]=None
     return result

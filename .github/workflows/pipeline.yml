@@ -19,6 +19,7 @@ jobs:
       - run: PYTHONPATH=. python3 tests/policy.py
       - run: PYTHONPATH=. python3 tests/test_assessment.py
       - run: PYTHONPATH=. python3 tests/test_actf.py
+      - run: PYTHONPATH=. python3 tests/test_security.py
       - run: python3 upstream/sync.py
       - run: sudo apt-get update
       - run: python3 converter/build.py
@@ -30,6 +31,14 @@ jobs:
           .venv/bin/playwright install --with-deps chromium
           echo "$PWD/.venv/bin" >> "$GITHUB_PATH"
       - run: bash tests/smoke.sh
+      - name: Scan actual installed runtime dependency closure
+        run: bash security/scan.sh
+      - name: Seal validated packages and test evidence
+        run: |
+          test -f out/smoke-passed
+          test "$(python3 -c 'import json;print(json.load(open("out/security-summary.json"))["status"])')" = passed
+          (cd out && sha256sum pool/*.deb *.json > SHA256SUMS)
+          touch out/passed
       - uses: actions/upload-artifact@v6
         if: always()
         with:
@@ -51,17 +60,34 @@ jobs:
           path: out
       - run: bash apt-repository/branch.sh
       - name: Sign only with the designated TEST environment key
+        id: signing
         if: needs.test.result == 'success'
+        continue-on-error: true
         env:
           SIGNING_KEY: ${{ secrets.AXION_TEST_SIGNING_KEY }}
           FINGERPRINT: ${{ vars.AXION_TEST_FINGERPRINT }}
         run: |
-          if [ -n "$SIGNING_KEY" ]; then
+          if [ -n "$SIGNING_KEY" ] && [ -n "$FINGERPRINT" ]; then
             sudo apt-get install -y apt-utils dpkg-dev
             bash apt-repository/publish.sh test
+            echo 'state=signed' >> "$GITHUB_OUTPUT"
           else
-            echo '::warning::TEST signing key absent. No public APT changes.'
+            echo '::warning::TEST signing key or fingerprint absent. No public APT changes.'
+            echo 'state=credentials-missing' >> "$GITHUB_OUTPUT"
           fi
+      - name: Record publication state
+        env:
+          TEST_RESULT: ${{ needs.test.result }}
+          SIGN_STATE: ${{ steps.signing.outputs.state }}
+          SIGN_OUTCOME: ${{ steps.signing.outcome }}
+        run: |
+          python3 - <<'PY'
+          import os,json,pathlib
+          t=os.environ['TEST_RESULT']; state=os.environ['SIGN_STATE']
+          if t!='success':state='blocked-by-tests-or-security'
+          elif os.environ['SIGN_OUTCOME']=='failure':state='signing-failed'
+          pathlib.Path('site/release-status.json').write_text(json.dumps({'run':os.environ['GITHUB_RUN_ID'],'test':t,'signed_apt':state or 'not-published'},indent=2)+'\n')
+          PY
       - name: Update public dashboard
         env:
           GH_TOKEN: ${{ github.token }}
@@ -82,4 +108,4 @@ jobs:
           tar -czf axion-prebuilt-arm64.tar.gz pool SHA256SUMS *.json
           sha256sum axion-prebuilt-arm64.tar.gz > AXION-PREBUILT-SHA256SUMS
           cat AXION-PREBUILT-SHA256SUMS
-          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png native-observer.png axion-prebuilt-arm64.tar.gz AXION-PREBUILT-SHA256SUMS
+          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. Runtime dependency CVE gate passed. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png native-observer.png axion-prebuilt-arm64.tar.gz AXION-PREBUILT-SHA256SUMS

@@ -1,11 +1,12 @@
 #!/usr/bin/python3 -I
 """Interactive, loopback-only administrator session."""
-import http.server, json, os, secrets, socket, subprocess, sys, time
+import http.server, json, os, secrets, socket, subprocess, sys, time,tempfile,shutil
 from pathlib import Path
 ROOT=Path('/usr/lib/axion')
 sys.path.insert(0,str(ROOT))
 from axion import probe
 from observer import observe
+from apt_sources import curate,apt_options
 
 rows=json.loads((ROOT/'catalog.json').read_text())
 apps=json.loads((ROOT/'apps.json').read_text())
@@ -14,11 +15,12 @@ allowed={r['package']:r['adapter'] for r in rows if r['status']=='built'}
 host='127.0.0.1:18861'
 token=secrets.token_urlsafe(24)
 logs=[]
+APT_OPTIONS=[]
 def output(*args):
     return subprocess.run(args,capture_output=True,text=True,timeout=15).stdout.strip()
 
 def versions(pkg):
-    return list(dict.fromkeys(l.split('|')[1].strip() for l in output('/usr/bin/apt-cache','madison',pkg).splitlines() if '|' in l))
+    return list(dict.fromkeys(l.split('|')[1].strip() for l in output('/usr/bin/apt-cache',*APT_OPTIONS,'madison',pkg).splitlines() if '|' in l))
 
 def current(pkg):
     info=output('/usr/bin/dpkg-query','-W','-f=${Status} ${Version}',pkg)
@@ -31,7 +33,7 @@ def package_state():
     for line in entries.splitlines():
         bits=line.split('\t')
         if len(bits)==3 and bits[0] in result and bits[1]=='install ok installed':result[bits[0]]['installed']=bits[2]
-    for line in output('/usr/bin/apt-cache','madison',*result).splitlines():
+    for line in output('/usr/bin/apt-cache',*APT_OPTIONS,'madison',*result).splitlines():
         bits=[x.strip() for x in line.split('|')]
         if len(bits)>=2 and bits[0] in result and bits[1] not in result[bits[0]]['versions']:result[bits[0]]['versions'].append(bits[1])
     return result
@@ -50,7 +52,7 @@ def transaction(request):
     elif request['action']=='install' and request['version'] in versions(name):
         args=['--allow-downgrades','install',name+'='+request['version']]
     else: raise ValueError('Unavailable version or action')
-    cmd=['/usr/bin/apt-get','--no-install-recommends',*args]
+    cmd=['/usr/bin/apt-get',*APT_OPTIONS,'--no-install-recommends',*(['--no-remove'] if request['action']=='install' else []),*args]
     plan=subprocess.run(cmd[:1]+['-s']+cmd[1:],capture_output=True,text=True,check=True)
     for line in plan.stdout.splitlines():
         if line.startswith(('Remv ','Inst ','Purg ')) and line.split()[1].split(':')[0]!=name:
@@ -96,6 +98,11 @@ if __name__=='__main__':
     os.environ.clear()
     os.environ.update(PATH='/usr/sbin:/usr/bin:/sbin:/bin',LC_ALL='C',DEBIAN_FRONTEND='noninteractive')
     os.chdir('/')
+    trusted=Path(tempfile.mkdtemp(prefix='axion-apt-'))
+    try: channels=curate(trusted)
+    except (OSError,ValueError) as e:
+        shutil.rmtree(trusted);raise SystemExit('Axion APT trust configuration refused: '+str(e))
+    APT_OPTIONS=apt_options(trusted)
     server,client=socket.socketpair(type=socket.SOCK_SEQPACKET)
     httpd=http.server.HTTPServer(('127.0.0.1',18861),Store)
     print('http://'+host+'  Session key (15 minutes):',token,flush=True)
@@ -107,6 +114,7 @@ if __name__=='__main__':
             except Exception as e: answer='Refused: '+str(e)
             server.send(answer.encode()[:16000])
         os.wait()
+        shutil.rmtree(trusted)
     else:
         server.close()
         if os.getuid()==0:

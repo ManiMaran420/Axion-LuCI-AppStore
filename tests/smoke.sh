@@ -4,9 +4,18 @@ export GNUPGHOME=$(mktemp -d)
 trap 'gpgconf --kill gpg-agent; rm -rf "$GNUPGHOME"' EXIT
 gpg --batch --pinentry-mode loopback --passphrase '' --quick-generate-key 'Disposable CI <ci@example.invalid>' rsa2048 sign 1d
 bash apt-repository/index.sh out test
-sudo cp -r out /var/tmp/axion-ci
-echo 'deb [arch=arm64 signed-by=/var/tmp/axion-ci/axion.gpg] file:/var/tmp/axion-ci test main' | sudo tee /etc/apt/sources.list.d/axion.list
-sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/axion.list -o Dir::Etc::sourceparts=- update
+sudo install -d /usr/share/axion/prebuilt /etc/apt/keyrings
+sudo cp -r out/. /usr/share/axion/prebuilt/
+sudo install -m 0644 out/axion.gpg /etc/apt/keyrings/axion-offline.gpg
+sudo tee /etc/apt/sources.list.d/axion-offline.sources >/dev/null <<'SOURCES'
+Types: deb
+URIs: file:/usr/share/axion/prebuilt
+Suites: test
+Components: main
+Architectures: arm64
+Signed-By: /etc/apt/keyrings/axion-offline.gpg
+SOURCES
+sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/axion-offline.sources -o Dir::Etc::sourceparts=- update
 sudo apt-get -y install axion-actf
 axion-test-data --stdout > out/ci-preflight.json
 python3 - <<'PY'
@@ -21,15 +30,23 @@ python3 tests/session.py
 sudo apt-get -y install axion-luci-app-irqbalance axion-luci-app-hd-idle
 node tests/views.js
 mapfile -t observers < <(find out/pool -name '*-observer_*.deb' -printf '%f\n' | cut -d_ -f1 | sort)
-test "${#observers[@]}" -ge 70
+test "${#observers[@]}" -ge 119
 sudo apt-get -y install "${observers[@]}"
 python3 tests/observers.py
 python3 actf/trace_observers.py
+axion-test-data --stdout > out/ci-preflight.json
+python3 - "${#observers[@]}" <<'PYTEST'
+import json,sys
+r=json.load(open('out/ci-preflight.json'))
+assert r['schema']==2 and r['observer_tests']['exercised']==int(sys.argv[1]),r['observer_tests']
+assert r['observer_tests']['pending']==0,r['observer_tests']
+assert not any(a['full_port_certified'] for a in r['applications'])
+PYTEST
+python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
 sudo apt-get -y purge "${observers[@]}"
 test -z "$(find /usr/lib/axion/observers -name '*.json' -print 2>/dev/null || true)"
 sudo apt-get -y purge axion-luci-app-irqbalance axion-luci-app-hd-idle axion-actf axion-appstore axion-compat
 test ! -e /usr/bin/axion-appstore
 test ! -e /usr/lib/axion/disk.js
 rm -rf out/dists out/axion.gpg out/SHA256SUMS.asc
-(cd out && sha256sum pool/*.deb *.json > SHA256SUMS)
-touch out/passed
+touch out/smoke-passed

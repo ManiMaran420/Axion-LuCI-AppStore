@@ -71,3 +71,50 @@ luci-app-usteer	iw,hostapd	hostapd.service	wifi
 luci-app-sfp-info	ethtool		links
 luci-app-ledtrig-usbport			usbdrivers
 luci-app-ramfree	procps		load
+luci-app-acme	certbot	certbot.service	os
+luci-app-adguardhome	adguardhome	AdGuardHome.service	dns
+luci-app-airplay2	shairport-sync,alsa-utils	shairport-sync.service	audio
+luci-app-amule	amule-daemon	amule-daemon.service	storage
+luci-app-arpbind	iproute2		neighbors
+luci-app-banip	nftables	nftables.service	firewall
+luci-app-bcp38	nftables	nftables.service	firewall,rules
+luci-app-bird-babel	bird2	bird.service	routes
+luci-app-cd8021x	wpasupplicant,network-manager	NetworkManager.service	wired
+luci-app-cjdns	cjdns	cjdns.service	links,routes
+luci-app-cloudflared	cloudflared	cloudflared.service	links
+luci-app-dawn	iw,hostapd	hostapd.service	wifi
+luci-app-dump1090	dump1090-mutability	dump1090-mutability.service	usbdrivers
+luci-app-email	emailrelay	emailrelay.service	
+luci-app-fwknopd	fwknop-server	fwknop-server.service	firewall
+luci-app-ledtrig-rssi	iw		leds,wifi
+luci-app-ledtrig-switch	iproute2		leds,links
+luci-app-libreswan	libreswan	ipsec.service	xfrm
+luci-app-microsocks	microsocks	microsocks.service	links
+luci-app-music-remote-center	owntone,alsa-utils	owntone.service	audio
+luci-app-ocserv	ocserv	ocserv.service	links
+luci-app-olsr	olsrd	olsrd.service	routes
+luci-app-p910nd	p910nd	p910nd.service	printer
+luci-app-pppoe-relay	pppoe		links
+luci-app-pppoe-server	pppoe		links
+luci-app-rp-pppoe-server	pppoe		links
+luci-app-sshtunnel	openssh-client		links
+luci-app-strongswan-swanctl	strongswan-swanctl	strongswan.service	xfrm
+luci-app-tor	tor	tor.service	links
+luci-app-travelmate	network-manager,wpasupplicant	NetworkManager.service	wifi,wired
+luci-app-upnp	miniupnpd	miniupnpd.service	firewall
+luci-app-ustreamer	ustreamer	ustreamer.service	video
+luci-app-weechat	weechat		
+luci-app-wol	wakeonlan,ethtool		links
+luci-app-xinetd	xinetd	xinetd.service	
+luci-proto-3g	modemmanager,ppp	ModemManager.service	modem,serial
+luci-proto-autoip	avahi-autoipd		links
+luci-proto-ncm	modemmanager	ModemManager.service	modem,usbdrivers
+luci-proto-nebula	nebula	nebula.service	links,routes
+luci-proto-openconnect	openconnect,network-manager-openconnect	NetworkManager.service	links,wired
+luci-proto-openfortivpn	openfortivpn		links
+luci-proto-quectel	modemmanager,libmbim-utils,libqmi-utils	ModemManager.service	modem,usbdrivers
+luci-proto-sstp	sstp-client,network-manager-sstp	NetworkManager.service	links,wired
+luci-proto-vpnc	vpnc,network-manager-vpnc	NetworkManager.service	links,wired
+luci-proto-vti	iproute2		xfrm,links
+luci-proto-xfrm	iproute2		xfrm,links
+luci-proto-yggdrasil	yggdrasil	yggdrasil.service	links,routes
