@@ -645,7 +645,7 @@
   "name": "luci-app-wol",
   "priority": "optional",
   "owner": "Axion-LuCI",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -788,7 +788,7 @@
   "name": "luci-app-acme",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "file_access",
@@ -833,7 +833,7 @@
   "name": "luci-app-adguardhome",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "file_access",
@@ -878,7 +878,7 @@
   "name": "luci-app-airplay2",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "process_execution",
@@ -897,7 +897,7 @@
   "name": "luci-app-amule",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "process_execution",
@@ -1000,7 +1000,7 @@
   "name": "luci-app-arpbind",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "process_execution",
@@ -1082,7 +1082,7 @@
   "name": "luci-app-banip",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "file_access",
@@ -1106,7 +1106,7 @@
   "name": "luci-app-bcp38",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "acl",
    "uci"
@@ -1122,7 +1122,7 @@
   "name": "luci-app-bird-babel",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -1200,7 +1200,7 @@
   "name": "luci-app-cd8021x",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "acl",
@@ -1245,7 +1245,7 @@
   "name": "luci-app-cjdns",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "acl",
@@ -1287,7 +1287,7 @@
   "name": "luci-app-cloudflared",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "file_access",
@@ -1439,7 +1439,7 @@
   "name": "luci-app-dawn",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "uci",
@@ -1516,7 +1516,7 @@
   "name": "luci-app-dump1090",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "acl"
@@ -1532,7 +1532,7 @@
   "name": "luci-app-email",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "acl",
    "uci"
@@ -1693,7 +1693,7 @@
   "name": "luci-app-fwknopd",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "file_access",
@@ -1883,8 +1883,8 @@
   "owner": "review required",
   "scope": "native-observer",
   "surfaces": [
-   "uci",
    "ubus_rpc",
+   "uci",
    "file_access",
    "process_execution",
    "storage_mutation",
@@ -1903,7 +1903,7 @@
   "name": "luci-app-ledtrig-rssi",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -1915,7 +1915,7 @@
   "name": "luci-app-ledtrig-switch",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -1963,7 +1963,7 @@
   "name": "luci-app-libreswan",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "uci",
@@ -2019,7 +2019,7 @@
   "name": "luci-app-microsocks",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -2053,7 +2053,7 @@
   "name": "luci-app-music-remote-center",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "process_execution",
@@ -2211,7 +2211,7 @@
   "name": "luci-app-ocserv",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -2255,10 +2255,10 @@
   "name": "luci-app-olsr",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
-   "uci",
    "ubus_rpc",
+   "uci",
    "file_access",
    "acl",
    "network_ownership",
@@ -2475,7 +2475,7 @@
   "name": "luci-app-p910nd",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "hardware_access",
@@ -2496,8 +2496,8 @@
   "owner": "review required",
   "scope": "unported",
   "surfaces": [
-   "uci",
-   "acl"
+   "acl",
+   "uci"
   ],
   "requirements": [
    "native backend and integration tests",
@@ -2564,7 +2564,7 @@
   "name": "luci-app-pppoe-relay",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "acl",
@@ -2583,7 +2583,7 @@
   "name": "luci-app-pppoe-server",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "process_execution",
@@ -2765,7 +2765,7 @@
   "name": "luci-app-rp-pppoe-server",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "acl"
@@ -3017,7 +3017,7 @@
   "name": "luci-app-sshtunnel",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "file_access",
    "process_execution",
@@ -3036,7 +3036,7 @@
   "name": "luci-app-strongswan-swanctl",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "file_access",
@@ -3138,7 +3138,7 @@
   "name": "luci-app-tor",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -3175,7 +3175,7 @@
   "name": "luci-app-travelmate",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "file_access",
@@ -3319,7 +3319,7 @@
   "name": "luci-app-upnp",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "uci",
@@ -3380,7 +3380,7 @@
   "name": "luci-app-ustreamer",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "hardware_access",
@@ -3479,7 +3479,7 @@
   "name": "luci-app-weechat",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "uci",
@@ -3560,7 +3560,7 @@
   "name": "luci-app-xinetd",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "file_access",
@@ -3621,7 +3621,7 @@
   "name": "luci-proto-3g",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",
@@ -3639,7 +3639,7 @@
   "name": "luci-proto-autoip",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -3745,7 +3745,7 @@
   "name": "luci-proto-ncm",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "hardware_access"
@@ -3761,7 +3761,7 @@
   "name": "luci-proto-nebula",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci"
   ],
@@ -3776,7 +3776,7 @@
   "name": "luci-proto-openconnect",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "uci",
@@ -3794,7 +3794,7 @@
   "name": "luci-proto-openfortivpn",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "acl"
@@ -3860,7 +3860,7 @@
   "name": "luci-proto-quectel",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
    "hardware_access"
@@ -3892,7 +3892,7 @@
   "name": "luci-proto-sstp",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -3916,7 +3916,7 @@
   "name": "luci-proto-vpnc",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -3928,7 +3928,7 @@
   "name": "luci-proto-vti",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [],
   "requirements": [
    "native backend and integration tests",
@@ -3955,7 +3955,7 @@
   "name": "luci-proto-xfrm",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci"
   ],
@@ -3970,7 +3970,7 @@
   "name": "luci-proto-yggdrasil",
   "priority": "backlog",
   "owner": "review required",
-  "scope": "unported",
+  "scope": "native-observer",
   "surfaces": [
    "uci",
    "ubus_rpc",

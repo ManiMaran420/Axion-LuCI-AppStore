@@ -1,4 +1,15 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "package": [
+        "openwrt/luci",
+        "applications/luci-app-omcproxy",
+        "luci-app-omcproxy"
+      ],
+      "changed": [
+        "release"
+      ]
+    }
+  ],
   "removed": []
 }

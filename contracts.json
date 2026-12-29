@@ -184,7 +184,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-acl",
     "license": "Apache-2.0",
     "dependencies": [
@@ -278,15 +278,15 @@
  {
   "name": "luci-app-acme",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-acme-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-acme",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -381,7 +381,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -404,7 +404,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-adblock",
     "license": "Apache-2.0",
     "dependencies": [
@@ -570,7 +570,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-adblock-fast",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -714,15 +714,15 @@
  {
   "name": "luci-app-adguardhome",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-adguardhome-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-adguardhome",
     "license": "GPL-2.0-only",
     "dependencies": [
@@ -815,7 +815,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -838,7 +838,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-advanced-reboot",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -948,8 +948,8 @@
  {
   "name": "luci-app-airplay2",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-airplay2-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1004,7 +1004,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -1019,8 +1019,8 @@
  {
   "name": "luci-app-amule",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-amule-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1074,7 +1074,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -1097,7 +1097,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-antiblock",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -1213,7 +1213,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-apinger",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1421,7 +1421,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-aria2",
     "license": "MIT",
     "dependencies": [
@@ -1541,8 +1541,8 @@
  {
   "name": "luci-app-arpbind",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-arpbind-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1582,7 +1582,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -1605,7 +1605,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-attendedsysupgrade",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1795,7 +1795,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-babeld",
     "license": "Apache-2.0",
     "dependencies": [
@@ -1897,15 +1897,15 @@
  {
   "name": "luci-app-banip",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-banip-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-banip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2040,7 +2040,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -2055,15 +2055,15 @@
  {
   "name": "luci-app-bcp38",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-bcp38-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-bcp38",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2134,7 +2134,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -2149,15 +2149,15 @@
  {
   "name": "luci-app-bird-babel",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-bird-babel-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-bird-babel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2246,7 +2246,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -2429,7 +2429,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-bmx7",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -2583,8 +2583,8 @@
  {
   "name": "luci-app-cd8021x",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-cd8021x-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2631,7 +2631,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -2654,7 +2654,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-chrony",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2817,8 +2817,8 @@
  {
   "name": "luci-app-cjdns",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-cjdns-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2922,7 +2922,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -2945,7 +2945,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-clamav",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3071,15 +3071,15 @@
  {
   "name": "luci-app-cloudflared",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-cloudflared-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-cloudflared",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3162,7 +3162,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -3185,7 +3185,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-commands",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3271,7 +3271,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-coovachilli",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3498,7 +3498,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-crowdsec-firewall-bouncer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3592,7 +3592,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-csshnpd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -3851,8 +3851,8 @@
  {
   "name": "luci-app-dawn",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-dawn-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -3889,7 +3889,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-dawn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3978,7 +3978,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -4001,7 +4001,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ddns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -4758,7 +4758,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-dockerman",
     "license": "AGPL-3.0",
     "dependencies": [
@@ -4819,15 +4819,18 @@
      "literal_paths": [
       "/dev/kmsg",
       "/dev/sda:/dev/xvdc:rwm",
+      "/dev/urandom",
       "/etc/config/firewall",
       "/etc/config/network",
       "/etc/init.d/dockerd",
       "/proc/self/cmdline",
       "/proc/self/comm",
-      "/usr/bin/docker",
       "/usr/bin/dockerd",
       "/usr/bin/ttyd",
-      "/var/run/docker.sock"
+      "/usr/libexec/dockerman-console",
+      "/var/run/docker.sock",
+      "/var/run/dockerman-ttyd.key",
+      "/var/run/dockerman-ttyd.pid"
      ],
      "operation_candidates": [
       "add",
@@ -5095,15 +5098,15 @@
  {
   "name": "luci-app-dump1090",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-dump1090-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-dump1090",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5180,7 +5183,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -5195,15 +5198,15 @@
  {
   "name": "luci-app-email",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-email-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-email",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5280,7 +5283,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -5303,7 +5306,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-eoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5495,7 +5498,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-example",
     "license": "GPL-2.0",
     "dependencies": [
@@ -5690,7 +5693,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-filebrowser",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5829,7 +5832,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-filemanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5955,7 +5958,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-firewall",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6081,7 +6084,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-frpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6211,7 +6214,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-frps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6327,15 +6330,15 @@
  {
   "name": "luci-app-fwknopd",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-fwknopd-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-fwknopd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -6440,7 +6443,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -6525,7 +6528,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-gps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6673,7 +6676,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-hd-idle",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7006,7 +7009,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-https-dns-proxy",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -7233,7 +7236,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-irqbalance",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7409,7 +7412,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-keepalived",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -7547,7 +7550,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ksmbd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7575,6 +7578,7 @@
       "/etc/ksmbd/ksmbd.conf.template",
       "/etc/ksmbd/ksmbdpwd.db",
       "/etc/passwd",
+      "/tmp/.ksmbd-delete.XXXXXX",
       "/usr/sbin/ksmbd.adduser",
       "/usr/sbin/ksmbd.mountd"
      ],
@@ -7592,7 +7596,7 @@
       "luci.ksmbd",
       "setUser"
      ],
-     "scanned": 4,
+     "scanned": 6,
      "truncated": false
     },
     "kernel": []
@@ -7673,15 +7677,15 @@
  {
   "name": "luci-app-ledtrig-rssi",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-ledtrig-rssi-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ledtrig-rssi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7752,7 +7756,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -7767,15 +7771,15 @@
  {
   "name": "luci-app-ledtrig-switch",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-ledtrig-switch-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ledtrig-switch",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7830,7 +7834,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -7864,7 +7868,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ledtrig-usbport",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7978,7 +7982,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-librespeed",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8096,15 +8100,15 @@
  {
   "name": "luci-app-libreswan",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-libreswan-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-libreswan",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -8187,7 +8191,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -8210,7 +8214,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-lldpd",
     "license": "MIT",
     "dependencies": [
@@ -8330,7 +8334,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-lorawan-basicstation",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8438,7 +8442,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-lxc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8654,8 +8658,8 @@
  {
   "name": "luci-app-microsocks",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-microsocks-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -8699,7 +8703,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -8722,7 +8726,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-minidlna",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8908,7 +8912,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-mosquitto",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8998,8 +9002,8 @@
  {
   "name": "luci-app-music-remote-center",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-music-remote-center-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9056,7 +9060,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -9079,7 +9083,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-mwan3",
     "license": "GPL-2.0",
     "dependencies": [
@@ -9272,7 +9276,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-natmap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9436,7 +9440,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-nextdns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9755,7 +9759,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-nlbwmon",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9956,7 +9960,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-nut",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10166,15 +10170,15 @@
  {
   "name": "luci-app-ocserv",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-ocserv-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ocserv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10295,7 +10299,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -10382,15 +10386,15 @@
  {
   "name": "luci-app-olsr",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-olsr-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-olsr",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10545,7 +10549,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -10568,7 +10572,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-olsr-services",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10706,7 +10710,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-olsr-viz",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10899,7 +10903,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-omcproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11303,7 +11307,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-openlist",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11401,7 +11405,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-openthread",
     "license": "BSD-3-Clause",
     "dependencies": [
@@ -11655,7 +11659,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-openwisp",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -11811,15 +11815,15 @@
  {
   "name": "luci-app-p910nd",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-p910nd-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-p910nd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11902,7 +11906,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -11925,7 +11929,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-package-manager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12043,7 +12047,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-pagekitec",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12631,7 +12635,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-pbr",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -12749,8 +12753,8 @@
  {
   "name": "luci-app-pppoe-relay",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-pppoe-relay-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -12805,7 +12809,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -12820,8 +12824,8 @@
  {
   "name": "luci-app-pppoe-server",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-pppoe-server-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -12877,7 +12881,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -12900,7 +12904,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-privoxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13153,7 +13157,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-qos-legacy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13247,7 +13251,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-qosify",
     "license": "MIT",
     "dependencies": [
@@ -13413,7 +13417,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-radicale3",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13669,15 +13673,15 @@
  {
   "name": "luci-app-rp-pppoe-server",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-rp-pppoe-server-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-rp-pppoe-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13754,7 +13758,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -13833,7 +13837,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-rustdesk-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13960,7 +13964,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-samba4",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14158,7 +14162,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ser2net",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14256,7 +14260,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-sfp-info",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14380,7 +14384,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-shunt",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14522,7 +14526,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-smartdns",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -14791,7 +14795,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-snmpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14937,7 +14941,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-softether",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15292,7 +15296,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-sqm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15410,7 +15414,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-squid",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15522,15 +15526,15 @@
  {
   "name": "luci-app-sshtunnel",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-sshtunnel-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-sshtunnel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15617,7 +15621,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -15640,7 +15644,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-statistics",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15748,8 +15752,6 @@
       "/usr/lib/collectd",
       "/usr/lib/collectd/",
       "/usr/sbin/ip",
-      "/usr/sbin/ip6tables-save",
-      "/usr/sbin/iptables-save",
       "/usr/sbin/sensors",
       "/usr/share/luci/statistics/plugins",
       "/usr/share/luci/statistics/plugins/",
@@ -15932,15 +15934,15 @@
  {
   "name": "luci-app-strongswan-swanctl",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-strongswan-swanctl-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-strongswan-swanctl",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -16069,7 +16071,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -16312,7 +16314,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-tailscale-community",
     "license": "",
     "dependencies": [
@@ -16529,7 +16531,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-tinyproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16633,15 +16635,15 @@
  {
   "name": "luci-app-tor",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-tor-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-tor",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16748,7 +16750,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -16771,7 +16773,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-transmission",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16901,8 +16903,8 @@
  {
   "name": "luci-app-travelmate",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-travelmate-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -16939,7 +16941,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-travelmate",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17068,7 +17070,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -17091,7 +17093,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ttyd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17245,7 +17247,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-uapi",
     "license": "MIT",
     "dependencies": [
@@ -17373,7 +17375,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-udpxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17472,7 +17474,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-uhttpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17677,7 +17679,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-unbound",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17811,15 +17813,15 @@
  {
   "name": "luci-app-upnp",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-upnp-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-upnp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17922,7 +17924,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -18062,7 +18064,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-usteer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18176,15 +18178,15 @@
  {
   "name": "luci-app-ustreamer",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-ustreamer-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-ustreamer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18269,7 +18271,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -18292,7 +18294,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-v2raya",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18453,7 +18455,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-vnstat2",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18654,7 +18656,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-watchcat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18899,15 +18901,15 @@
  {
   "name": "luci-app-weechat",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-weechat-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-weechat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19038,7 +19040,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -19091,7 +19093,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-wifihistory",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19311,7 +19313,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-wifischedule",
     "license": "ISC",
     "dependencies": [
@@ -19413,15 +19415,15 @@
  {
   "name": "luci-app-wol",
   "owner": "Axion-LuCI",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-wol-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-wol",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19512,7 +19514,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -19535,7 +19537,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-xfrpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19633,15 +19635,15 @@
  {
   "name": "luci-app-xinetd",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-app-xinetd-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "applications/luci-app-xinetd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19724,7 +19726,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -19885,15 +19887,15 @@
  {
   "name": "luci-proto-3g",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-3g-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-3g",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19966,7 +19968,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -19981,15 +19983,15 @@
  {
   "name": "luci-proto-autoip",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-autoip-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-autoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20044,7 +20046,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -20078,7 +20080,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-batman-adv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20176,7 +20178,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-external",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20265,7 +20267,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-gre",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20343,7 +20345,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-hnet",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -20414,7 +20416,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-ipip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20492,7 +20494,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-ipv6",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20598,7 +20600,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-mbim",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20781,7 +20783,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-modemmanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20859,15 +20861,15 @@
  {
   "name": "luci-proto-ncm",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-ncm-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-ncm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20932,7 +20934,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -20947,15 +20949,15 @@
  {
   "name": "luci-proto-nebula",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-nebula-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-nebula",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -21026,7 +21028,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -21041,15 +21043,15 @@
  {
   "name": "luci-proto-openconnect",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-openconnect-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-openconnect",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21132,7 +21134,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -21147,15 +21149,15 @@
  {
   "name": "luci-proto-openfortivpn",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-openfortivpn-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-openfortivpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21238,7 +21240,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -21261,7 +21263,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-openthread",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21350,7 +21352,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-openvpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21506,7 +21508,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-ppp",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -21584,7 +21586,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-pppossh",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21698,7 +21700,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-qmi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21778,8 +21780,8 @@
  {
   "name": "luci-proto-quectel",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-quectel-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-serial-option"
@@ -21834,7 +21836,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -21857,7 +21859,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-relay",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21931,15 +21933,15 @@
  {
   "name": "luci-proto-sstp",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-sstp-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-sstp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21994,7 +21996,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -22017,7 +22019,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-unet",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22103,15 +22105,15 @@
  {
   "name": "luci-proto-vpnc",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-vpnc-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-vpnc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22166,7 +22168,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -22181,15 +22183,15 @@
  {
   "name": "luci-proto-vti",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-vti-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-vti",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22244,7 +22246,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -22278,7 +22280,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-vxlan",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22389,7 +22391,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-wireguard",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22529,15 +22531,15 @@
  {
   "name": "luci-proto-xfrm",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-xfrm-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-xfrm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22592,7 +22594,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -22607,15 +22609,15 @@
  {
   "name": "luci-proto-yggdrasil",
   "owner": "review required",
-  "scope": "unported",
-  "package": null,
+  "scope": "native-observer",
+  "package": "axion-luci-proto-yggdrasil-observer",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "protocols/luci-proto-yggdrasil",
     "license": "",
     "dependencies": [
@@ -22688,7 +22690,7 @@
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
-   "live_monitor": "pending",
+   "live_monitor": "observer only",
    "control": "pending",
    "security": "pending",
    "conflicts": "pending",
@@ -22800,7 +22802,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "themes/luci-theme-bootstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22878,7 +22880,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "themes/luci-theme-footstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22982,7 +22984,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "5577eeee0ed37b31e16515b17feff79cb70e815a",
+    "commit": "88cc726ebd63782f11d6b6283d36ecfb73cf913b",
     "path": "themes/luci-theme-material",
     "license": "Apache-2.0",
     "dependencies": [
