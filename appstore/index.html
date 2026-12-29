@@ -23,7 +23,7 @@ nav{padding:0 0 14px}#message{font-size:13px}.actions{margin-top:auto}#more{marg
 <form id="login"><input type="password" aria-label="Session key" placeholder="Session key from axion-appstore" required id="key"><button>Connect</button></form>
 <section hidden id="panel">
 <div class="stats" id="stats"></div>
-<nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Native observers</option><option>Installed</option><option>All sources</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
+<nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Native observers</option><option>Installed</option><option>All applications</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
 <details><summary>Session installation log</summary><pre id="logs"></pre></details>
 </section>
 <p id="message" role="status"></p><main></main><button hidden id="more" class="secondary">Show more</button><pre id="report"></pre>
@@ -76,6 +76,7 @@ function render(){
  add(s?'Proposed full-port dependencies':'Proposed Debian dependencies',r.debian||Object.values(r.mapping||{}).filter(Boolean).join(', '))
  add('Prerequisites',r.requirements);if(r.observer_profile){add('Monitored native packages',r.observer_profile.packages.join(', '));add('Monitored services',r.observer_profile.units.join(', '));add('Native observations',r.observer_profile.probes.join(', '))}add('Upstream dependencies',r.dependencies)
  add('Kernel dependencies',Object.keys(r.drivers||{}).join(', '));add('Status',r.reason||(!s?'No validated Axion package yet':'Installed version '+(s.installed||'—')))
+ if(r.source_audit)add('Source review',Object.keys(r.source_audit.surfaces||{}).join(', ')||r.source_audit.status)
  if(r.dependency_review?.length)for(let dep of r.dependency_review)add(dep.raw,dep.kind+(dep.candidate?' → '+dep.candidate+(dep.indexed_on_build_host?' (indexed on build host)':' (not indexed on build host)'):''))
  let sources=r.sources||(r.url?[{repo:r.repo,url:r.url,license:r.license,commit:r.commit}]:[])
  for(let source of sources){let link=el('a',source.repo+' · '+(source.license||'License pending')+' · '+source.commit.slice(0,8),d);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';el('p','',d)}

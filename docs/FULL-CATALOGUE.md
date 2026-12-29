@@ -13,3 +13,9 @@ The first development order is modem and network controls, firewall/DHCP/DNS, VP
 ## TEST verification
 
 The daily workflow builds the reviewed observer package set and the original partial ports, checks payload policy, performs signed disposable APT installation/removal of the full observer batch, exercises each profile without root privileges, verifies restricted API access and tests catalogue filtering in Chromium. The public dashboard records each observer's test scope and counts. Permanent repository signing is still conditional on authorized GitHub secrets.
+
+The migration queue is refreshed from a bounded static scan of source code and metadata. It records references to UCI, RPC, process execution, init scripts, network and firewall control, package management, boot and kernel operations, hardware access, storage changes and ACLs. The queue prioritizes the board's core applications and flags potential ownership and safety issues. Static matches are leads for review, not proof of executable behavior or complete vulnerability detection.
+
+## Installing a small TEST subset
+
+The permanent signed TEST feed must be provisioned before APT can install new packages directly from the UI. Until then, download `axion-compat`, `axion-appstore` and only the individual observer or partial-port packages you need from one TEST prerelease. Verify their hashes against its SHA256SUMS and install those local Debian packages with APT on an ARM64 test system. The store can open installed observers and remove them through APT; it does not fetch unknown upstream packages or automatically add external vendor repositories.

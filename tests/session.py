@@ -21,12 +21,12 @@ try:
     assert call('install',package=observer,version=version)['state'][observer]['installed']==version
     r=call('inspect',package=observer)
     assert 'modem' in r['observations'] and 'ModemManager.service' in r['services']
+    from browser import exercise
+    exercise(url,key)
     assert not call('remove',package=observer)['state'][observer]['installed']
     try:call('inspect',package=observer)
     except urllib.error.HTTPError as e:assert e.code==400
     else:raise AssertionError('uninstalled observer accessible')
-    from browser import exercise
-    exercise(url,key)
     assert not call('remove',package=name)['state'][name]['installed']
 finally:
     subprocess.run(['sudo','kill','-TERM','--','-'+str(p.pid)],check=False)

@@ -16,10 +16,13 @@ def exercise(url,key):
         page.fill('#search','Modem Manager')
         assert page.locator('article').count()==1
         assert page.locator('article').get_by_text('TEST · native observer').count()==1
+        page.locator('article button',has_text='Open ').click()
+        page.wait_for_function("document.querySelector('#report').textContent.includes('ModemManager.service')")
+        page.screenshot(path='out/native-observer.png')
         page.fill('#search','')
         page.select_option('#scope',label='Ports')
         assert page.locator('article').count()==2
-        page.select_option('#scope',label='All sources')
+        page.select_option('#scope',label='All applications')
         count=int(page.locator('#message').inner_text().split(' of ')[1].split(' ')[0])
         assert count>=200
         page.select_option('#scope',label='Native observers')

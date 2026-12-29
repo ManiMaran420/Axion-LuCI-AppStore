@@ -2,6 +2,7 @@ import hashlib, json, os, re, subprocess, tempfile, csv
 from pathlib import Path
 from catalogue import recommendations
 from assessment import assess, unique
+from source_audit import audit, queue
 
 OUT=Path('out')
 LIB='usr/lib/axion/'
@@ -109,9 +110,11 @@ def main():
             else:
                 selected.add(row['name'])
                 row.update(status='built',deb_version=version)
+    for row in rows:row['source_audit']=audit(row)
     assessment=assess(rows)
     apps=unique(rows)
     (OUT/'apps.json').write_text(json.dumps(apps,ensure_ascii=False,indent=1))
+    (OUT/'migration-queue.json').write_text(json.dumps(queue(apps),indent=1))
     (OUT/'assessment.json').write_text(json.dumps(assessment))
     catalog=json.dumps(rows,ensure_ascii=False,indent=1)
     (OUT/'catalog.json').write_text(catalog)

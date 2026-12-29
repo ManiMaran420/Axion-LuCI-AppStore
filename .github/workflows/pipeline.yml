@@ -78,4 +78,4 @@ jobs:
           test -f out/passed
           cd out
           sha256sum -c SHA256SUMS
-          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png
+          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png native-observer.png

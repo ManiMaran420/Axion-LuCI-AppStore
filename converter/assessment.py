@@ -51,7 +51,7 @@ def unique(rows):
     result=[]
     for name,variants in sorted(groups.items()):
         best=next((x for x in variants if x['status']=='built'),variants[0])
-        entry={**best,'sources':[dict(repo=x['repo'],url=x['url'],license=x['license'],commit=x['commit'],dependency_review=x['dependency_review']) for x in variants]}
+        entry={**best,'sources':[dict(repo=x['repo'],url=x['url'],license=x['license'],commit=x['commit'],dependency_review=x['dependency_review'],source_audit=x.get('source_audit')) for x in variants]}
         entry['full_port_status']='not validated'
         result.append(entry)
     return result
