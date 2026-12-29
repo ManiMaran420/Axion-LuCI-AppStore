@@ -1,35 +1,4 @@
 {
-  "changes": [
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-adblock",
-        "luci-app-adblock"
-      ],
-      "changed": [
-        "release"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-banip",
-        "luci-app-banip"
-      ],
-      "changed": [
-        "release"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-vnstat2",
-        "luci-app-vnstat2"
-      ],
-      "changed": [
-        "dependencies"
-      ]
-    }
-  ],
+  "changes": [],
   "removed": []
 }

@@ -1,0 +1,4034 @@
+[
+ {
+  "name": "luci-app-3ginfo-lite",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "hardware_access",
+   "acl",
+   "process_execution",
+   "storage_mutation"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-chrony",
+  "priority": "core",
+  "owner": "Armbian",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-diskman",
+  "priority": "core",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "storage_mutation",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "uci",
+   "file_access",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-dockerman",
+  "priority": "core",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "ubus_rpc",
+   "storage_mutation",
+   "hardware_access",
+   "acl",
+   "network_ownership",
+   "firewall_ownership",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-fancontrol",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-firewall",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "firewall_ownership",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "ubus_rpc",
+   "storage_mutation",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-hd-idle",
+  "priority": "core",
+  "owner": "Nexus Hub",
+  "scope": "upstream-partial",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-irqbalance",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "upstream-partial",
+  "surfaces": [
+   "ubus_rpc",
+   "hardware_access",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-package-manager",
+  "priority": "core",
+  "owner": "Armbian",
+  "scope": "native-observer",
+  "surfaces": [
+   "package_manager",
+   "ubus_rpc",
+   "file_access",
+   "boot_kernel",
+   "storage_mutation",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy",
+   "block direct boot/kernel/firmware mutations; Armbian only",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-sms-tool-js",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "procd_service",
+   "hardware_access",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-sqm",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-vnstat2",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-mbim",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "hardware_access",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-modemmanager",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-wireguard",
+  "priority": "core",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-adblock",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "uci",
+   "procd_service",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cpufreq",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ddns",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl",
+   "firewall_ownership",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-lldpd",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-minidlna",
+  "priority": "optional",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-modemband",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "network_ownership",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-mwan3",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "network_ownership",
+   "process_execution",
+   "boot_kernel",
+   "ubus_rpc",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery",
+   "block direct boot/kernel/firmware mutations; Armbian only"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-netdata",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-nfs",
+  "priority": "optional",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "storage_mutation",
+   "uci",
+   "acl",
+   "procd_service",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-nut",
+  "priority": "optional",
+  "owner": "Armbian",
+  "scope": "native-observer",
+  "surfaces": [
+   "file_access",
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-samba4",
+  "priority": "optional",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-statistics",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "file_access",
+   "storage_mutation",
+   "firewall_ownership",
+   "boot_kernel",
+   "process_execution",
+   "procd_service",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "block direct boot/kernel/firmware mutations; Armbian only",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-syncthing",
+  "priority": "optional",
+  "owner": "Nexus Hub",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-tailscale-community",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "procd_service",
+   "firewall_ownership",
+   "storage_mutation",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-unbound",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl",
+   "file_access",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-watchcat",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-wol",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-openvpn",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "network_ownership",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-qmi",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "native-observer",
+  "surfaces": [
+   "hardware_access",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-theme-argon",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "firewall_ownership",
+   "package_manager",
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "storage_mutation",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Axion-LuCI template and browser compatibility"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-theme-bootstrap",
+  "priority": "optional",
+  "owner": "Axion-LuCI",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "storage_mutation",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Axion-LuCI template and browser compatibility"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-3cat",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-acl",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-acme",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "hardware_access",
+   "process_execution",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-adblock-fast",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "procd_service",
+   "firewall_ownership",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-adguardhome",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-advanced-reboot",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "hardware_access",
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "acl",
+   "procd_service",
+   "boot_kernel"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "block direct boot/kernel/firmware mutations; Armbian only"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-airplay2",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-amule",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-antiblock",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-apinger",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-appfilter",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-aria2",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-arpbind",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-attendedsysupgrade",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "boot_kernel",
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "hardware_access",
+   "acl",
+   "process_execution"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "block direct boot/kernel/firmware mutations; Armbian only"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-autoreboot",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-babeld",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-banip",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "uci",
+   "process_execution",
+   "procd_service",
+   "firewall_ownership",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-bcp38",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-bird-babel",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "procd_service",
+   "storage_mutation",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-bitsrunlogin-go",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-bmx6",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-bmx7",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cd8021x",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "procd_service",
+   "process_execution"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cifs-mount",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "storage_mutation",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cjdns",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "acl",
+   "uci",
+   "process_execution",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-clamav",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cloudflared",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-commands",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-coovachilli",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-cpulimit",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "acl",
+   "storage_mutation",
+   "process_execution",
+   "procd_service",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-crowdsec-firewall-bouncer",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-csshnpd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-dae",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "file_access",
+   "procd_service",
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-daed",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-dawn",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ddns-go",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-docker",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "storage_mutation",
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "firewall_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-dufs",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-dump1090",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-email",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-eoip",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-eqos",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-example",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "process_execution"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-filebrowser",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-filebrowser-go",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-filemanager",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-frpc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-frps",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-fwknopd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "firewall_ownership",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-gost",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-gps",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-hnet",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-homeproxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "firewall_ownership",
+   "ubus_rpc",
+   "acl",
+   "process_execution",
+   "network_ownership",
+   "hardware_access",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-https-dns-proxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "hardware_access",
+   "ubus_rpc",
+   "uci",
+   "acl",
+   "process_execution",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ipsec-vpnd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-k3screenctrl",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-keepalived",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "ubus_rpc",
+   "boot_kernel",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "block direct boot/kernel/firmware mutations; Armbian only"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ksmbd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "storage_mutation",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ledtrig-rssi",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ledtrig-switch",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ledtrig-usbport",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-librespeed",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-libreswan",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-lorawan-basicstation",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-lxc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl",
+   "hardware_access",
+   "storage_mutation"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-microsocks",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-mosquitto",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-music-remote-center",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-n2n",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-natmap",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-nextdns",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ngrokc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "procd_service",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-njitclient",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "procd_service",
+   "process_execution",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-nlbwmon",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "file_access",
+   "process_execution",
+   "hardware_access",
+   "uci",
+   "storage_mutation",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-nps",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ocserv",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-oled",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "storage_mutation",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-olsr",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl",
+   "network_ownership",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-olsr-services",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-olsr-viz",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-olsrd2",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-omcproxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-openclash",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "firewall_ownership",
+   "hardware_access",
+   "ubus_rpc",
+   "file_access",
+   "package_manager",
+   "acl",
+   "boot_kernel",
+   "storage_mutation"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "block direct boot/kernel/firmware mutations; Armbian only",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-openlist",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-openthread",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-openvpn-server",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-openwisp",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-oscam",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-p910nd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-pagekitec",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-passwall",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "firewall_ownership",
+   "storage_mutation",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl",
+   "package_manager",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-pbr",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "procd_service",
+   "network_ownership",
+   "firewall_ownership",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-pppoe-relay",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-pppoe-server",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl",
+   "firewall_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-privoxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ps3netsrv",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-qbittorrent",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-qos-legacy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "firewall_ownership",
+   "uci",
+   "acl",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-qosify",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "process_execution",
+   "hardware_access",
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "procd_service",
+   "network_ownership",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-radicale3",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ramfree",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "acl",
+   "uci",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-rclone",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-rp-pppoe-server",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-rtp2httpd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-rustdesk-server",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "procd_service",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-scutclient",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "procd_service",
+   "network_ownership",
+   "hardware_access",
+   "acl",
+   "package_manager"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ser2net",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "hardware_access",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-sfp-info",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-shunt",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl",
+   "firewall_ownership",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-smartdns",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-snmpd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "uci",
+   "process_execution",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-softether",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-softethervpn",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-spotifyd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-squid",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-sshtunnel",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "file_access",
+   "process_execution",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-strongswan-swanctl",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "ubus_rpc",
+   "acl",
+   "process_execution",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-syncdial",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-sysuh3c",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-timewol",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-tinyproxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-tor",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-transmission",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-travelmate",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "uci",
+   "procd_service",
+   "network_ownership",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ttyd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ua2f",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-uapi",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl",
+   "hardware_access",
+   "storage_mutation"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-udpxy",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-uhttpd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-unblockneteasemusic",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "firewall_ownership",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "procd_service",
+   "hardware_access",
+   "acl",
+   "package_manager"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-upnp",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-usb-printer",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-usteer",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "file_access",
+   "procd_service",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-ustreamer",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-v2raya",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-vlmcsd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "file_access",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-vsftpd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "acl",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-wechatpush",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl",
+   "ubus_rpc",
+   "file_access",
+   "process_execution",
+   "package_manager",
+   "hardware_access",
+   "storage_mutation",
+   "procd_service"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-weechat",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "procd_service",
+   "acl",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "review systemd unit or existing service"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-wifihistory",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "hardware_access",
+   "process_execution",
+   "acl",
+   "storage_mutation"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Nexus Hub ownership and destructive-operation protection"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-wifischedule",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "process_execution",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-xfrpc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "acl",
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-xinetd",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "file_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-xlnetacc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "hardware_access",
+   "acl",
+   "ubus_rpc",
+   "network_ownership"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-app-zerotier",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl",
+   "file_access",
+   "process_execution",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-3g",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-autoip",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-batman-adv",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "acl",
+   "uci",
+   "ubus_rpc"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "Armbian driver capability check"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-external",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-gre",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-hnet",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-ipip",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-ipv6",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-minieap",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-ncm",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-nebula",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-openconnect",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-openfortivpn",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-openthread",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-ppp",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "hardware_access",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-pppossh",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-quectel",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "ubus_rpc",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-relay",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-sstp",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-unet",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-vpnc",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-vti",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-vxlan",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "native-observer",
+  "surfaces": [
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-xfrm",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-proto-yggdrasil",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-theme-footstrap",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "process_execution",
+   "package_manager",
+   "hardware_access",
+   "acl",
+   "storage_mutation",
+   "boot_kernel"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "block direct boot/kernel/firmware mutations; Armbian only",
+   "Nexus Hub ownership and destructive-operation protection",
+   "Axion-LuCI template and browser compatibility"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
+  "name": "luci-theme-material",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "process_execution",
+   "firewall_ownership",
+   "hardware_access"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy",
+   "single network owner, rollback and recovery",
+   "Axion-LuCI template and browser compatibility"
+  ],
+  "full_port_status": "not validated"
+ }
+]
