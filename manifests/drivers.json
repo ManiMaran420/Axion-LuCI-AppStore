@@ -1,0 +1,15 @@
+{
+ "kmod-nvme":["nvme","nvme_core"],
+ "kmod-usb-net-qmi-wwan":["qmi_wwan"],
+ "kmod-usb-net-cdc-mbim":["cdc_mbim"],
+ "kmod-usb-serial-option":["option"],
+ "kmod-usb-wdm":["cdc_wdm"],
+ "kmod-mt7915e":["mt7915e"],
+ "kmod-mt76":["mt76"],
+ "kmod-mac80211":["mac80211"],
+ "kmod-cfg80211":["cfg80211"],
+ "kmod-nft-core":["nf_tables"],
+ "kmod-wireguard":["wireguard"],
+ "kmod-nft-offload":["nft_flow_offload"],
+ "kmod-thermal":["thermal"]
+}

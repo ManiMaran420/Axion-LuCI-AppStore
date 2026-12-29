@@ -16,6 +16,8 @@ try:
     r=call('install',package=name,version=v)
     assert r['state'][name]['installed']==v,r['logs']
     assert b'function disk' in web.urlopen(url+'/disk.js').read()
+    from browser import exercise
+    exercise(url,key)
     assert not call('remove',package=name)['state'][name]['installed']
 finally:
     subprocess.run(['sudo','kill','-TERM','--','-'+str(p.pid)],check=False)

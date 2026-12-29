@@ -6,6 +6,7 @@ LIB='usr/lib/axion/'
 PREFIX='opt/axion-luci/share/'
 profiles=json.loads(Path('adapters/profiles.json').read_text())
 mapping=json.loads(Path('manifests/dependencies.json').read_text())
+drivers=json.loads(Path('manifests/drivers.json').read_text())
 version='0.1.'+os.getenv('GITHUB_RUN_NUMBER','0')+'.'+os.getenv('GITHUB_RUN_ATTEMPT','1')
 def digest(b): return hashlib.sha256(b).hexdigest()
 
@@ -21,6 +22,10 @@ def build(name, files, depends, source=None):
             dest.write_text(data)
             if key.startswith('usr/bin/'): dest.chmod(0o755)
         (root/'DEBIAN').mkdir()
+        if source:
+            guard=root/'DEBIAN/preinst'
+            guard.write_text(Path('security/preinst').read_text())
+            guard.chmod(0o755)
         (root/'DEBIAN/control').write_text(f"""Package: {name}
 Version: {version}
 Architecture: arm64
@@ -34,6 +39,7 @@ Description: Axion OS TEST {name} for Armbian
 
 def convert(row):
     name=row['name']
+    if row['drivers']: raise ValueError('Kernel capability and hardware review required')
     if name not in profiles: raise ValueError('No reviewed adapter')
     if row['license']!='Apache-2.0': raise ValueError('License review required')
     view,fn,expected,category,summary=profiles[name]
@@ -62,6 +68,7 @@ def main():
         for row in feed['apps']:
             rows.append(row)
             row['mapping']={k:mapping.get(k) for k in (x.lstrip('+') for x in row['dependencies'].split())}
+            row['drivers']={k:drivers.get(k) for k in re.findall(r'kmod-[a-zA-Z0-9+.-]+',row['dependencies'])}
             row['url']='https://github.com/'+row['repo']+'/tree/'+row['commit']+'/'+row['path']
             row.update(status='quarantined',category='Themes' if row['name'].startswith('luci-theme') else 'Utilities')
             if row['name'] in selected:
@@ -77,7 +84,9 @@ def main():
     catalog=json.dumps(rows,ensure_ascii=False,indent=1)
     (OUT/'catalog.json').write_text(catalog)
     if selected!=profiles.keys(): raise SystemExit('Regression gate: missing baseline port')
-    build('axion-compat',{LIB+'axion.py':Path('compat/axion.py').read_text()},'python3, util-linux')
+    build('axion-compat',{LIB+'axion.py':Path('compat/axion.py').read_text(),
+        LIB+'hardware.py':Path('compat/hardware.py').read_text(),LIB+'drivers.json':Path('manifests/drivers.json').read_text(),
+        **{'usr/lib/systemd/system/'+p.name:p.read_text() for p in Path('compat').glob('axion-driver-check.*')}},'python3, util-linux')
     build('axion-appstore',{LIB+'catalog.json':catalog,LIB+'index.html':Path('appstore/index.html').read_text(),
         'usr/bin/axion-appstore':Path('appstore/server.py').read_text(),
         PREFIX+'luci/menu.d/axion-store.json':Path('appstore/menu.json').read_text(),

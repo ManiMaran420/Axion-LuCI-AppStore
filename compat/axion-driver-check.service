@@ -1,0 +1,12 @@
+[Unit]
+Description=Axion kernel inventory at boot and after kernel changes
+After=local-fs.target
+[Service]
+Type=oneshot
+DynamicUser=yes
+ProtectSystem=strict
+ProtectHome=yes
+NoNewPrivileges=yes
+ExecStart=/usr/bin/python3 -I /usr/lib/axion/hardware.py
+[Install]
+WantedBy=multi-user.target

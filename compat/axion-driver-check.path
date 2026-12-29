@@ -1,0 +1,6 @@
+[Unit]
+Description=Recheck driver inventory on kernel tree changes
+[Path]
+PathChanged=/lib/modules
+[Install]
+WantedBy=multi-user.target

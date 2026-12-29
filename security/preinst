@@ -1,0 +1,4 @@
+#!/bin/sh
+set -eu
+[ "$(uname -m)" = aarch64 ] || exit 1
+[ -r /proc/interrupts ] && [ -d /sys/block ] || exit 1
