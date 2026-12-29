@@ -1,0 +1,434 @@
+{
+  "axion-luci-app-3ginfo-lite-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-adblock-fast-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-adblock-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-aria2-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-babeld-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-chrony-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-cifs-mount-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-clamav-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 2,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-cpufreq-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-cpulimit-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-ddns-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-diskman-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-docker-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-dockerman-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-fancontrol-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 2,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-firewall-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-gps-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 2,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-https-dns-proxy-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-keepalived-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-ksmbd-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-ledtrig-usbport-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-lldpd-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-lxc-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-minidlna-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-modemband-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-mosquitto-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-mwan3-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-netdata-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 3,
+    "service_count": 1,
+    "readable_probe_count": 3
+  },
+  "axion-luci-app-nfs-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-nlbwmon-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-nut-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 2,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-openvpn-server-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-package-manager-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-pbr-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-privoxy-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-qbittorrent-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-qos-legacy-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-qosify-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-radicale3-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-ramfree-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-rclone-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-samba4-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 2,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-ser2net-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-sfp-info-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-smartdns-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-sms-tool-js-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-snmpd-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-sqm-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-squid-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-statistics-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 3,
+    "service_count": 1,
+    "readable_probe_count": 3
+  },
+  "axion-luci-app-syncthing-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-tailscale-community-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-tinyproxy-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-transmission-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-unbound-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-usteer-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-vnstat2-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-vsftpd-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 0,
+    "service_count": 1,
+    "readable_probe_count": 0
+  },
+  "axion-luci-app-watchcat-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-wifihistory-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-app-wifischedule-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-app-zerotier-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-proto-gre-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-ipip-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-ipv6-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-proto-mbim-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-modemmanager-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-openvpn-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 1,
+    "readable_probe_count": 1
+  },
+  "axion-luci-proto-ppp-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 1,
+    "service_count": 0,
+    "readable_probe_count": 1
+  },
+  "axion-luci-proto-qmi-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 1,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-vxlan-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 2
+  },
+  "axion-luci-proto-wireguard-observer": {
+    "scope": "Native read-only observer. No upstream configuration features or hardware certification.",
+    "probe_count": 2,
+    "service_count": 0,
+    "readable_probe_count": 1
+  }
+}

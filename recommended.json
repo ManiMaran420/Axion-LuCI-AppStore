@@ -39,13 +39,13 @@
   "description": "Monitor and configure modem profiles, signal, SIM, APN and RAT.",
   "purpose": "Quectel RM520N-GL on MBIM or QMI with native modem ownership.",
   "requirements": "USB enumeration, ModemManager, live SIM",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-modemmanager",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/protocols/luci-proto-modemmanager",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -55,6 +55,23 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-proto-modemmanager-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem",
+    "links"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -67,7 +84,7 @@
   "description": "Monitor RSRP, RSRQ, SINR, network type and serving cell.",
   "purpose": "Track NSA/SA signal and carrier performance.",
   "requirements": "RM520N-GL detected",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -77,6 +94,22 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-3ginfo-lite-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -89,7 +122,7 @@
   "description": "Read, send and manage SMS through ModemManager messaging.",
   "purpose": "Keep SIM messaging separate from network reconnect.",
   "requirements": "SMS-capable modem, authenticated send confirmation",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -99,6 +132,22 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-sms-tool-js-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -111,7 +160,7 @@
   "description": "Show supported bands and offer validated vendor-specific selection.",
   "purpose": "Protect working B7/B3/n78 and modem recovery.",
   "requirements": "Modem-specific profile, lockout recovery",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -121,6 +170,22 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-modemband-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -133,13 +198,13 @@
   "description": "Native MBIM modem data-session support.",
   "purpose": "RM520N-GL preferred current USB composition.",
   "requirements": "cdc_mbim, cdc_wdm",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-mbim",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/protocols/luci-proto-mbim",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -149,6 +214,24 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-proto-mbim-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "libmbim-utils",
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem",
+    "usbdrivers"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -161,13 +244,13 @@
   "description": "Native QMI session support where modem composition permits.",
   "purpose": "Alternative to MBIM, with a single modem controller.",
   "requirements": "qmi_wwan, cdc_wdm",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-qmi",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/protocols/luci-proto-qmi",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -177,6 +260,24 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-proto-qmi-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "libqmi-utils",
+    "modemmanager"
+   ],
+   "units": [
+    "ModemManager.service"
+   ],
+   "probes": [
+    "modem",
+    "usbdrivers"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 2
  },
  {
@@ -189,13 +290,13 @@
   "description": "Zone policy, forwarding, traffic rules, NAT and port forwards.",
   "purpose": "One managed ruleset coexisting with Docker.",
   "requirements": "Validated rollback and ruleset ownership",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-firewall",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-firewall",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -205,6 +306,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-firewall-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "nftables"
+   ],
+   "units": [
+    "nftables.service"
+   ],
+   "probes": [
+    "firewall"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 4
  },
  {
@@ -232,13 +349,13 @@
   "description": "Recursive caching resolver with DNSSEC.",
   "purpose": "Alternative upstream DNS resolver, avoid port overlap.",
   "requirements": "DNS ownership defined",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-unbound",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-unbound",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -248,6 +365,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-unbound-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "unbound"
+   ],
+   "units": [
+    "unbound.service"
+   ],
+   "probes": [
+    "dns"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 5
  },
  {
@@ -260,13 +393,13 @@
   "description": "Domain filtering and allowlists integrated with the chosen local resolver.",
   "purpose": "Network-wide filtering without competing resolvers.",
   "requirements": "Single DNS owner, validated reload",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-adblock",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-adblock",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -276,6 +409,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-adblock-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "dnsmasq"
+   ],
+   "units": [
+    "dnsmasq.service"
+   ],
+   "probes": [
+    "dns"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 5
  },
  {
@@ -288,13 +437,13 @@
   "description": "Publish changing WAN addresses to supported DNS providers.",
   "purpose": "Remote access with explicit credentials and CGNAT awareness.",
   "requirements": "Provider account and protected secrets",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ddns",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-ddns",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -304,6 +453,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-ddns-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "ddclient"
+   ],
+   "units": [
+    "ddclient.service"
+   ],
+   "probes": [
+    "links"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 11
  },
  {
@@ -316,13 +481,13 @@
   "description": "Manage secure tunnels, peers, routes and keys.",
   "purpose": "Low-overhead VPN for remote access to the router.",
   "requirements": "Armbian wireguard capability, rollback",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-wireguard",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/protocols/luci-proto-wireguard",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -332,6 +497,21 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-proto-wireguard-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "wireguard-tools"
+   ],
+   "units": [],
+   "probes": [
+    "links",
+    "wireguard"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 3
  },
  {
@@ -344,13 +524,13 @@
   "description": "Manage client tunnel configuration and connections.",
   "purpose": "Compatibility with existing VPN infrastructure.",
   "requirements": "Native service and certificate management",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-openvpn",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/protocols/luci-proto-openvpn",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -360,6 +540,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-proto-openvpn-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "openvpn"
+   ],
+   "units": [
+    "openvpn.service"
+   ],
+   "probes": [
+    "links"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 3
  },
  {
@@ -372,13 +568,13 @@
   "description": "Manage overlay access, status and route advertisement.",
   "purpose": "Remote access behind carrier NAT.",
   "requirements": "Authorized vendor repository, firewall coordination",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-tailscale-community",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-tailscale-community",
     "license": "",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -388,6 +584,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-tailscale-community-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "tailscale"
+   ],
+   "units": [
+    "tailscaled.service"
+   ],
+   "probes": [
+    "links"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 3
  },
  {
@@ -400,13 +612,13 @@
   "description": "Manage traffic shaping and latency under load.",
   "purpose": "Reduce bufferbloat on variable-speed 5G connections.",
   "requirements": "CAKE or fq_codel available, throughput tests",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-sqm",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-sqm",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -416,6 +628,21 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-sqm-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "iproute2"
+   ],
+   "units": [],
+   "probes": [
+    "qdisc",
+    "traffic"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 0
  },
  {
@@ -428,13 +655,13 @@
   "description": "Monitor WAN health and fail over between uplinks.",
   "purpose": "Coordinate 5G and Ethernet without competing route managers.",
   "requirements": "Routing policy and rollback",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-mwan3",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-mwan3",
     "license": "GPL-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -444,6 +671,21 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-mwan3-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "iproute2"
+   ],
+   "units": [],
+   "probes": [
+    "links",
+    "routes"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 0
  },
  {
@@ -456,13 +698,13 @@
   "description": "Track traffic usage and per-interface history.",
   "purpose": "Track 5G data allowance and wired traffic.",
   "requirements": "Stable interface identity",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-vnstat2",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-vnstat2",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -472,6 +714,24 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-vnstat2-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "vnstat",
+    "vnstati"
+   ],
+   "units": [
+    "vnstat.service"
+   ],
+   "probes": [
+    "traffic",
+    "vnstat"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 7
  },
  {
@@ -484,7 +744,7 @@
   "description": "Explore system, disk and network performance dashboards.",
   "purpose": "Use constrained retention for 2 GB RAM.",
   "requirements": "Resource budget and port check",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -494,6 +754,24 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-netdata-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "netdata"
+   ],
+   "units": [
+    "netdata.service"
+   ],
+   "probes": [
+    "load",
+    "thermal",
+    "traffic"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 7
  },
  {
@@ -506,13 +784,13 @@
   "description": "Collect and graph CPU, RAM, network and temperature history.",
   "purpose": "Use limited sampling and storage retention.",
   "requirements": "Defined metric owner",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-statistics",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-statistics",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -522,6 +800,25 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-statistics-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "collectd",
+    "rrdtool"
+   ],
+   "units": [
+    "collectd.service"
+   ],
+   "probes": [
+    "load",
+    "thermal",
+    "traffic"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 7
  },
  {
@@ -538,9 +835,9 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-irqbalance",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-irqbalance",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -552,7 +849,10 @@
   "source_count": 2,
   "package": "axion-luci-app-irqbalance",
   "adapter": "parseInterrupts",
-  "deb_version": "0.1.5.1",
+  "deb_version": "0.1.6.1",
+  "scope": "upstream-partial",
+  "observer_profile": null,
+  "full_port_status": "not validated",
   "image_tile": 7
  },
  {
@@ -565,7 +865,7 @@
   "description": "Monitor temperatures and PWM, edit the five-point fan curve through the existing controller.",
   "purpose": "Preserve inverted PWM and CPU/NVMe sensors.",
   "requirements": "Physical fan and independent overheat protection",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -575,6 +875,23 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-fancontrol-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "fancontrol"
+   ],
+   "units": [
+    "r3-control@fan.service",
+    "r3-fan-web.service"
+   ],
+   "probes": [
+    "thermal"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 13
  },
  {
@@ -587,7 +904,7 @@
   "description": "View frequency, governor and supported limits.",
   "purpose": "Preserve thermal and clock constraints.",
   "requirements": "Armbian cpufreq support",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -597,6 +914,20 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-cpufreq-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "linux-cpupower"
+   ],
+   "units": [],
+   "probes": [
+    "cpufreq"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 6
  },
  {
@@ -624,13 +955,13 @@
   "description": "Monitor link health and plan recovery actions.",
   "purpose": "Prevent repeated reboots or competing modem resets.",
   "requirements": "Recovery policy and backoff",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-watchcat",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-watchcat",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -640,6 +971,21 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-watchcat-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "iputils-ping"
+   ],
+   "units": [],
+   "probes": [
+    "links",
+    "routes"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 7
  },
  {
@@ -656,9 +1002,9 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-wol",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-wol",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -680,13 +1026,13 @@
   "description": "Show LLDP neighbor and interface information.",
   "purpose": "Identify connected 2.5 GbE switches.",
   "requirements": "Approved discovery scope",
-  "status": "planned",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-lldpd",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-lldpd",
     "license": "MIT",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -696,6 +1042,23 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-lldpd-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "lldpd"
+   ],
+   "units": [
+    "lldpd.service"
+   ],
+   "probes": [
+    "links",
+    "lldp"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 0
  },
  {
@@ -708,13 +1071,13 @@
   "description": "Show and configure native time synchronization.",
   "purpose": "Accurate logs, certificates and package verification.",
   "requirements": "One NTP service owner",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-chrony",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-chrony",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -724,6 +1087,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-chrony-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "chrony"
+   ],
+   "units": [
+    "chrony.service"
+   ],
+   "probes": [
+    "time"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 6
  },
  {
@@ -740,9 +1119,9 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-hd-idle",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-hd-idle",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -754,7 +1133,10 @@
   "source_count": 2,
   "package": "axion-luci-app-hd-idle",
   "adapter": "disk",
-  "deb_version": "0.1.5.1",
+  "deb_version": "0.1.6.1",
+  "scope": "upstream-partial",
+  "observer_profile": null,
+  "full_port_status": "not validated",
   "image_tile": 8
  },
  {
@@ -767,7 +1149,7 @@
   "description": "Inventory disks, partitions, mounts and health.",
   "purpose": "Protect 256 GB eMMC boot and 2 TB NVMe data.",
   "requirements": "Backups and separate destructive-operation authorization",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -777,6 +1159,21 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-diskman-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "util-linux",
+    "smartmontools"
+   ],
+   "units": [],
+   "probes": [
+    "storage"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 8
  },
  {
@@ -789,13 +1186,13 @@
   "description": "Share authorized folders over the LAN.",
   "purpose": "NAS access from Windows and Linux.",
   "requirements": "Existing NAS owner and ACL policy",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-samba4",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-samba4",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -805,6 +1202,23 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-samba4-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "samba"
+   ],
+   "units": [
+    "smbd.service",
+    "nmbd.service"
+   ],
+   "probes": [
+    "storage"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 8
  },
  {
@@ -817,7 +1231,7 @@
   "description": "Manage native Linux network file exports.",
   "purpose": "Share NAS storage with trusted clients.",
   "requirements": "Export rules and firewall coordination",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -827,6 +1241,22 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-nfs-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "nfs-kernel-server"
+   ],
+   "units": [
+    "nfs-server.service"
+   ],
+   "probes": [
+    "storage"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 8
  },
  {
@@ -839,13 +1269,13 @@
   "description": "Manage container workloads through Nexus Hub.",
   "purpose": "Avoid duplicate Docker daemon and port conflicts.",
   "requirements": "Existing CasaOS/Nexus installation",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-dockerman",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-dockerman",
     "license": "AGPL-3.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -855,6 +1285,23 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-dockerman-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "docker.io"
+   ],
+   "units": [
+    "docker.service"
+   ],
+   "probes": [
+    "storage",
+    "load"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 11
  },
  {
@@ -867,13 +1314,13 @@
   "description": "Serve indexed media over the local network.",
   "purpose": "Use existing NAS paths with read-only mounts where possible.",
   "requirements": "Storage and port owner",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-minidlna",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-minidlna",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -883,6 +1330,22 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-minidlna-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "minidlna"
+   ],
+   "units": [
+    "minidlna.service"
+   ],
+   "probes": [
+    "storage"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 9
  },
  {
@@ -895,7 +1358,7 @@
   "description": "Sync approved data folders between devices.",
   "purpose": "Use NVMe capacity and protect application secrets.",
   "requirements": "Storage ACLs and device trust",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "immortalwrt/luci",
@@ -905,6 +1368,22 @@
    }
   ],
   "source_count": 1,
+  "package": "axion-luci-app-syncthing-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "syncthing"
+   ],
+   "units": [
+    "syncthing.service"
+   ],
+   "probes": [
+    "storage"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 8
  },
  {
@@ -917,13 +1396,13 @@
   "description": "Monitor UPS status and configure power-loss behavior.",
   "purpose": "Protect router and NAS during power failures.",
   "requirements": "Compatible UPS and shutdown tests",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-nut",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-nut",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -933,6 +1412,23 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-nut-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "nut"
+   ],
+   "units": [
+    "nut-monitor.service",
+    "nut-server.service"
+   ],
+   "probes": [
+    "thermal"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 6
  },
  {
@@ -945,13 +1441,13 @@
   "description": "Report signed Debian updates and package history.",
   "purpose": "Keep kernel updates with Armbian; never import WRT firmware.",
   "requirements": "Reviewed update and recovery procedure",
-  "status": "external-owner",
+  "status": "built",
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-package-manager",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/applications/luci-app-package-manager",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
@@ -961,6 +1457,21 @@
    }
   ],
   "source_count": 2,
+  "package": "axion-luci-app-package-manager-observer",
+  "adapter": "observer",
+  "deb_version": "0.1.6.1",
+  "scope": "native-observer",
+  "observer_profile": {
+   "packages": [
+    "apt",
+    "dpkg"
+   ],
+   "units": [],
+   "probes": [
+    "os"
+   ]
+  },
+  "full_port_status": "not validated",
   "image_tile": 6
  },
  {
@@ -977,9 +1488,9 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/themes/luci-theme-bootstrap",
+    "url": "https://github.com/openwrt/luci/tree/5c4977744c70af10915ec050c7bb9d12d7236b1b/themes/luci-theme-bootstrap",
     "license": "Apache-2.0",
-    "commit": "1db0ae9141363f166bcca188f8cbf3d4cce9a7d8"
+    "commit": "5c4977744c70af10915ec050c7bb9d12d7236b1b"
    },
    {
     "repo": "immortalwrt/luci",
