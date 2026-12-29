@@ -60,6 +60,18 @@ def convert(row):
     files={doc+path.name:js,doc+'Makefile':(src/'Makefile').read_text(),LIB+fn+'.js':code}
     build(package,files,'axion-compat'+(', util-linux' if fn=='disk' else ''),row)
 
+def category(name):
+    for group,pattern in [
+        ('Themes','luci-theme-'),('Wireless','wifi|wlan|wireless|wifischedule'),
+        ('5G and LTE','modem|qmi|mbim|sms|3g|4g|5g|lte'),('VPN','vpn|wireguard|tailscale|zerotier'),
+        ('Firewall','firewall|banip|nft|iptables'),('DNS and DHCP','dns|dhcp|adblock|unbound'),
+        ('Monitoring','stat|monitor|collectd|irqbalance|watchcat|nlbw'),
+        ('Storage','disk|samba|hd-idle|nfs|mount|usb|ksmbd'),('Multimedia','dlna|music|mpd|mjpg'),
+        ('Network','luci-proto-|network|route|babel|olsr|mwan|upnp|qos|sqm|lldp'),
+        ('System','system|reboot|upgrade|power|led|attended'),('Services','server|http|ssh|ftp|cron|aria2')]:
+        if re.search(pattern,name):return group
+    return 'Utilities'
+
 def main():
     (OUT/'pool').mkdir(exist_ok=False)
     rows=[]
@@ -70,7 +82,7 @@ def main():
             row['mapping']={k:mapping.get(k) for k in (x.lstrip('+') for x in row['dependencies'].split())}
             row['drivers']={k:drivers.get(k) for k in re.findall(r'kmod-[a-zA-Z0-9+.-]+',row['dependencies'])}
             row['url']='https://github.com/'+row['repo']+'/tree/'+row['commit']+'/'+row['path']
-            row.update(status='quarantined',category='Themes' if row['name'].startswith('luci-theme') else 'Utilities')
+            row.update(status='quarantined',category=category(row['name']))
             if row['name'] in selected:
                 row['reason']='Alternative upstream for selected port'
                 continue

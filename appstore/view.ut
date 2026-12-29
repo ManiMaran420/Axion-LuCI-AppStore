@@ -1,5 +1,5 @@
 {% include('header') %}
 <h2>Axion App Store</h2>
-<p>On the router run <code>sudo axion-appstore</code>. Forward port 18861 over SSH, then enter the one-time session key shown in your terminal.</p>
+<p>On the router run <code>sudo axion-appstore</code>. Forward port 18861 over SSH, then enter the session key shown in your terminal.</p>
 <a class="btn" href="http://127.0.0.1:18861/" target="_blank" rel="noopener noreferrer">Open local store</a>
 {% include('footer') %}

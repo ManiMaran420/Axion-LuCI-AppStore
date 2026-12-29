@@ -15,3 +15,4 @@ gpg --batch --yes --clearsign -o "$dst/InRelease" "$dst/Release"
 gpg --batch --yes -ab -o "$dst/Release.gpg" "$dst/Release"
 gpgv --keyring "$PWD/axion.gpg" "$dst/InRelease"
 sha256sum pool/*.deb *.json > SHA256SUMS
+gpg --batch --yes -ab -o SHA256SUMS.asc SHA256SUMS

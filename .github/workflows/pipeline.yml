@@ -16,6 +16,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
+      - run: PYTHONPATH=. python3 tests/policy.py
       - run: python3 upstream/sync.py
       - run: python3 converter/build.py
       - run: python3 security/check.py
@@ -41,7 +42,7 @@ jobs:
       - uses: actions/checkout@v6
         with:
           persist-credentials: false
-      - uses: actions/download-artifact@v5
+      - uses: actions/download-artifact@v6
         with:
           name: arm64-test
           path: out

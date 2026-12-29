@@ -1,0 +1,67 @@
+name: Reviewed MAIN packages
+on:
+  workflow_dispatch:
+    inputs:
+      snapshot:
+        description: Reviewed immutable distribution commit containing signed TEST
+        required: true
+      review:
+        description: URL of compatibility, hardware and security review
+        required: true
+concurrency: axion-distribution
+permissions:
+  contents: read
+jobs:
+  promote:
+    if: github.ref == 'refs/heads/main'
+    environment: axion-main
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - env:
+          SNAPSHOT: ${{ inputs.snapshot }}
+          REVIEW: ${{ inputs.review }}
+          TRUSTED: ${{ vars.AXION_TEST_FINGERPRINT }}
+        run: |
+          set -euo pipefail
+          [[ $SNAPSHOT =~ ^[0-9a-f]{40}$ && $REVIEW == "https://github.com/$GITHUB_REPOSITORY/"* ]]
+          grep -Fxq "$SNAPSHOT $REVIEW" manifests/main-approved.txt
+          bash apt-repository/branch.sh
+          git -C site fetch --depth=1 origin "$SNAPSHOT"
+          mkdir out
+          git -C site archive "$SNAPSHOT" test | tar -x --strip-components=1 -C out
+          [[ -n "$TRUSTED" ]]
+          gpgv --status-fd=1 --keyring "$PWD/out/axion.gpg" out/SHA256SUMS.asc out/SHA256SUMS > verification
+          grep -F "[GNUPG:] VALIDSIG $TRUSTED " verification
+          cd out
+          sha256sum -c SHA256SUMS
+          python3 - <<'PY'
+          import json,hashlib,pathlib
+          approved=set()
+          for c in json.load(open('sbom.json'))['components']:
+              p=pathlib.Path('pool')/(c['name']+'_'+c['version']+'_arm64.deb')
+              approved.add(p)
+              assert hashlib.sha256(p.read_bytes()).hexdigest()==c['hashes'][0]['content']
+          assert approved
+          for p in pathlib.Path('pool').glob('*.deb'):
+              if p not in approved: p.unlink()
+          PY
+          sha256sum pool/*.deb *.json > SHA256SUMS
+          touch passed
+          sudo apt-get install -y apt-utils dpkg-dev
+      - env:
+          SIGNING_KEY: ${{ secrets.AXION_MAIN_SIGNING_KEY }}
+          FINGERPRINT: ${{ vars.AXION_MAIN_FINGERPRINT }}
+        run: bash apt-repository/publish.sh main
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          SNAPSHOT: ${{ inputs.snapshot }}
+        run: |
+          gh auth setup-git
+          git -C site add main
+          git -C site commit -m "MAIN reviewed snapshot $SNAPSHOT"
+          git -C site push origin HEAD:distribution
