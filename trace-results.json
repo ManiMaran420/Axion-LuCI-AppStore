@@ -1,0 +1,506 @@
+{
+  "axion-luci-app-3ginfo-lite-observer": {
+    "read_open_attempts": 206,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-adblock-fast-observer": {
+    "read_open_attempts": 213,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-adblock-observer": {
+    "read_open_attempts": 213,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-aria2-observer": {
+    "read_open_attempts": 224,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-babeld-observer": {
+    "read_open_attempts": 167,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-chrony-observer": {
+    "read_open_attempts": 214,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-cifs-mount-observer": {
+    "read_open_attempts": 224,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-clamav-observer": {
+    "read_open_attempts": 250,
+    "write_open_or_mutation_attempts": 4,
+    "protected_write_attempts": 0,
+    "executions": 5,
+    "socket_connections": 2
+  },
+  "axion-luci-app-cpufreq-observer": {
+    "read_open_attempts": 105,
+    "write_open_or_mutation_attempts": 1,
+    "protected_write_attempts": 0,
+    "executions": 2,
+    "socket_connections": 0
+  },
+  "axion-luci-app-cpulimit-observer": {
+    "read_open_attempts": 107,
+    "write_open_or_mutation_attempts": 1,
+    "protected_write_attempts": 0,
+    "executions": 2,
+    "socket_connections": 0
+  },
+  "axion-luci-app-ddns-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-diskman-observer": {
+    "read_open_attempts": 260,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 0
+  },
+  "axion-luci-app-docker-observer": {
+    "read_open_attempts": 282,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-dockerman-observer": {
+    "read_open_attempts": 282,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-fancontrol-observer": {
+    "read_open_attempts": 216,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-firewall-observer": {
+    "read_open_attempts": 175,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-gps-observer": {
+    "read_open_attempts": 216,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-https-dns-proxy-observer": {
+    "read_open_attempts": 177,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 2
+  },
+  "axion-luci-app-keepalived-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-ksmbd-observer": {
+    "read_open_attempts": 279,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-ledtrig-usbport-observer": {
+    "read_open_attempts": 68,
+    "write_open_or_mutation_attempts": 0,
+    "protected_write_attempts": 0,
+    "executions": 1,
+    "socket_connections": 0
+  },
+  "axion-luci-app-lldpd-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-lxc-observer": {
+    "read_open_attempts": 162,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-minidlna-observer": {
+    "read_open_attempts": 279,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-modemband-observer": {
+    "read_open_attempts": 206,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-mosquitto-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-mwan3-observer": {
+    "read_open_attempts": 129,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-netdata-observer": {
+    "read_open_attempts": 173,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-nfs-observer": {
+    "read_open_attempts": 279,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-nlbwmon-observer": {
+    "read_open_attempts": 168,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-nut-observer": {
+    "read_open_attempts": 216,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-openvpn-server-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-package-manager-observer": {
+    "read_open_attempts": 141,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-pbr-observer": {
+    "read_open_attempts": 122,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 0
+  },
+  "axion-luci-app-privoxy-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-qbittorrent-observer": {
+    "read_open_attempts": 224,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-qos-legacy-observer": {
+    "read_open_attempts": 128,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-qosify-observer": {
+    "read_open_attempts": 128,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-radicale3-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-ramfree-observer": {
+    "read_open_attempts": 107,
+    "write_open_or_mutation_attempts": 1,
+    "protected_write_attempts": 0,
+    "executions": 2,
+    "socket_connections": 0
+  },
+  "axion-luci-app-rclone-observer": {
+    "read_open_attempts": 224,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-samba4-observer": {
+    "read_open_attempts": 334,
+    "write_open_or_mutation_attempts": 4,
+    "protected_write_attempts": 0,
+    "executions": 5,
+    "socket_connections": 2
+  },
+  "axion-luci-app-ser2net-observer": {
+    "read_open_attempts": 161,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-sfp-info-observer": {
+    "read_open_attempts": 121,
+    "write_open_or_mutation_attempts": 1,
+    "protected_write_attempts": 0,
+    "executions": 2,
+    "socket_connections": 0
+  },
+  "axion-luci-app-smartdns-observer": {
+    "read_open_attempts": 213,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-sms-tool-js-observer": {
+    "read_open_attempts": 206,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-snmpd-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-sqm-observer": {
+    "read_open_attempts": 128,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-squid-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-statistics-observer": {
+    "read_open_attempts": 209,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-syncthing-observer": {
+    "read_open_attempts": 279,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-tailscale-community-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-tinyproxy-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-transmission-observer": {
+    "read_open_attempts": 279,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-unbound-observer": {
+    "read_open_attempts": 213,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-app-usteer-observer": {
+    "read_open_attempts": 214,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-vnstat2-observer": {
+    "read_open_attempts": 204,
+    "write_open_or_mutation_attempts": 4,
+    "protected_write_attempts": 0,
+    "executions": 5,
+    "socket_connections": 1
+  },
+  "axion-luci-app-vsftpd-observer": {
+    "read_open_attempts": 159,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-app-watchcat-observer": {
+    "read_open_attempts": 129,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-app-wifihistory-observer": {
+    "read_open_attempts": 223,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-wifischedule-observer": {
+    "read_open_attempts": 214,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 1
+  },
+  "axion-luci-app-zerotier-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-proto-gre-observer": {
+    "read_open_attempts": 129,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-proto-ipip-observer": {
+    "read_open_attempts": 129,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-proto-ipv6-observer": {
+    "read_open_attempts": 112,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-proto-mbim-observer": {
+    "read_open_attempts": 242,
+    "write_open_or_mutation_attempts": 4,
+    "protected_write_attempts": 0,
+    "executions": 5,
+    "socket_connections": 2
+  },
+  "axion-luci-proto-modemmanager-observer": {
+    "read_open_attempts": 223,
+    "write_open_or_mutation_attempts": 3,
+    "protected_write_attempts": 0,
+    "executions": 4,
+    "socket_connections": 2
+  },
+  "axion-luci-proto-openvpn-observer": {
+    "read_open_attempts": 176,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 1
+  },
+  "axion-luci-proto-ppp-observer": {
+    "read_open_attempts": 121,
+    "write_open_or_mutation_attempts": 1,
+    "protected_write_attempts": 0,
+    "executions": 2,
+    "socket_connections": 0
+  },
+  "axion-luci-proto-qmi-observer": {
+    "read_open_attempts": 242,
+    "write_open_or_mutation_attempts": 4,
+    "protected_write_attempts": 0,
+    "executions": 5,
+    "socket_connections": 2
+  },
+  "axion-luci-proto-vxlan-observer": {
+    "read_open_attempts": 129,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  },
+  "axion-luci-proto-wireguard-observer": {
+    "read_open_attempts": 121,
+    "write_open_or_mutation_attempts": 2,
+    "protected_write_attempts": 0,
+    "executions": 3,
+    "socket_connections": 0
+  }
+}

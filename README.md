@@ -1,6 +1,6 @@
 # Axion OS · Compatibility dashboard
 
-[Run 52507703000](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52507703000) · ARM64 smoke passed
+[Run 52544081754](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52544081754) · ARM64 smoke passed
 
 | LuCI source entries | Count |
 |---|---:|
@@ -15,6 +15,6 @@
 | Incompatible or unreviewed, including duplicate sources | 274 |
 | Published in signed TEST | 0 |
 
-[Unique application catalogue](apps.json) · [Dependency assessment](assessment.json) · [Full port work queue](migration-queue.json) · [Observer tests](observer-tests.json) · [Board recommendations](recommended.json) · [Category illustrations](categories.webp) · [Catalogue and quarantine reasons](catalog.json) · [Source pins and security-related commit candidates](discovery.json) · [Metadata changes](changes.json)
+[Unique application catalogue](apps.json) · [Dependency assessment](assessment.json) · [Individual ACTF contracts](contracts.json) · [Observer dynamic traces](trace-results.json) · [Full port work queue](migration-queue.json) · [Observer tests](observer-tests.json) · [Board recommendations](recommended.json) · [Category illustrations](categories.webp) · [Catalogue and quarantine reasons](catalog.json) · [Source pins and security-related commit candidates](discovery.json) · [Metadata changes](changes.json)
 
-Counts exclude the two infrastructure packages. A failed discovery may leave links pointing to the last complete report. No hardware certification.
+Counts exclude infrastructure packages. A failed discovery may leave links pointing to the last complete report. No hardware certification.
