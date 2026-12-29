@@ -46,3 +46,7 @@ Special thanks to the [OpenWrt](https://github.com/openwrt), [ImmortalWrt](https
 
 [40 board-specific app recommendations and owners](docs/RECOMMENDED-APPS.md).
 The store includes original category illustrations, searchable recommended apps, detailed proposed dependencies, source links, hardware requirements and compatibility labels. Only the tested partial ports can be installed from the store.
+
+## Whole-catalogue assessment and native observers
+
+[Full catalogue coverage and conversion requirements](docs/FULL-CATALOGUE.md). The catalogue groups every discovered name and preserves every upstream variant. A set of original native read-only observers expands coverage to service state and board/network telemetry. These have distinct package names ending in `-observer`; no full upstream application is claimed operational yet.

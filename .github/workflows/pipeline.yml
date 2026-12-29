@@ -17,7 +17,9 @@ jobs:
         with:
           persist-credentials: false
       - run: PYTHONPATH=. python3 tests/policy.py
+      - run: PYTHONPATH=. python3 tests/test_assessment.py
       - run: python3 upstream/sync.py
+      - run: sudo apt-get update
       - run: python3 converter/build.py
       - run: python3 security/check.py
       - run: sudo apt-get install -y apt-utils dpkg-dev
@@ -76,4 +78,4 @@ jobs:
           test -f out/passed
           cd out
           sha256sum -c SHA256SUMS
-          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial read-only ports. No physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png
+          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png

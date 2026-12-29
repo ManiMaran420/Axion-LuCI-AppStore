@@ -16,4 +16,6 @@ for deb in Path('out/pool').glob('*.deb'):
                 data=archive.extractfile(m).read()
                 assert not data.startswith(b'\x7fELF') and b'BEGIN PRIVATE KEY' not in data
 for row in json.load(open('out/catalog.json')):
-    if row['status']=='built': assert row['license']=='Apache-2.0'
+    if row['status']=='built' and row.get('scope')=='upstream-partial': assert row['license']=='Apache-2.0'
+    if row.get('scope')=='native-observer':
+        assert row['package'].endswith('-observer') and row['adapter']=='observer'

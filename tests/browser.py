@@ -15,10 +15,19 @@ def exercise(url,key):
         assert page.locator('article').count()>=40
         page.fill('#search','Modem Manager')
         assert page.locator('article').count()==1
-        assert page.locator('article button').count()==0
+        assert page.locator('article').get_by_text('TEST · native observer').count()==1
         page.fill('#search','')
         page.select_option('#scope',label='Ports')
         assert page.locator('article').count()==2
+        page.select_option('#scope',label='All sources')
+        count=int(page.locator('#message').inner_text().split(' of ')[1].split(' ')[0])
+        assert count>=200
+        page.select_option('#scope',label='Native observers')
+        assert page.locator('article').count()==24
+        page.fill('#search','modemmanager')
+        assert page.locator('article').count()>=1
+        page.fill('#search','')
+        page.select_option('#scope',label='Ports')
         page.click('#theme')
         page.fill('#search','hd-idle')
         assert page.locator('article').count()==1

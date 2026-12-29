@@ -1,0 +1,73 @@
+name	packages	units	probes
+luci-proto-modemmanager	modemmanager	ModemManager.service	modem,links
+luci-proto-mbim	libmbim-utils,modemmanager	ModemManager.service	modem,usbdrivers
+luci-proto-qmi	libqmi-utils,modemmanager	ModemManager.service	modem,usbdrivers
+luci-app-3ginfo-lite	modemmanager	ModemManager.service	modem
+luci-app-modemband	modemmanager	ModemManager.service	modem
+luci-app-sms-tool-js	modemmanager	ModemManager.service	modem
+luci-app-fancontrol	fancontrol	r3-control@fan.service,r3-fan-web.service	thermal
+luci-app-cpufreq	linux-cpupower		cpufreq
+luci-app-cpulimit	cpulimit		load
+luci-app-statistics	collectd,rrdtool	collectd.service	load,thermal,traffic
+luci-app-netdata	netdata	netdata.service	load,thermal,traffic
+luci-app-vnstat2	vnstat,vnstati	vnstat.service	traffic,vnstat
+luci-app-nlbwmon	vnstat	vnstat.service	traffic
+luci-app-watchcat	iputils-ping		links,routes
+luci-app-mwan3	iproute2		links,routes
+luci-app-pbr	iproute2		routes,rules
+luci-app-sqm	iproute2		qdisc,traffic
+luci-app-qos-legacy	iproute2		qdisc,traffic
+luci-app-qosify	iproute2		qdisc,traffic
+luci-app-firewall	nftables	nftables.service	firewall
+luci-proto-wireguard	wireguard-tools		links,wireguard
+luci-proto-openvpn	openvpn	openvpn.service	links
+luci-app-openvpn-server	openvpn	openvpn.service	links
+luci-app-tailscale-community	tailscale	tailscaled.service	links
+luci-app-zerotier	zerotier-one	zerotier-one.service	links
+luci-app-lldpd	lldpd	lldpd.service	links,lldp
+luci-app-chrony	chrony	chrony.service	time
+luci-app-ddns	ddclient	ddclient.service	links
+luci-app-unbound	unbound	unbound.service	dns
+luci-app-smartdns	smartdns	smartdns.service	dns
+luci-app-https-dns-proxy		https-dns-proxy.service	dns
+luci-app-adblock	dnsmasq	dnsmasq.service	dns
+luci-app-adblock-fast	dnsmasq	dnsmasq.service	dns
+luci-app-diskman	util-linux,smartmontools		storage
+luci-app-cifs-mount	cifs-utils		storage
+luci-app-samba4	samba	smbd.service,nmbd.service	storage
+luci-app-nfs	nfs-kernel-server	nfs-server.service	storage
+luci-app-ksmbd	ksmbd-tools	ksmbd.service	storage
+luci-app-dockerman	docker.io	docker.service	storage,load
+luci-app-docker	docker.io	docker.service	storage,load
+luci-app-minidlna	minidlna	minidlna.service	storage
+luci-app-syncthing	syncthing	syncthing.service	storage
+luci-app-rclone	rclone		storage
+luci-app-nut	nut	nut-monitor.service,nut-server.service	thermal
+luci-app-package-manager	apt,dpkg		os
+luci-app-mosquitto	mosquitto	mosquitto.service	
+luci-app-snmpd	snmpd	snmpd.service	
+luci-app-squid	squid	squid.service	
+luci-app-tinyproxy	tinyproxy	tinyproxy.service	
+luci-app-privoxy	privoxy	privoxy.service	
+luci-app-aria2	aria2		storage
+luci-app-transmission	transmission-daemon	transmission-daemon.service	storage
+luci-app-qbittorrent	qbittorrent-nox		storage
+luci-app-ser2net	ser2net	ser2net.service	serial
+luci-app-gps	gpsd	gpsd.service,gpsd.socket	serial
+luci-app-lxc	lxc	lxc.service	load
+luci-app-radicale3	radicale	radicale.service	
+luci-app-vsftpd	vsftpd	vsftpd.service	
+luci-app-clamav	clamav,clamav-daemon	clamav-daemon.service,clamav-freshclam.service	
+luci-app-keepalived	keepalived	keepalived.service	links
+luci-app-babeld	babeld	babeld.service	routes
+luci-proto-gre	iproute2		links,routes
+luci-proto-ipip	iproute2		links,routes
+luci-proto-vxlan	iproute2		links,routes
+luci-proto-ipv6	iproute2		ipv6
+luci-proto-ppp	ppp		links
+luci-app-wifischedule	iw,hostapd	hostapd.service	wifi
+luci-app-wifihistory	iw,hostapd	hostapd.service	wifi,traffic
+luci-app-usteer	iw,hostapd	hostapd.service	wifi
+luci-app-sfp-info	ethtool		links
+luci-app-ledtrig-usbport			usbdrivers
+luci-app-ramfree	procps		load

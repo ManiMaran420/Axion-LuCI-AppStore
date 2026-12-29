@@ -23,7 +23,7 @@ nav{padding:0 0 14px}#message{font-size:13px}.actions{margin-top:auto}#more{marg
 <form id="login"><input type="password" aria-label="Session key" placeholder="Session key from axion-appstore" required id="key"><button>Connect</button></form>
 <section hidden id="panel">
 <div class="stats" id="stats"></div>
-<nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Installed</option><option>All sources</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
+<nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Native observers</option><option>Installed</option><option>All sources</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
 <details><summary>Session installation log</summary><pre id="logs"></pre></details>
 </section>
 <p id="message" role="status"></p><main></main><button hidden id="more" class="secondary">Show more</button><pre id="report"></pre>
@@ -51,12 +51,12 @@ function render(){
  let grid=$('main');grid.replaceChildren()
  let mode=$('#scope').value,query=$('#search').value.toLowerCase(),category=$('#category').value
  let unique=new Set(model.rows.map(x=>x.name)),stats=$('#stats');stats.replaceChildren()
- for(let [n,label] of [[model.recommended.length,'Board recommendations'],[unique.size,'Upstream apps'],[Object.keys(model.state).length,'Partial ports'],[Object.values(model.state).filter(x=>x.installed).length,'Installed']]){
+ for(let [n,label] of [[model.recommended.length,'Board recommendations'],[unique.size,'Upstream apps'],[model.rows.filter(x=>x.scope==='upstream-partial').length,'Partial ports'],[model.rows.filter(x=>x.scope==='native-observer').length,'Native observers'],[Object.values(model.state).filter(x=>x.installed).length,'Installed']]){
  let card=el('div','',stats);el('strong',n,card);el('small',label,card)}
  let records=mode==='Recommended'?model.recommended:model.rows,shown=0,total=0
  for(let r of records){
  let p=r.package,s=r.status==='built'&&model.state[p]
- if(mode==='Ports'&&!s||mode==='Installed'&&!s?.installed||mode==='Quarantined'&&s)continue
+ if(mode==='Ports'&&(!s||r.scope!=='upstream-partial')||mode==='Native observers'&&(!s||r.scope!=='native-observer')||mode==='Installed'&&!s?.installed||mode==='Quarantined'&&s)continue
  if($('#category').selectedIndex&&r.category!==category)continue
  if(![r.name,r.id,r.title,r.repo,r.description,r.debian,r.purpose].filter(Boolean).join(' ').toLowerCase().includes(query))continue
  total++;if(shown>=limit)continue;shown++
@@ -65,29 +65,39 @@ function render(){
  art.className='art';art.setAttribute('role','img');art.setAttribute('aria-label',r.category+' illustration');art.style.backgroundPosition=(tile%4)*100/3+'% '+Math.floor(tile/4)*100/3+'%'
  let labels=el('div','',head);el('small',r.category+(r.priority?' · '+r.priority:''),labels)
  el('h3',r.name,labels)
- let state=el('span',s?'TEST · read only':r.status==='external-owner'?'Managed separately':r.status==='planned'?'Planned · unavailable':'Quarantined',labels)
+ let state=el('span',s?(r.scope==='native-observer'?'TEST · native observer':'TEST · partial port'):r.status==='external-owner'?'Managed separately':r.status==='planned'?'Planned · unavailable':'Quarantined',labels)
  state.className='status'+(s?' built':'')
  el('p',r.description||r.summary||r.title,a)
+ if(r.scope==='native-observer')el('small','Read-only native package. Full upstream app remains unavailable.',a)
  let d=el('details','',a);el('summary','Application details',d)
  let dl=el('dl','',d)
  function add(k,v){if(v){el('dt',k,dl);el('dd',v,dl)}}
  add('Package ID',p||r.id||r.name);add('Management owner',r.owner||'Pending review');add('BPI-R3 Mini use',r.purpose)
  add(s?'Proposed full-port dependencies':'Proposed Debian dependencies',r.debian||Object.values(r.mapping||{}).filter(Boolean).join(', '))
- add('Prerequisites',r.requirements);add('Upstream dependencies',r.dependencies)
+ add('Prerequisites',r.requirements);if(r.observer_profile){add('Monitored native packages',r.observer_profile.packages.join(', '));add('Monitored services',r.observer_profile.units.join(', '));add('Native observations',r.observer_profile.probes.join(', '))}add('Upstream dependencies',r.dependencies)
  add('Kernel dependencies',Object.keys(r.drivers||{}).join(', '));add('Status',r.reason||(!s?'No validated Axion package yet':'Installed version '+(s.installed||'—')))
+ if(r.dependency_review?.length)for(let dep of r.dependency_review)add(dep.raw,dep.kind+(dep.candidate?' → '+dep.candidate+(dep.indexed_on_build_host?' (indexed on build host)':' (not indexed on build host)'):''))
  let sources=r.sources||(r.url?[{repo:r.repo,url:r.url,license:r.license,commit:r.commit}]:[])
  for(let source of sources){let link=el('a',source.repo+' · '+(source.license||'License pending')+' · '+source.commit.slice(0,8),d);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';el('p','',d)}
  if(!sources.length)add('Source','Native Armbian integration candidate; source selection pending')
  if(!s)continue
  let actions=el('div','',a);actions.className='actions'
  if(s.installed){
- el('button','Open '+s.installed,actions).onclick=()=>show(r.adapter)
+ el('button','Open '+s.installed,actions).onclick=()=>r.scope==='native-observer'?inspect(p):show(r.adapter)
  el('button','Remove',actions).onclick=()=>confirm('Remove '+p+'?')&&api('remove',p)}
  for(let v of s.versions)if(v!==s.installed)el('button',(s.installed?'Switch to ':'Install ')+v,actions).onclick=()=>confirm(p+' '+v+'?')&&api('install',p,v)
  if(!s.versions.length)el('small','No indexed APT version',actions)
  }
  $('#more').hidden=shown>=total
  $('#message').textContent=shown+' of '+total+' entries · Illustrations are category artwork'
+}
+async function inspect(p){
+ let out=$('#report');out.textContent='Reading native status…'
+ try{
+ let r=await fetch('/api',{method:'POST',headers:{Authorization:secret},body:JSON.stringify({action:'inspect',package:p})})
+ out.textContent=r.ok?JSON.stringify(await r.json(),null,2):'Observer unavailable'
+ }catch(e){out.textContent='Local observer unavailable'}
+ out.scrollIntoView()
 }
 const E=(tag,text)=>text,uci={get:(config,id,key)=>key==='disk'?id:null}
 function show(fn){

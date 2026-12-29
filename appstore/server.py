@@ -5,8 +5,10 @@ from pathlib import Path
 ROOT=Path('/usr/lib/axion')
 sys.path.insert(0,str(ROOT))
 from axion import probe
+from observer import observe
 
 rows=json.loads((ROOT/'catalog.json').read_text())
+apps=json.loads((ROOT/'apps.json').read_text())
 recommended=json.loads((ROOT/'recommended.json').read_text())
 allowed={r['package']:r['adapter'] for r in rows if r['status']=='built'}
 host='127.0.0.1:18861'
@@ -21,6 +23,23 @@ def versions(pkg):
 def current(pkg):
     info=output('/usr/bin/dpkg-query','-W','-f=${Status} ${Version}',pkg)
     return info.split()[-1] if info.startswith('install ok installed ') else ''
+
+def package_state():
+    result={p:dict(installed='',versions=[]) for p in allowed}
+    if not result:return result
+    entries=output('/usr/bin/dpkg-query','-W','-f=${Package}\t${Status}\t${Version}\n',*result)
+    for line in entries.splitlines():
+        bits=line.split('\t')
+        if len(bits)==3 and bits[0] in result and bits[1]=='install ok installed':result[bits[0]]['installed']=bits[2]
+    for line in output('/usr/bin/apt-cache','madison',*result).splitlines():
+        bits=[x.strip() for x in line.split('|')]
+        if len(bits)>=2 and bits[0] in result and bits[1] not in result[bits[0]]['versions']:result[bits[0]]['versions'].append(bits[1])
+    return result
+
+def inspect(name):
+    if allowed.get(name)!='observer' or not current(name): raise ValueError('Observer is not installed')
+    path=ROOT/'observers'/(name+'.json')
+    return observe(json.loads(path.read_text()))
 
 def transaction(request):
     name=request['package']
@@ -64,11 +83,13 @@ class Store(http.server.BaseHTTPRequestHandler):
             if not 0<n<=512: raise ValueError()
             data=self.rfile.read(n)
             req=json.loads(data)
+            if req['action']=='inspect':
+                return self.send(json.dumps(inspect(req['package'])).encode())
             if req['action']!='list':
                 client.send(data)
                 logs.append(client.recv(16384).decode())
-            state={p:dict(installed=current(p),versions=versions(p)) for p in allowed}
-            self.send(json.dumps(dict(rows=rows,recommended=recommended,state=state,logs=logs[-10:],irq=probe('irq'),disk=probe('disk'))).encode())
+            state=package_state()
+            self.send(json.dumps(dict(rows=apps,recommended=recommended,state=state,logs=logs[-10:],irq=probe('irq'),disk=probe('disk'))).encode())
         except (ValueError,TypeError,KeyError,subprocess.SubprocessError): self.send_error(400)
 
 if __name__=='__main__':
