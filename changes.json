@@ -1,45 +1,4 @@
 {
-  "changes": [
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-adblock",
-        "luci-app-adblock"
-      ],
-      "changed": [
-        "release"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-banip",
-        "luci-app-banip"
-      ],
-      "changed": [
-        "release"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-fwknopd",
-        "luci-app-fwknopd"
-      ],
-      "changed": [
-        "dependencies"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
-        "applications/luci-app-sshtunnel",
-        "luci-app-sshtunnel"
-      ],
-      "changed": [
-        "release"
-      ]
-    }
-  ],
+  "changes": [],
   "removed": []
 }

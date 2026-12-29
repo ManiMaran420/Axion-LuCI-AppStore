@@ -4,6 +4,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -70,6 +71,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-3ginfo-lite-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-usb-serial-option"
   ],
@@ -178,13 +180,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-acl",
     "license": "Apache-2.0",
     "dependencies": [
@@ -280,13 +283,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-acme-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-acme",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -398,13 +402,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-adblock-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-adblock",
     "license": "Apache-2.0",
     "dependencies": [
@@ -564,13 +569,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-adblock-fast-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-adblock-fast",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -716,13 +722,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-adguardhome-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-adguardhome",
     "license": "GPL-2.0-only",
     "dependencies": [
@@ -832,13 +839,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-advanced-reboot",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -950,6 +958,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-airplay2-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1021,6 +1030,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-amule-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1091,13 +1101,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-antiblock",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -1207,13 +1218,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-apinger",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1337,6 +1349,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1415,13 +1428,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-aria2-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-aria2",
     "license": "MIT",
     "dependencies": [
@@ -1543,6 +1557,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-arpbind-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1599,13 +1614,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-attendedsysupgrade",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1741,6 +1757,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -1789,13 +1806,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-babeld-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-babeld",
     "license": "Apache-2.0",
     "dependencies": [
@@ -1899,13 +1917,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-banip-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-banip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2057,13 +2076,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-bcp38-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-bcp38",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2151,13 +2171,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-bird-babel-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-bird-babel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2263,6 +2284,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2326,6 +2348,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2423,13 +2446,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-bmx7",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -2585,6 +2609,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-cd8021x-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2648,13 +2673,14 @@
   "owner": "Armbian",
   "scope": "native-observer",
   "package": "axion-luci-app-chrony-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-chrony",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2746,6 +2772,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-cifs-mount-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-fs-cifs"
   ],
@@ -2819,6 +2846,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-cjdns-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -2939,13 +2967,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-clamav-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-clamav",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3073,13 +3102,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-cloudflared-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-cloudflared",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3179,13 +3209,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-commands",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3265,13 +3296,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-coovachilli",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3369,6 +3401,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-cpufreq-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -3425,6 +3458,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-cpulimit-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -3492,13 +3526,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-crowdsec-firewall-bouncer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3586,13 +3621,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-csshnpd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -3690,6 +3726,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -3773,6 +3810,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -3853,6 +3891,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-dawn-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -3889,7 +3928,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-dawn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3995,13 +4034,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-ddns-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ddns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -4175,6 +4215,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -4236,6 +4277,7 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-diskman-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-fs-exfat",
    "kmod-fs-msdos",
@@ -4595,6 +4637,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-docker-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "container-network",
@@ -4717,6 +4760,7 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-dockerman-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "container-network",
@@ -4758,7 +4802,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-dockerman",
     "license": "AGPL-3.0",
     "dependencies": [
@@ -5039,6 +5083,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -5100,13 +5145,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-dump1090-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-dump1090",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5200,13 +5246,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-email-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-email",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5300,13 +5347,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-eoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5398,6 +5446,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-ifb",
    "kmod-sched-core"
@@ -5492,13 +5541,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-example",
     "license": "GPL-2.0",
     "dependencies": [
@@ -5594,6 +5644,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-fancontrol-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "board-fan",
@@ -5687,13 +5738,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-filebrowser",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5765,6 +5817,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -5826,13 +5879,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-filemanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5930,6 +5984,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-firewall-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-nft-core",
@@ -5958,7 +6013,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-firewall",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6078,13 +6133,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-frpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6208,13 +6264,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-frps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6332,13 +6389,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-fwknopd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-fwknopd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -6458,6 +6516,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -6520,13 +6579,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-gps-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-gps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6668,13 +6728,14 @@
   "owner": "Nexus Hub",
   "scope": "upstream-partial",
   "package": "axion-luci-app-hd-idle",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-hd-idle",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6788,6 +6849,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -6863,6 +6925,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-nft-tproxy"
   ],
@@ -7001,13 +7064,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-https-dns-proxy-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-https-dns-proxy",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -7121,6 +7185,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-tun"
   ],
@@ -7228,13 +7293,14 @@
   "owner": "Axion-LuCI",
   "scope": "upstream-partial",
   "package": "axion-luci-app-irqbalance",
+  "control_adapter": "irqbalance",
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-irqbalance",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7319,15 +7385,15 @@
    "source": "static-candidate-scan",
    "dependencies": "candidate-map",
    "read_access": "static-candidates; dynamic review pending",
-   "write_access": "static-candidates; dynamic review pending",
+   "write_access": "reviewed dedicated systemd drop-in",
    "rpc": "static-candidates; dynamic review pending",
    "services": "pending",
    "drivers": "candidate-map",
    "live_monitor": "pending",
-   "control": "pending",
+   "control": "native adapter; CI and board evidence required",
    "security": "pending",
    "conflicts": "pending",
-   "rollback": "pending",
+   "rollback": "native transaction; CI and board evidence required",
    "browser": "pending",
    "performance": "pending",
    "lifecycle": "pending",
@@ -7340,6 +7406,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -7404,13 +7471,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-keepalived-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-keepalived",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -7542,13 +7610,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ksmbd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ksmbd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7677,13 +7746,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ledtrig-rssi-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ledtrig-rssi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7771,13 +7841,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ledtrig-switch-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ledtrig-switch",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7849,6 +7920,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ledtrig-usbport-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-usb-ledtrig-usbport"
   ],
@@ -7866,7 +7938,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ledtrig-usbport",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7974,13 +8046,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-librespeed",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8100,13 +8173,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-libreswan-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-libreswan",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -8206,13 +8280,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-lldpd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-lldpd",
     "license": "MIT",
     "dependencies": [
@@ -8326,13 +8401,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-lorawan-basicstation",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8434,13 +8510,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-lxc-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-lxc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8658,6 +8735,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-microsocks-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -8718,13 +8796,14 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-minidlna-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-minidlna",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8822,6 +8901,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-modemband-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-serial-option"
@@ -8904,13 +8984,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-mosquitto-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-mosquitto",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9002,6 +9083,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-music-remote-center-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9075,13 +9157,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-mwan3-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-mwan3",
     "license": "GPL-2.0",
     "dependencies": [
@@ -9205,6 +9288,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9268,13 +9352,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-natmap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9378,6 +9463,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-netdata-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9432,13 +9518,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-nextdns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9526,6 +9613,7 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-nfs-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "fs-nfs"
@@ -9627,6 +9715,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9690,6 +9779,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9751,13 +9841,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-nlbwmon-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-nlbwmon",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9879,6 +9970,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -9952,13 +10044,14 @@
   "owner": "Armbian",
   "scope": "native-observer",
   "package": "axion-luci-app-nut-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-nut",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10170,13 +10263,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ocserv-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ocserv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10315,6 +10409,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -10387,13 +10482,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-olsr-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-olsr",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10565,13 +10661,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-olsr-services",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10703,13 +10800,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-olsr-viz",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10837,6 +10935,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -10896,13 +10995,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-omcproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10994,6 +11094,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-inet-diag",
    "kmod-nft-tproxy",
@@ -11300,13 +11401,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-openlist",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11398,13 +11500,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-openthread",
     "license": "BSD-3-Clause",
     "dependencies": [
@@ -11552,6 +11655,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-openvpn-server-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-tun"
   ],
@@ -11652,13 +11756,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-openwisp",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -11752,6 +11857,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -11816,13 +11922,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-p910nd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-p910nd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11922,13 +12029,14 @@
   "owner": "Armbian",
   "scope": "native-observer",
   "package": "axion-luci-app-package-manager-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-package-manager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12040,13 +12148,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-pagekitec",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12134,6 +12243,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-nf-reject",
    "kmod-nf-reject6",
@@ -12628,13 +12738,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-pbr-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-pbr",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -12754,6 +12865,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-pppoe-relay-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -12825,6 +12937,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-pppoe-server-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -12897,13 +13010,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-privoxy-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-privoxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13023,6 +13137,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -13086,6 +13201,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-qbittorrent-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -13150,13 +13266,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-qos-legacy-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-qos-legacy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13244,13 +13361,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-qosify-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-qosify",
     "license": "MIT",
     "dependencies": [
@@ -13274,6 +13392,7 @@
     "static": {
      "literal_paths": [
       "/etc/config/qosify",
+      "/etc/init.d/",
       "/etc/init.d/qosify",
       "/etc/qosify/00-defaults.conf",
       "/proc/uptime",
@@ -13299,7 +13418,6 @@
       "check_devices",
       "dump",
       "get_stats",
-      "init",
       "list",
       "network.interface",
       "qosify",
@@ -13410,13 +13528,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-radicale3-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-radicale3",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13548,6 +13667,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ramfree-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -13593,6 +13713,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-rclone-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -13674,13 +13795,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-rp-pppoe-server-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-rp-pppoe-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13774,6 +13896,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -13830,13 +13953,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-rustdesk-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13946,6 +14070,7 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-samba4-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "net-bridge"
@@ -13963,7 +14088,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-samba4",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14081,6 +14206,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -14155,13 +14281,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ser2net-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ser2net",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14253,13 +14380,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-sfp-info-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-sfp-info",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14377,13 +14505,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-shunt",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14519,13 +14648,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-smartdns-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-smartdns",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -14658,6 +14788,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-sms-tool-js-observer",
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-usb-serial",
    "kmod-usb-serial-option"
@@ -14788,13 +14919,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-snmpd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-snmpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14934,13 +15066,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-softether",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15032,6 +15165,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-tun"
   ],
@@ -15190,6 +15324,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -15252,6 +15387,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-sqm-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-ifb",
@@ -15295,7 +15431,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-sqm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15407,13 +15543,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-squid-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-squid",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15527,13 +15664,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-sshtunnel-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-sshtunnel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15637,13 +15775,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-statistics-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-statistics",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15935,13 +16074,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-strongswan-swanctl-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-strongswan-swanctl",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -16087,6 +16227,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-macvlan"
   ],
@@ -16172,6 +16313,7 @@
   "owner": "Nexus Hub",
   "scope": "native-observer",
   "package": "axion-luci-app-syncthing-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -16236,6 +16378,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -16296,6 +16439,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-tailscale-community-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-tun"
@@ -16313,7 +16457,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-tailscale-community",
     "license": "",
     "dependencies": [
@@ -16469,6 +16613,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -16524,13 +16669,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-tinyproxy-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-tinyproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16636,13 +16782,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-tor-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-tor",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16766,13 +16913,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-transmission-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-transmission",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16904,6 +17052,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-travelmate-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -16940,7 +17089,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-travelmate",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17086,13 +17235,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ttyd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17180,6 +17330,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -17240,13 +17391,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-uapi",
     "license": "MIT",
     "dependencies": [
@@ -17368,13 +17520,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-udpxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17467,13 +17620,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-uhttpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17577,6 +17731,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -17672,13 +17827,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-unbound-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-unbound",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17814,13 +17970,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-upnp-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-upnp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17940,6 +18097,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-usb-printer"
   ],
@@ -18027,6 +18185,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-usteer-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -18063,7 +18222,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-usteer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18179,13 +18338,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-ustreamer-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-ustreamer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18287,13 +18447,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-v2raya",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18385,6 +18546,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -18448,13 +18610,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-vnstat2-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-vnstat2",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18585,6 +18748,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-vsftpd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -18649,13 +18813,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-watchcat-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-watchcat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18748,6 +18913,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -18901,13 +19067,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-weechat-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-weechat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19055,6 +19222,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-wifihistory-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -19091,7 +19259,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-wifihistory",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19275,6 +19443,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-wifischedule-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-cfg80211",
@@ -19311,7 +19480,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-wifischedule",
     "license": "ISC",
     "dependencies": [
@@ -19415,13 +19584,14 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-app-wol-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-wol",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19529,13 +19699,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-xfrpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19635,13 +19806,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-xinetd-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "applications/luci-app-xinetd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19741,6 +19913,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -19823,6 +19996,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-app-zerotier-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -19887,13 +20061,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-3g-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-3g",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19983,13 +20158,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-autoip-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-autoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20061,6 +20237,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [
    "kmod-batman-adv"
   ],
@@ -20078,7 +20255,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-batman-adv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20170,13 +20347,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-external",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20248,6 +20426,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-gre-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "net-gre"
@@ -20265,7 +20444,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-gre",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20337,13 +20516,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-hnet",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -20397,6 +20577,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-ipip-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "net-ipip"
@@ -20414,7 +20595,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-ipip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20486,13 +20667,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-ipv6-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-ipv6",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20562,6 +20744,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-proto-mbim-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-net-cdc-mbim",
@@ -20598,7 +20781,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-mbim",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20680,6 +20863,7 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -20736,6 +20920,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-proto-modemmanager-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-net-cdc-mbim",
@@ -20781,7 +20966,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-modemmanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20861,13 +21046,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-ncm-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-ncm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20949,13 +21135,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-nebula-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-nebula",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -21043,13 +21230,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-openconnect-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-openconnect",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21149,13 +21337,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-openfortivpn-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-openfortivpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21255,13 +21444,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-openthread",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21333,6 +21523,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-proto-openvpn-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-tun"
@@ -21350,7 +21541,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-openvpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21396,6 +21587,7 @@
      "operation_candidates": [
       "declare",
       "exec",
+      "get",
       "read",
       "remove",
       "set",
@@ -21500,13 +21692,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-ppp-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-ppp",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -21578,13 +21771,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-pppossh",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21662,6 +21856,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-proto-qmi-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-net-qmi-wwan",
@@ -21698,7 +21893,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-qmi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21780,6 +21975,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-quectel-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-usb-serial-option"
@@ -21851,13 +22047,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-relay",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21933,13 +22130,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-sstp-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-sstp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22011,13 +22209,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-unet",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22105,13 +22304,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-vpnc-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-vpnc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22183,13 +22383,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-vti-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-vti",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22261,6 +22462,7 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-vxlan-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "net-vxlan"
@@ -22278,7 +22480,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-vxlan",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22372,6 +22574,7 @@
   "owner": "Axion-LuCI",
   "scope": "native-observer",
   "package": "axion-luci-proto-wireguard-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [
    "kmod-wireguard"
@@ -22389,7 +22592,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-wireguard",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22531,13 +22734,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-xfrm-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-xfrm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22609,13 +22813,14 @@
   "owner": "review required",
   "scope": "native-observer",
   "package": "axion-luci-proto-yggdrasil-observer",
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "protocols/luci-proto-yggdrasil",
     "license": "",
     "dependencies": [
@@ -22705,6 +22910,7 @@
   "owner": "Axion-LuCI",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
@@ -22794,13 +23000,14 @@
   "owner": "Axion-LuCI",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "themes/luci-theme-bootstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22872,13 +23079,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "themes/luci-theme-footstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22976,13 +23184,14 @@
   "owner": "review required",
   "scope": "unported",
   "package": null,
+  "control_adapter": null,
   "explicit_kmods": [],
   "inferred_capabilities": [],
   "required_capabilities": {},
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
+    "commit": "ff50f328bfa7de48669c3605274138ad77923eb0",
     "path": "themes/luci-theme-material",
     "license": "Apache-2.0",
     "dependencies": [
