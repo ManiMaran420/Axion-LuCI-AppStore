@@ -1540,7 +1540,7 @@
   },
   {
     "repo": "openwrt/packages",
-    "commit": "a213232ffa92e3254398c7e2a467c0ec17180313",
+    "commit": "a7172ebddf5de35e3ecf1879633d2cbf681341fe",
     "security_candidates": [
       "991bd47aa58e28fafee7e63fce1d17eb03684089 scapy: update to 2.8.0",
       "655bf7abcb86e12f308c3830cfc1e10e515281fb krb5: update to 1.22.5",
