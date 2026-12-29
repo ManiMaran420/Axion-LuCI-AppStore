@@ -42,14 +42,14 @@
     "socket_connections": 1
   },
   "axion-luci-app-amule-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
     "socket_connections": 1
   },
   "axion-luci-app-aria2-observer": {
-    "read_open_attempts": 223,
+    "read_open_attempts": 224,
     "write_open_or_mutation_attempts": 2,
     "protected_write_attempts": 0,
     "executions": 3,
@@ -105,7 +105,7 @@
     "socket_connections": 2
   },
   "axion-luci-app-cifs-mount-observer": {
-    "read_open_attempts": 223,
+    "read_open_attempts": 224,
     "write_open_or_mutation_attempts": 2,
     "protected_write_attempts": 0,
     "executions": 3,
@@ -161,21 +161,21 @@
     "socket_connections": 1
   },
   "axion-luci-app-diskman-observer": {
-    "read_open_attempts": 259,
+    "read_open_attempts": 260,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
     "socket_connections": 0
   },
   "axion-luci-app-docker-observer": {
-    "read_open_attempts": 281,
+    "read_open_attempts": 282,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
     "socket_connections": 1
   },
   "axion-luci-app-dockerman-observer": {
-    "read_open_attempts": 281,
+    "read_open_attempts": 282,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -196,7 +196,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-fancontrol-observer": {
-    "read_open_attempts": 218,
+    "read_open_attempts": 216,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -238,7 +238,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-ksmbd-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -294,7 +294,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-minidlna-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -329,14 +329,14 @@
     "socket_connections": 0
   },
   "axion-luci-app-netdata-observer": {
-    "read_open_attempts": 175,
+    "read_open_attempts": 173,
     "write_open_or_mutation_attempts": 2,
     "protected_write_attempts": 0,
     "executions": 3,
     "socket_connections": 1
   },
   "axion-luci-app-nfs-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -350,7 +350,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-nut-observer": {
-    "read_open_attempts": 218,
+    "read_open_attempts": 216,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -420,7 +420,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-qbittorrent-observer": {
-    "read_open_attempts": 223,
+    "read_open_attempts": 224,
     "write_open_or_mutation_attempts": 2,
     "protected_write_attempts": 0,
     "executions": 3,
@@ -455,7 +455,7 @@
     "socket_connections": 0
   },
   "axion-luci-app-rclone-observer": {
-    "read_open_attempts": 223,
+    "read_open_attempts": 224,
     "write_open_or_mutation_attempts": 2,
     "protected_write_attempts": 0,
     "executions": 3,
@@ -469,7 +469,7 @@
     "socket_connections": 0
   },
   "axion-luci-app-samba4-observer": {
-    "read_open_attempts": 333,
+    "read_open_attempts": 334,
     "write_open_or_mutation_attempts": 4,
     "protected_write_attempts": 0,
     "executions": 5,
@@ -532,7 +532,7 @@
     "socket_connections": 0
   },
   "axion-luci-app-statistics-observer": {
-    "read_open_attempts": 211,
+    "read_open_attempts": 209,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -546,7 +546,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-syncthing-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
@@ -574,7 +574,7 @@
     "socket_connections": 1
   },
   "axion-luci-app-transmission-observer": {
-    "read_open_attempts": 278,
+    "read_open_attempts": 279,
     "write_open_or_mutation_attempts": 3,
     "protected_write_attempts": 0,
     "executions": 4,
