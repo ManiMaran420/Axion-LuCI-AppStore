@@ -7,6 +7,7 @@ sys.path.insert(0,str(ROOT))
 from axion import probe
 
 rows=json.loads((ROOT/'catalog.json').read_text())
+recommended=json.loads((ROOT/'recommended.json').read_text())
 allowed={r['package']:r['adapter'] for r in rows if r['status']=='built'}
 host='127.0.0.1:18861'
 token=secrets.token_urlsafe(24)
@@ -41,13 +42,14 @@ def transaction(request):
 class Store(http.server.BaseHTTPRequestHandler):
     def send(self,data,kind='application/json'):
         self.send_response(200)
-        self.send_header('Content-Type',kind+'; charset=utf-8')
+        self.send_header('Content-Type',kind if kind.startswith('image/') else kind+'; charset=utf-8')
         self.send_header('Cache-Control','no-store')
         self.send_header('Content-Security-Policy',"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'unsafe-inline'; frame-ancestors 'none'; base-uri 'none'")
         self.end_headers()
         self.wfile.write(data)
     def do_GET(self):
         if self.headers.get('Host')!=host: return self.send_error(403)
+        if self.path=='/categories.webp': return self.send((ROOT/'categories.webp').read_bytes(),'image/webp')
         if self.path=='/': return self.send((ROOT/'index.html').read_bytes(),'text/html')
         for fn in allowed.values():
             if self.path=='/'+fn+'.js' and (ROOT/(fn+'.js')).exists():
@@ -66,7 +68,7 @@ class Store(http.server.BaseHTTPRequestHandler):
                 client.send(data)
                 logs.append(client.recv(16384).decode())
             state={p:dict(installed=current(p),versions=versions(p)) for p in allowed}
-            self.send(json.dumps(dict(rows=rows,state=state,logs=logs[-10:],irq=probe('irq'),disk=probe('disk'))).encode())
+            self.send(json.dumps(dict(rows=rows,recommended=recommended,state=state,logs=logs[-10:],irq=probe('irq'),disk=probe('disk'))).encode())
         except (ValueError,TypeError,KeyError,subprocess.SubprocessError): self.send_error(400)
 
 if __name__=='__main__':

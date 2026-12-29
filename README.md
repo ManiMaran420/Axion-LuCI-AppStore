@@ -41,3 +41,8 @@ Every discovered candidate is evaluated daily. Unknown patterns, license drift, 
 ## Acknowledgements
 
 Special thanks to the [OpenWrt](https://github.com/openwrt), [ImmortalWrt](https://github.com/immortalwrt), [LuCI](https://github.com/openwrt/luci), [Armbian](https://github.com/armbian) and [Debian](https://www.debian.org/) communities. Independent project. Axion code uses Apache-2.0. Upstream copyrights, license terms and source histories remain with their respective projects.
+
+## Recommended applications
+
+[40 board-specific app recommendations and owners](docs/RECOMMENDED-APPS.md).
+The store includes original category illustrations, searchable recommended apps, detailed proposed dependencies, source links, hardware requirements and compatibility labels. Only the tested partial ports can be installed from the store.

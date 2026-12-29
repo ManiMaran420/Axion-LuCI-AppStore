@@ -5,3 +5,5 @@ __pycache__/
 site/
 .venv/
 driver-review/
+
+generated_images/

@@ -17,6 +17,9 @@ if rows:
     shutil.copy(out/'catalog.json',site/'catalog.json')
     shutil.copy(out/'discovery.json',site/'discovery.json')
     (site/'changes.json').write_text(json.dumps(dict(changes=delta,removed=list(before.keys()-latest.keys())),indent=2))
+if (out/'recommended.json').is_file():
+    shutil.copy(out/'recommended.json',site/'recommended.json')
+    shutil.copy('appstore/assets/categories.webp',site/'categories.webp')
 built=sum(r['status']=='built' for r in rows)
 published=sum(r['status']=='built' for r in signed)
 run=os.environ['GITHUB_RUN_ID']
@@ -34,7 +37,7 @@ summary=f"""# Axion OS · Compatibility dashboard
 | Incompatible or unreviewed, including duplicate sources | {len(rows)-built} |
 | Published in signed TEST | {published} |
 
-[Catalogue and quarantine reasons](catalog.json) · [Source pins and security-related commit candidates](discovery.json) · [Metadata changes](changes.json)
+[Board recommendations](recommended.json) · [Category illustrations](categories.webp) · [Catalogue and quarantine reasons](catalog.json) · [Source pins and security-related commit candidates](discovery.json) · [Metadata changes](changes.json)
 
 Counts exclude the two infrastructure packages. A failed discovery may leave links pointing to the last complete report. No hardware certification.
 """

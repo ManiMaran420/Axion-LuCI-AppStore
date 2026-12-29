@@ -1,59 +1,93 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Axion · App Store</title>
 <style>
-body{color-scheme:light dark;background:light-dark(#eef4fc,#080f1c);color:light-dark(#10203b,#e6efff);font:16px/1.5 system-ui;margin:auto;max-width:1070px;padding:4vw}
-header,nav,form{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+*{box-sizing:border-box}body{color-scheme:light dark;background:light-dark(#eef4fc,#080f1c);color:light-dark(#10203b,#e6efff);font:15px/1.5 system-ui;margin:auto;max-width:1180px;padding:clamp(16px,4vw,48px)}
+header,nav,form,.actions,.card-top,.stats{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 header{justify-content:space-between}b,a{color:light-dark(#165ccc,#8dbaff)}
-h1{font-size:clamp(32px,6vw,58px);letter-spacing:-.05em;margin:.25em 0}
-input,select,button{padding:11px;border:1px solid #7699cd77;border-radius:9px;font:inherit;max-width:100%}
-button{color:white;background:#165cca;cursor:pointer}input{flex:1}
-main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,310px),1fr));gap:16px}
-article{background:light-dark(white,#111f35);padding:20px;border-radius:16px;overflow-wrap:anywhere}
-small{opacity:.82}pre{white-space:pre-wrap;overflow:auto;max-height:350px}h3{margin:8px 0}summary{cursor:pointer}
+h1{font-size:clamp(34px,6vw,58px);letter-spacing:-.05em;margin:.25em 0;line-height:1.08}
+input,select,button{padding:10px;border:1px solid #7699cd77;border-radius:9px;font:inherit;max-width:100%}
+button{color:white;background:#165cca;cursor:pointer}button.secondary{color:inherit;background:transparent}input{flex:1;min-width:120px}
+main{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,290px),1fr));gap:16px}
+article{background:light-dark(white,#111f35);padding:18px;border:1px solid #7699cd22;border-radius:16px;overflow-wrap:anywhere;display:flex;flex-direction:column;gap:10px}
+article p,article h3{margin:0}article h3{font-size:19px;line-height:1.2}
+.art{width:72px;height:72px;flex:none;border-radius:13px;background:#081427 url('/categories.webp') no-repeat;background-size:400% 400%}
+.card-top{align-items:flex-start;flex-wrap:nowrap}.card-top>div:last-child{flex:1;min-width:0}
+small,.muted{opacity:.82}pre{white-space:pre-wrap;overflow:auto;max-height:350px}summary{cursor:pointer}dt{font-weight:650;margin-top:8px}dd{margin:0}details{border-top:1px solid #7699cd33;padding-top:10px}
+.status{display:inline-block;font-size:12px;font-weight:650;padding:4px 8px;border-radius:6px;background:#7699cd22;margin-top:6px}.built{color:light-dark(#087455,#72e6bb)}
+.stats{margin:22px 0}.stats>div{flex:1;min-width:120px;padding:14px;background:light-dark(white,#111f35);border-radius:12px}.stats strong{font-size:23px;display:block}
+nav{padding:0 0 14px}#message{font-size:13px}.actions{margin-top:auto}#more{margin-top:16px}
 </style>
-<header><b>▲ &nbsp; AXION OS &nbsp; / &nbsp; TEST</b><button id="theme">Light / dark</button></header>
+<header><b>▲ &nbsp; AXION OS &nbsp; / &nbsp; TEST</b><button class="secondary" id="theme">Light / dark</button></header>
 <h1>App Store</h1>
+<p class="muted">Armbian native · BPI-R3 Mini · ARM64</p>
 <form id="login"><input type="password" aria-label="Session key" placeholder="Session key from axion-appstore" required id="key"><button>Connect</button></form>
-<section hidden id="panel"><nav><input type="search" id="search" placeholder="Search applications"><select id="category"></select><select id="scope"><option>Ports</option><option>Installed</option><option>All sources</option><option>Quarantined</option></select><button id="reload">Refresh</button></nav>
-<details><summary>Session installation log</summary><pre id="logs"></pre></details></section>
-<p id="message" role="status"></p><main></main><pre id="report"></pre>
+<section hidden id="panel">
+<div class="stats" id="stats"></div>
+<nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Installed</option><option>All sources</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
+<details><summary>Session installation log</summary><pre id="logs"></pre></details>
+</section>
+<p id="message" role="status"></p><main></main><button hidden id="more" class="secondary">Show more</button><pre id="report"></pre>
 <script>
 const $=s=>document.querySelector(s)
-let model,secret
+let model,secret,limit=24
+const categories='Network|Wireless|5G and LTE|VPN|Firewall|DNS and DHCP|System|Monitoring|Storage|Multimedia|Utilities|Services|Themes'.split('|')
 function el(tag,text,parent){let e=document.createElement(tag);e.textContent=text;parent.append(e);return e}
-for(let c of 'All categories|Network|Wireless|5G and LTE|VPN|Firewall|DNS and DHCP|System|Monitoring|Storage|Multimedia|Utilities|Services|Themes'.split('|'))el('option',c,$('#category'))
+for(let c of ['All categories',...categories])el('option',c,$('#category'))
 $('#theme').onclick=()=>document.body.style.colorScheme=getComputedStyle(document.body).colorScheme==='dark'?'light':'dark'
 async function api(action='list',packageName,version){
  $('#message').textContent='Checking packages…'
+ try{
  let r=await fetch('/api',{method:'POST',headers:{Authorization:secret},body:JSON.stringify({action,package:packageName,version})})
  if(!r.ok){$('#message').textContent='Request refused. Check your session key.';return}
  model=await r.json();$('#panel').hidden=false;$('#login').hidden=true
  $('#logs').textContent=model.logs.join('\n');$('#report').textContent='';render()
+ }catch(e){$('#message').textContent='Unable to connect to the local store.'}
 }
 $('#login').onsubmit=e=>{e.preventDefault();secret=$('#key').value;$('#key').value='';api()}
 $('#reload').onclick=()=>api()
-$('nav').oninput=render
+$('nav').oninput=()=>{limit=24;render()}
+$('#more').onclick=()=>{limit+=24;render()}
 function render(){
  let grid=$('main');grid.replaceChildren()
- for(let r of model.rows){
- let p=r.package,s=r.status==='built'&&model.state[p],mode=$('#scope').value
+ let mode=$('#scope').value,query=$('#search').value.toLowerCase(),category=$('#category').value
+ let unique=new Set(model.rows.map(x=>x.name)),stats=$('#stats');stats.replaceChildren()
+ for(let [n,label] of [[model.recommended.length,'Board recommendations'],[unique.size,'Upstream apps'],[Object.keys(model.state).length,'Partial ports'],[Object.values(model.state).filter(x=>x.installed).length,'Installed']]){
+ let card=el('div','',stats);el('strong',n,card);el('small',label,card)}
+ let records=mode==='Recommended'?model.recommended:model.rows,shown=0,total=0
+ for(let r of records){
+ let p=r.package,s=r.status==='built'&&model.state[p]
  if(mode==='Ports'&&!s||mode==='Installed'&&!s?.installed||mode==='Quarantined'&&s)continue
- if($('#category').selectedIndex&&r.category!==$('#category').value)continue
- if(!(r.name+' '+r.title+' '+r.repo).toLowerCase().includes($('#search').value.toLowerCase()))continue
- let a=el('article','',grid)
- el('b',r.category+' · '+(s?'Partial · read only':'Quarantined'),a)
- el('h3',r.name,a);el('p',r.summary||r.title,a)
- let d=el('details','',a);el('summary',r.repo+' · '+(r.license||'License unknown'),d)
- el('p',r.reason||'Installed version '+(s.installed||'—'),d)
- el('p',r.dependencies,d);let link=el('a','Upstream '+r.commit.slice(0,8),d);link.href=r.url
+ if($('#category').selectedIndex&&r.category!==category)continue
+ if(![r.name,r.id,r.title,r.repo,r.description,r.debian,r.purpose].filter(Boolean).join(' ').toLowerCase().includes(query))continue
+ total++;if(shown>=limit)continue;shown++
+ let a=el('article','',grid),head=el('div','',a);head.className='card-top'
+ let tile=r.image_tile??Math.max(0,categories.indexOf(r.category)),art=el('div','',head)
+ art.className='art';art.setAttribute('role','img');art.setAttribute('aria-label',r.category+' illustration');art.style.backgroundPosition=(tile%4)*100/3+'% '+Math.floor(tile/4)*100/3+'%'
+ let labels=el('div','',head);el('small',r.category+(r.priority?' · '+r.priority:''),labels)
+ el('h3',r.name,labels)
+ let state=el('span',s?'TEST · read only':r.status==='external-owner'?'Managed separately':r.status==='planned'?'Planned · unavailable':'Quarantined',labels)
+ state.className='status'+(s?' built':'')
+ el('p',r.description||r.summary||r.title,a)
+ let d=el('details','',a);el('summary','Application details',d)
+ let dl=el('dl','',d)
+ function add(k,v){if(v){el('dt',k,dl);el('dd',v,dl)}}
+ add('Package ID',p||r.id||r.name);add('Management owner',r.owner||'Pending review');add('BPI-R3 Mini use',r.purpose)
+ add(s?'Proposed full-port dependencies':'Proposed Debian dependencies',r.debian||Object.values(r.mapping||{}).filter(Boolean).join(', '))
+ add('Prerequisites',r.requirements);add('Upstream dependencies',r.dependencies)
+ add('Kernel dependencies',Object.keys(r.drivers||{}).join(', '));add('Status',r.reason||(!s?'No validated Axion package yet':'Installed version '+(s.installed||'—')))
+ let sources=r.sources||(r.url?[{repo:r.repo,url:r.url,license:r.license,commit:r.commit}]:[])
+ for(let source of sources){let link=el('a',source.repo+' · '+(source.license||'License pending')+' · '+source.commit.slice(0,8),d);link.href=source.url;link.target='_blank';link.rel='noopener noreferrer';el('p','',d)}
+ if(!sources.length)add('Source','Native Armbian integration candidate; source selection pending')
  if(!s)continue
+ let actions=el('div','',a);actions.className='actions'
  if(s.installed){
- el('button','Open '+s.installed,a).onclick=()=>show(r.adapter)
- el('button','Remove',a).onclick=()=>confirm('Remove '+p+'?')&&api('remove',p)}
- for(let v of s.versions)if(v!==s.installed)el('button',(s.installed?'Switch to ':'Install ')+v,a).onclick=()=>confirm(p+' '+v+'?')&&api('install',p,v)
- if(!s.versions.length)el('small',' No indexed APT version',a)
+ el('button','Open '+s.installed,actions).onclick=()=>show(r.adapter)
+ el('button','Remove',actions).onclick=()=>confirm('Remove '+p+'?')&&api('remove',p)}
+ for(let v of s.versions)if(v!==s.installed)el('button',(s.installed?'Switch to ':'Install ')+v,actions).onclick=()=>confirm(p+' '+v+'?')&&api('install',p,v)
+ if(!s.versions.length)el('small','No indexed APT version',actions)
  }
- $('#message').textContent=grid.children.length+' entries · '+(model.logs.at(-1)?.split('\n')[0]||'ARM64')
+ $('#more').hidden=shown>=total
+ $('#message').textContent=shown+' of '+total+' entries · Illustrations are category artwork'
 }
 const E=(tag,text)=>text,uci={get:(config,id,key)=>key==='disk'?id:null}
 function show(fn){

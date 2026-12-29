@@ -1,5 +1,6 @@
 import hashlib, json, os, re, subprocess, tempfile
 from pathlib import Path
+from catalogue import recommendations
 
 OUT=Path('out')
 LIB='usr/lib/axion/'
@@ -19,7 +20,8 @@ def build(name, files, depends, source=None):
         for key,data in files.items():
             dest=root/key
             dest.parent.mkdir(parents=True,exist_ok=True)
-            dest.write_text(data)
+            if isinstance(data,bytes): dest.write_bytes(data)
+            else: dest.write_text(data)
             if key.startswith('usr/bin/'): dest.chmod(0o755)
         (root/'DEBIAN').mkdir()
         if source:
@@ -95,11 +97,13 @@ def main():
                 row.update(status='built',deb_version=version)
     catalog=json.dumps(rows,ensure_ascii=False,indent=1)
     (OUT/'catalog.json').write_text(catalog)
+    plan=json.dumps(recommendations(rows),ensure_ascii=False,indent=1)
+    (OUT/'recommended.json').write_text(plan)
     if selected!=profiles.keys(): raise SystemExit('Regression gate: missing baseline port')
     build('axion-compat',{LIB+'axion.py':Path('compat/axion.py').read_text(),
         LIB+'hardware.py':Path('compat/hardware.py').read_text(),LIB+'drivers.json':Path('manifests/drivers.json').read_text(),
         **{'usr/lib/systemd/system/'+p.name:p.read_text() for p in Path('compat').glob('axion-driver-check.*')}},'python3, util-linux')
-    build('axion-appstore',{LIB+'catalog.json':catalog,LIB+'index.html':Path('appstore/index.html').read_text(),
+    build('axion-appstore',{LIB+'catalog.json':catalog,LIB+'recommended.json':plan,LIB+'categories.webp':Path('appstore/assets/categories.webp').read_bytes(),LIB+'index.html':Path('appstore/index.html').read_text(),
         'usr/bin/axion-appstore':Path('appstore/server.py').read_text(),
         PREFIX+'luci/menu.d/axion-store.json':Path('appstore/menu.json').read_text(),
         PREFIX+'ucode/luci/template/axion-store.ut':Path('appstore/view.ut').read_text()},'axion-compat, apt, dpkg')
