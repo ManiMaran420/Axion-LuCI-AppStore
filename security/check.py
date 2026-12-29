@@ -4,7 +4,7 @@ from pathlib import Path
 
 PACKAGE=re.compile(r'axion-luci-(?:app|proto|theme)-[a-z0-9+.-]+-observer')
 STATIC={
- 'axion-compat':{'usr/lib/axion/axion.py','usr/lib/axion/observer.py','usr/lib/axion/hardware.py','usr/lib/axion/drivers.json','usr/lib/systemd/system/axion-driver-check.path','usr/lib/systemd/system/axion-driver-check.service'},
+ 'axion-compat':{'usr/lib/axion/axion.py','usr/lib/axion/control.py','usr/bin/axion-app-control','usr/lib/axion/observer.py','usr/lib/axion/hardware.py','usr/lib/axion/drivers.json','usr/lib/systemd/system/axion-driver-check.path','usr/lib/systemd/system/axion-driver-check.service'},
  'axion-appstore':{'usr/lib/axion/catalog.json','usr/lib/axion/apps.json','usr/lib/axion/recommended.json','usr/lib/axion/categories.webp','usr/lib/axion/index.html','usr/lib/axion/apt_sources.py','usr/bin/axion-appstore','opt/axion-luci/share/luci/menu.d/axion-store.json','opt/axion-luci/share/ucode/luci/template/axion-store.ut'},
  'axion-actf':{'usr/lib/axion/actf/contracts.json','usr/lib/axion/actf/kernel-capabilities.json','usr/lib/axion/actf/preflight.py','usr/bin/axion-test-data','usr/lib/systemd/system/axion-test-data.service','usr/lib/systemd/system/axion-test-data.timer'},
  'axion-luci-app-irqbalance':{'usr/lib/axion/parseInterrupts.js','usr/share/doc/axion-luci-app-irqbalance/Makefile','usr/share/doc/axion-luci-app-irqbalance/irqbalance.js'},

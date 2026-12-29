@@ -121,6 +121,15 @@ def observer_health(packages,contracts,profile_dir=BASE.parent/'observers',budge
         except (OSError,ValueError,TypeError,KeyError,AttributeError):status['status']='profile-error'
     return results
 
+def control_evidence(app,packages):
+    if app.get('control_adapter')!='irqbalance' or app.get('package') not in packages:return None
+    # Diagnostics never call the write broker, read private settings, or start a service.
+    try:
+        native=subprocess.run(['/usr/bin/dpkg-query','-W','-f=${Status}','irqbalance'],capture_output=True,text=True,timeout=3).stdout=='install ok installed'
+        state=subprocess.run(['/usr/bin/systemctl','show','-p','ActiveState','--value','irqbalance.service'],capture_output=True,text=True,timeout=3).stdout.strip()
+    except (OSError,subprocess.SubprocessError):native=False;state='unknown'
+    return {'native_dependency_installed':native,'service_active':state=='active','adapter_present':(BASE.parent/'control.py').is_file(),
+        'managed_dropin_present':Path('/etc/systemd/system/irqbalance.service.d/90-axion.conf').is_file(),'live_write_test':'not performed by read-only preflight'}
 def collect(contracts,registry,samples,interval,quick=False):
     k=Kernel(release());drivers={key:k.capability(key,value) for key,value in registry.items()}
     for a in contracts:
@@ -136,7 +145,7 @@ def collect(contracts,registry,samples,interval,quick=False):
         caps={key:drivers[key]['status'] for key in a['required_capabilities']}
         applications.append(dict(name=a['name'],scope=a['scope'],package=a['package'],installed_version=packages.get(a['package']),
             driver_candidates=caps,drivers_ready=all(v=='available-evidence' for v in caps.values()) if caps else None,
-            full_port_certified=False,observer_test=observer_checks.get(a['package']),read_write_control='requires individual functional test'))
+            full_port_certified=False,observer_test=observer_checks.get(a['package']),control_evidence=control_evidence(a,packages),read_write_control='requires individual functional test'))
     return dict(schema=2,observer_tests={'mode':'skipped' if quick else 'bounded cached native observations','exercised':sum(x['status']=='read-only-exercised' for x in observer_checks.values()),'pending':sum(x['status']!='read-only-exercised' for x in observer_checks.values())},generated_utc=datetime.now(timezone.utc).isoformat(),board=board(),driver_candidates=drivers,
         live_samples=history,packages=packages,applications=applications,certification='none; local read-only preflight')
 def main():

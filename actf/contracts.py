@@ -69,7 +69,9 @@ def generate(rows,apps):
         stages['drivers']='candidate-map' if all(k in REGISTRY for k in kernel) else 'unmapped'
         stages['read_access']=stages['write_access']=stages['rpc']='static-candidates; dynamic review pending'
         if app.get('scope')=='native-observer':stages['live_monitor']='observer only'
+        if app.get('control')=='irqbalance':
+            stages.update(control='native adapter; CI and board evidence required',write_access='reviewed dedicated systemd drop-in',rollback='native transaction; CI and board evidence required')
         result.append(dict(name=name,owner=rec.get(name,{}).get('owner','review required'),scope=app.get('scope','unported'),
-            package=app.get('package') if app.get('status')=='built' else None,explicit_kmods=explicit,inferred_capabilities=sorted(set(inferred)),
+            package=app.get('package') if app.get('status')=='built' else None,control_adapter=app.get('control'),explicit_kmods=explicit,inferred_capabilities=sorted(set(inferred)),
             required_capabilities={k:REGISTRY.get(k) for k in kernel},sources=sources,stages=stages,full_port_certified=False))
     return result

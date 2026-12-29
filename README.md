@@ -57,3 +57,7 @@ The store includes original category illustrations, searchable recommended apps,
 ## Axion Compatibility Test Framework
 
 [Read ACTF and board preflight instructions](docs/ACTF.md). Every discovered application receives a contract. The TEST package `axion-actf` provides `sudo axion-test-data`, bounded per-application native observation evidence, and an opt-in daily refresh timer.
+
+### Native application control and APT signing
+
+See [native IRQbalance control](docs/NATIVE-CONTROL.md) for the first reviewed native service adapter and its limitations. The TEST channel still requires [owner signing-key provisioning](docs/SECURITY.md#provision-real-test-apt-signing). The full app and BPI-R3 Mini validation gates remain in force.

@@ -25,7 +25,19 @@ mapfile -t keys < <(gpg --list-secret-keys --with-colons | awk -F: '$1=="sec"{pr
 # expose a partially signed tree to the distribution commit.
 stage="$work/snapshot"
 mkdir -p "$stage/pool"
-if [[ -d "$target" ]]; then cp -a "$target/." "$stage/"; fi
+if [[ -d "$target" ]]; then
+    # Preserve only a snapshot authenticated by this same authorized key.
+    # Key rotation is a reviewed migration, not an implicit trust change.
+    gpg --batch --export "$FINGERPRINT" > "$work/trusted.gpg"
+    gpgv --keyring "$work/trusted.gpg" "$target/dists/$suite/InRelease"
+    gpgv --keyring "$work/trusted.gpg" "$target/SHA256SUMS.asc" "$target/SHA256SUMS"
+    (cd "$target" && sha256sum -c SHA256SUMS)
+    cp -a "$target/." "$stage/"
+fi
+for deb in out/pool/*.deb; do
+    old="$stage/pool/${deb##*/}"
+    if [[ -e "$old" ]]; then cmp "$deb" "$old" || { echo 'Immutable version collision' >&2; exit 1; }; fi
+done
 cp out/pool/*.deb "$stage/pool/"
 cp out/*.json "$stage/"
 export AXION_SIGNING_FINGERPRINT="$FINGERPRINT"

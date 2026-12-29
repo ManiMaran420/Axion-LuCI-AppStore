@@ -6,6 +6,7 @@ ROOT=Path('/usr/lib/axion')
 sys.path.insert(0,str(ROOT))
 from axion import probe
 from observer import observe
+from control import dispatch as control_dispatch
 from apt_sources import curate,apt_options
 
 rows=json.loads((ROOT/'catalog.json').read_text())
@@ -45,6 +46,7 @@ def inspect(name):
 
 def transaction(request):
     name=request['package']
+    if request.get('action')=='remove' and name=='axion-luci-app-irqbalance' and Path('/etc/systemd/system/irqbalance.service.d/90-axion.conf').exists():raise ValueError('Restore native configuration before removing the control port')
     if name not in allowed: raise ValueError('Unknown package')
     if request['action']=='remove':
         if not current(name): raise ValueError('Not installed')
@@ -82,11 +84,14 @@ class Store(http.server.BaseHTTPRequestHandler):
             return self.send_error(403)
         try:
             n=int(self.headers['Content-Length'])
-            if not 0<n<=512: raise ValueError()
+            if not 0<n<=8192: raise ValueError()
             data=self.rfile.read(n)
             req=json.loads(data)
             if req['action']=='inspect':
                 return self.send(json.dumps(inspect(req['package'])).encode())
+            if req['action']=='control':
+                client.send(data)
+                return self.send(client.recv(65536))
             if req['action']!='list':
                 client.send(data)
                 logs.append(client.recv(16384).decode())
@@ -109,10 +114,16 @@ if __name__=='__main__':
     if os.fork():
         client.close()
         httpd.server_close()
-        while data:=server.recv(513):
-            try: answer=transaction(json.loads(data))
-            except Exception as e: answer='Refused: '+str(e)
-            server.send(answer.encode()[:16000])
+        while data:=server.recv(8193):
+            request=None
+            try:
+                request=json.loads(data)
+                if request.get('action')=='control':
+                    answer=json.dumps({'ok':True,'result':control_dispatch(request)})
+                else: answer=transaction(request)
+            except Exception as e:
+                answer=json.dumps({'ok':False,'error':str(e)}) if isinstance(request,dict) and request.get('action')=='control' else 'Refused: '+str(e)
+            server.send(answer.encode()[:65000])
         os.wait()
         shutil.rmtree(trusted)
     else:

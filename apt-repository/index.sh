@@ -22,3 +22,5 @@ gpg --batch --yes "${signer[@]}" -ab -o "$dst/Release.gpg" "$dst/Release"
 gpgv --keyring "$PWD/axion.gpg" "$dst/InRelease"
 sha256sum pool/*.deb *.json > SHA256SUMS
 gpg --batch --yes "${signer[@]}" -ab -o SHA256SUMS.asc SHA256SUMS
+gpgv --keyring "$PWD/axion.gpg" "$dst/Release.gpg" "$dst/Release"
+gpgv --keyring "$PWD/axion.gpg" SHA256SUMS.asc SHA256SUMS

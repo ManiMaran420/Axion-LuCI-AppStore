@@ -21,6 +21,11 @@ try:
     assert call('install',package=observer,version=version)['state'][observer]['installed']==version
     r=call('inspect',package=observer)
     assert 'modem' in r['observations'] and 'ModemManager.service' in r['services']
+    p_name='axion-luci-app-irqbalance'
+    assert not call('control',package='apt',operation='status')['ok']
+    info=call('control',package=p_name,operation='status');assert info['ok'],info
+    s=info['result']['settings'];s['interval']=0
+    assert not call('control',package=p_name,operation='apply',settings=s)['ok']
     from browser import exercise
     exercise(url,key)
     assert not call('remove',package=observer)['state'][observer]['installed']

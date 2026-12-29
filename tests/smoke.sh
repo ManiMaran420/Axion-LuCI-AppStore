@@ -25,7 +25,9 @@ sudo apt-get -y install axion-actf
 mapfile -t observers < <(find out/pool -name '*-observer_*.deb' -printf '%f\n' | cut -d_ -f1 | sort)
 test "${#observers[@]}" -ge 119
 sudo apt-get -y install axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
-python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
+# Explicit native prerequisite on disposable CI; observers never start optional services.
+sudo apt-get install -y --no-install-recommends irqbalance
+python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle irqbalance "${observers[@]}"
 mapfile -t runtime < <(python3 - <<'PYUPGRADE'
 import json
 for p in json.load(open('out/dependency-inventory.json'))['packages']:
@@ -48,6 +50,8 @@ if python3 -I /usr/lib/axion/hardware.py kmod-unknown; then exit 1; fi
 python3 tests/session.py
 sudo apt-get -y install axion-luci-app-irqbalance axion-luci-app-hd-idle
 node tests/views.js
+sudo --preserve-env=RUNNER_ENVIRONMENT /usr/bin/python3 -I tests/native_control.py > out/control-test.json
+python3 -c 'import json; assert json.load(open("out/control-test.json"))["real_native_service"]'
 sudo apt-get -y install "${observers[@]}"
 python3 tests/observers.py
 python3 actf/trace_observers.py
@@ -59,7 +63,7 @@ assert r['schema']==2 and r['observer_tests']['exercised']==int(sys.argv[1]),r['
 assert r['observer_tests']['pending']==0,r['observer_tests']
 assert not any(a['full_port_certified'] for a in r['applications'])
 PYTEST
-python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
+python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle irqbalance "${observers[@]}"
 sudo apt-get -y purge "${observers[@]}"
 test -z "$(find /usr/lib/axion/observers -name '*.json' -print 2>/dev/null || true)"
 sudo apt-get -y purge axion-luci-app-irqbalance axion-luci-app-hd-idle axion-actf axion-appstore axion-compat

@@ -26,7 +26,7 @@ nav{padding:0 0 14px}#message{font-size:13px}.actions{margin-top:auto}#more{marg
 <nav><input type="search" id="search" placeholder="Search applications"><select id="category" aria-label="Category"></select><select id="scope" aria-label="Catalogue"><option>Recommended</option><option>Ports</option><option>Native observers</option><option>Installed</option><option>All applications</option><option>Quarantined</option></select><button class="secondary" id="reload">Refresh</button></nav>
 <details><summary>Session installation log</summary><pre id="logs"></pre></details>
 </section>
-<p id="message" role="status"></p><main></main><button hidden id="more" class="secondary">Show more</button><pre id="report"></pre>
+<p id="message" role="status"></p><main></main><button hidden id="more" class="secondary">Show more</button><section hidden id="control-panel"></section><pre id="report"></pre>
 <script>
 const $=s=>document.querySelector(s)
 let model,secret,limit=24
@@ -85,6 +85,7 @@ function render(){
  let actions=el('div','',a);actions.className='actions'
  if(s.installed){
  el('button','Open '+s.installed,actions).onclick=()=>r.scope==='native-observer'?inspect(p):show(r.adapter)
+ if(r.control==='irqbalance')el('button','Configure IRQbalance',actions).onclick=()=>openControl(p)
  el('button','Remove',actions).onclick=()=>confirm('Remove '+p+'?')&&api('remove',p)}
  for(let v of s.versions)if(v!==s.installed)el('button',(s.installed?'Switch to ':'Install ')+v,actions).onclick=()=>confirm(p+' '+v+'?')&&api('install',p,v)
  if(!s.versions.length)el('small','No indexed APT version',actions)
@@ -99,6 +100,35 @@ async function inspect(p){
  out.textContent=r.ok?JSON.stringify(await r.json(),null,2):'Observer unavailable'
  }catch(e){out.textContent='Local observer unavailable'}
  out.scrollIntoView()
+}
+let controlTimer
+async function controlRequest(p,operation,settings){
+ let r=await fetch('/api',{method:'POST',headers:{Authorization:secret},body:JSON.stringify({action:'control',package:p,operation,...(settings?{settings}:{})})})
+ if(!r.ok)throw Error('Control session refused')
+ let result=await r.json();if(!result.ok)throw Error(result.error);return result.result
+}
+async function openControl(p){
+ clearInterval(controlTimer);let panel=$('#control-panel');panel.hidden=false;panel.replaceChildren()
+ let heading=el('h2','IRQbalance · native settings',panel),status=el('p','Checking native daemon…',panel)
+ el('button','Close',panel).onclick=()=>{clearInterval(controlTimer);panel.hidden=true}
+ panel.scrollIntoView()
+ try{
+ let data=await controlRequest(p,'status'),s=data.settings
+ status.textContent=(data.active?'Running':'Stopped')+' · '+(data.managed?'Axion-managed settings':'Native defaults')+(data.recovery_pending?' · Interrupted transaction must be restored':'')
+ let form=el('form','',panel),fields={}
+ for(let [key,label,type] of [['enabled','Enable service','checkbox'],['deepestcache','Cache depth','number'],['interval','Interval (seconds)','number'],['banned_cpulist','Excluded CPU IDs (comma-separated)','text'],['banirq','Excluded IRQ IDs (comma-separated)','text'],['debug','Debug logging','checkbox']]){
+  let l=el('label',label+' ',form),i=el('input','',l);i.type=type;fields[key]=i
+  if(type==='checkbox')i.checked=s[key];else i.value=Array.isArray(s[key])?s[key].join(','):s[key]
+ }
+ el('small','Online CPUs: '+data.cpus.join(', ')+' · Valid IRQs: '+data.irqs.join(', '),panel)
+ let save=el('button','Apply settings',form);save.type='submit';save.disabled=!!data.recovery_pending
+ form.onsubmit=async e=>{e.preventDefault();if(!confirm('Apply native IRQbalance settings? Failed service activation restores the previous configuration.'))return
+  let settings={};for(let [k,i] of Object.entries(fields))settings[k]=i.type==='checkbox'?i.checked:i.type==='number'?Number(i.value):i.value.trim()?i.value.split(',').map(x=>Number(x.trim())):[]
+  save.disabled=true;try{await controlRequest(p,'apply',settings);await openControl(p)}catch(e){status.textContent=e.message;save.disabled=false}}
+ let back=el('button','Rollback last change',panel);back.disabled=!data.rollback_available
+ back.onclick=async()=>{if(!confirm('Restore the prior IRQbalance configuration and service state?'))return;try{await controlRequest(p,'rollback');await openControl(p)}catch(e){status.textContent=e.message}}
+ controlTimer=setInterval(async()=>{try{let d=await controlRequest(p,'status');status.textContent=(d.active?'Running':'Stopped')+' · '+(d.managed?'Axion-managed settings':'Native defaults')+(d.recovery_pending?' · Recovery pending':'')}catch(e){status.textContent=e.message;clearInterval(controlTimer)}},5000)
+ }catch(e){status.textContent=e.message}
 }
 const E=(tag,text)=>text,uci={get:(config,id,key)=>key==='disk'?id:null}
 function show(fn){

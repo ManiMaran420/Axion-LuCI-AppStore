@@ -64,6 +64,8 @@ def convert(row):
     package='axion-'+name
     doc='usr/share/doc/'+package+'/'
     row.update(category=category,summary=summary,package=package,adapter=fn,scope='upstream-partial')
+    if name=='luci-app-irqbalance':
+        row.update(control='irqbalance',summary='Native IRQ monitoring and configuration: service, cache depth, interval, CPU and IRQ exclusions, debug. Requires installed native irqbalance and hardware validation.')
     code='// Apache-2.0 · modified for read-only Axion views. See '+doc+'\n'+m[0]+'\n'
     files={doc+path.name:js,doc+'Makefile':(src/'Makefile').read_text(),LIB+fn+'.js':code}
     build(package,files,'axion-compat'+(', util-linux' if fn=='disk' else ''),row)
@@ -127,6 +129,7 @@ def main():
     (OUT/'recommended.json').write_text(plan)
     if not profiles.keys() <= selected: raise SystemExit('Regression gate: missing baseline port')
     build('axion-compat',{LIB+'axion.py':Path('compat/axion.py').read_text(),LIB+'observer.py':Path('compat/observer.py').read_text(),
+        LIB+'control.py':Path('compat/control.py').read_text(), 'usr/bin/axion-app-control':'#!/bin/sh\nexec /usr/bin/python3 -I /usr/lib/axion/control.py "$@"\n',
         LIB+'hardware.py':Path('compat/hardware.py').read_text(),LIB+'drivers.json':Path('manifests/drivers.json').read_text(),
         **{'usr/lib/systemd/system/'+p.name:p.read_text() for p in Path('compat').glob('axion-driver-check.*')}},'python3, util-linux')
     build('axion-appstore',{LIB+'catalog.json':catalog,LIB+'apps.json':json.dumps(apps,ensure_ascii=False),LIB+'recommended.json':plan,LIB+'categories.webp':Path('appstore/assets/categories.webp').read_bytes(),LIB+'index.html':Path('appstore/index.html').read_text(),
