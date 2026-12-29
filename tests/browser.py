@@ -1,4 +1,4 @@
-from playwright.sync_api import sync_playwright
+from playwright.sync_api import sync_playwright, expect
 def exercise(url,key):
     with sync_playwright() as pw:
         browser=pw.chromium.launch()
@@ -17,7 +17,7 @@ def exercise(url,key):
         assert page.locator('article').count()==1
         assert page.locator('article').get_by_text('TEST · native observer').count()==1
         page.locator('article button',has_text='Open ').click()
-        page.wait_for_function("document.querySelector('#report').textContent.includes('ModemManager.service')")
+        expect(page.locator("#report")).to_contain_text("ModemManager.service")
         page.screenshot(path='out/native-observer.png')
         page.fill('#search','')
         page.select_option('#scope',label='Ports')
@@ -39,6 +39,6 @@ def exercise(url,key):
         assert page.locator('article').count()==1
         page.select_option('#category',index=0)
         page.locator('article button',has_text='Open ').first.click()
-        page.wait_for_function("document.querySelector('#report').textContent.length > 0")
+        expect(page.locator("#report")).not_to_be_empty()
         page.screenshot(path='out/installed-port.png')
         browser.close()
