@@ -1,15 +1,110 @@
 {
- "kmod-nvme":["nvme","nvme_core"],
- "kmod-usb-net-qmi-wwan":["qmi_wwan"],
- "kmod-usb-net-cdc-mbim":["cdc_mbim"],
- "kmod-usb-serial-option":["option"],
- "kmod-usb-wdm":["cdc_wdm"],
- "kmod-mt7915e":["mt7915e"],
- "kmod-mt76":["mt76"],
- "kmod-mac80211":["mac80211"],
- "kmod-cfg80211":["cfg80211"],
- "kmod-nft-core":["nf_tables"],
- "kmod-wireguard":["wireguard"],
- "kmod-nft-offload":["nft_flow_offload"],
- "kmod-thermal":["thermal"]
+  "kmod-nvme": [
+    "nvme",
+    "nvme_core"
+  ],
+  "kmod-usb-net-qmi-wwan": [
+    "qmi_wwan"
+  ],
+  "kmod-usb-net-cdc-mbim": [
+    "cdc_mbim"
+  ],
+  "kmod-usb-serial-option": [
+    "option",
+    "usb_wwan"
+  ],
+  "kmod-usb-wdm": [
+    "cdc_wdm"
+  ],
+  "kmod-mt7915e": [
+    "mt7915e",
+    "mt76"
+  ],
+  "kmod-mt76": [
+    "mt76"
+  ],
+  "kmod-mac80211": [
+    "mac80211"
+  ],
+  "kmod-cfg80211": [
+    "cfg80211"
+  ],
+  "kmod-nft-core": [
+    "nf_tables"
+  ],
+  "kmod-wireguard": [
+    "wireguard"
+  ],
+  "kmod-nft-offload": [
+    "nft_flow_offload"
+  ],
+  "kmod-thermal": [],
+  "kmod-batman-adv": [
+    "batman_adv"
+  ],
+  "kmod-fs-cifs": [
+    "cifs"
+  ],
+  "kmod-fs-exfat": [
+    "exfat"
+  ],
+  "kmod-fs-msdos": [
+    "msdos"
+  ],
+  "kmod-fs-ntfs3": [
+    "ntfs3"
+  ],
+  "kmod-ifb": [
+    "ifb"
+  ],
+  "kmod-inet-diag": [
+    "inet_diag"
+  ],
+  "kmod-macvlan": [
+    "macvlan"
+  ],
+  "kmod-md-linear": [
+    "linear"
+  ],
+  "kmod-md-raid456": [
+    "raid456"
+  ],
+  "kmod-nf-reject": [
+    "nf_reject_ipv4"
+  ],
+  "kmod-nf-reject6": [
+    "nf_reject_ipv6"
+  ],
+  "kmod-nft-nat": [
+    "nft_nat",
+    "nf_nat"
+  ],
+  "kmod-nft-socket": [
+    "nft_socket"
+  ],
+  "kmod-nft-tproxy": [
+    "nft_tproxy"
+  ],
+  "kmod-nls-cp932": [
+    "nls_cp932"
+  ],
+  "kmod-nls-cp936": [
+    "nls_cp936"
+  ],
+  "kmod-nls-cp950": [
+    "nls_cp950"
+  ],
+  "kmod-sched-core": [],
+  "kmod-tun": [
+    "tun"
+  ],
+  "kmod-usb-ledtrig-usbport": [
+    "ledtrig_usbport"
+  ],
+  "kmod-usb-printer": [
+    "usblp"
+  ],
+  "kmod-usb-serial": [
+    "usbserial"
+  ]
 }

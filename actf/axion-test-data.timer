@@ -1,0 +1,8 @@
+[Unit]
+Description=Refresh Axion target test data after boot and daily
+[Timer]
+OnBootSec=90s
+OnUnitActiveSec=1d
+Unit=axion-test-data.service
+[Install]
+WantedBy=timers.target

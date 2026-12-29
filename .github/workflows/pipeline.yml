@@ -18,11 +18,12 @@ jobs:
           persist-credentials: false
       - run: PYTHONPATH=. python3 tests/policy.py
       - run: PYTHONPATH=. python3 tests/test_assessment.py
+      - run: PYTHONPATH=. python3 tests/test_actf.py
       - run: python3 upstream/sync.py
       - run: sudo apt-get update
       - run: python3 converter/build.py
       - run: python3 security/check.py
-      - run: sudo apt-get install -y apt-utils dpkg-dev
+      - run: sudo apt-get install -y apt-utils dpkg-dev strace
       - run: |
           python3 -m venv .venv
           .venv/bin/pip install playwright==1.51.0
@@ -78,4 +79,7 @@ jobs:
           test -f out/passed
           cd out
           sha256sum -c SHA256SUMS
-          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png native-observer.png
+          tar -czf axion-prebuilt-arm64.tar.gz pool SHA256SUMS *.json
+          sha256sum axion-prebuilt-arm64.tar.gz > AXION-PREBUILT-SHA256SUMS
+          cat AXION-PREBUILT-SHA256SUMS
+          gh release create "test-$GITHUB_RUN_NUMBER-$GITHUB_RUN_ATTEMPT" --target "$GITHUB_SHA" --prerelease --title "Axion TEST $GITHUB_RUN_NUMBER.$GITHUB_RUN_ATTEMPT" --notes "Noble ARM64 smoke tests. Partial upstream ports and original native observers. No full-port or physical validation. No firmware." pool/*.deb *.json SHA256SUMS store.png installed-port.png native-observer.png axion-prebuilt-arm64.tar.gz AXION-PREBUILT-SHA256SUMS

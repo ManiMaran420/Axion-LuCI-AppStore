@@ -1,8 +1,10 @@
-import hashlib, json, os, re, subprocess, tempfile, csv
+import hashlib, json, os, re, subprocess, tempfile, csv, sys
 from pathlib import Path
 from catalogue import recommendations
 from assessment import assess, unique
 from source_audit import audit, queue
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
+from actf.contracts import generate
 
 OUT=Path('out')
 LIB='usr/lib/axion/'
@@ -114,6 +116,9 @@ def main():
     assessment=assess(rows)
     apps=unique(rows)
     (OUT/'apps.json').write_text(json.dumps(apps,ensure_ascii=False,indent=1))
+    contracts=generate(rows,apps)
+    contract_json=json.dumps(contracts,ensure_ascii=False,indent=1)
+    (OUT/'contracts.json').write_text(contract_json)
     (OUT/'migration-queue.json').write_text(json.dumps(queue(apps),indent=1))
     (OUT/'assessment.json').write_text(json.dumps(assessment))
     catalog=json.dumps(rows,ensure_ascii=False,indent=1)
@@ -128,6 +133,11 @@ def main():
         'usr/bin/axion-appstore':Path('appstore/server.py').read_text(),
         PREFIX+'luci/menu.d/axion-store.json':Path('appstore/menu.json').read_text(),
         PREFIX+'ucode/luci/template/axion-store.ut':Path('appstore/view.ut').read_text()},'axion-compat, apt, dpkg')
+    build('axion-actf',{LIB+'actf/contracts.json':contract_json,
+        LIB+'actf/kernel-capabilities.json':Path('manifests/kernel-capabilities.json').read_text(),
+        LIB+'actf/preflight.py':Path('actf/preflight.py').read_text(),
+        'usr/bin/axion-test-data':Path('actf/axion-test-data').read_text(),
+        **{'usr/lib/systemd/system/'+p.name:p.read_text() for p in Path('actf').glob('axion-test-data.*')}},'python3, kmod, axion-compat, axion-appstore')
     debs=sorted((OUT/'pool').glob('*.deb'))
     components=[dict(type='application',name=p.name.split('_')[0],version=version,
         hashes=[{'alg':'SHA-256','content':digest(p.read_bytes())}],

@@ -50,3 +50,7 @@ The store includes original category illustrations, searchable recommended apps,
 ## Whole-catalogue assessment and native observers
 
 [Full catalogue coverage and conversion requirements](docs/FULL-CATALOGUE.md). The catalogue groups every discovered name and preserves every upstream variant. A set of original native read-only observers expands coverage to service state and board/network telemetry. These have distinct package names ending in `-observer`; no full upstream application is claimed operational yet.
+
+## Axion Compatibility Test Framework
+
+[Read ACTF and board preflight instructions](docs/ACTF.md). Every discovered application receives a contract. The TEST package `axion-actf` provides `sudo axion-test-data` and an opt-in daily refresh timer.
