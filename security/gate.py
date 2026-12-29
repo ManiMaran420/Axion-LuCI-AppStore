@@ -1,4 +1,4 @@
-"""Require a successful Ubuntu OS scan; block any reported critical runtime CVE."""
+"""Require a successful Ubuntu OS scan; block any reported high or critical runtime CVE."""
 import json,sys
 from collections import Counter
 from pathlib import Path
@@ -14,8 +14,8 @@ def assess(report,inventory):
     if not expected or not expected<=scanned:raise ValueError('Incomplete Ubuntu package inventory: '+', '.join(sorted(expected-scanned)))
     findings=[v for x in results for v in x.get('Vulnerabilities') or [] if v.get('PkgName') in expected]
     counts=Counter(v.get('Severity','UNKNOWN').upper() for v in findings)
-    blocked=[{'package':v.get('PkgName'),'id':v.get('VulnerabilityID'),'installed':v.get('InstalledVersion'),'fixed':v.get('FixedVersion')} for v in findings if v.get('Severity','').upper()=='CRITICAL']
-    return {'status':'blocked' if blocked else 'passed','scanner':'Trivy (pinned binary), Ubuntu vendor vulnerability database','scope':inventory['scope'],'ubuntu_packages':len(expected),'counts':dict(sorted(counts.items())),'critical':blocked,'limitations':'No guarantee of absence of vulnerabilities. Original Axion source, optional services, target kernel and physical firmware are outside vendor package CVE coverage.'}
+    blocked=[{'package':v.get('PkgName'),'id':v.get('VulnerabilityID'),'installed':v.get('InstalledVersion'),'fixed':v.get('FixedVersion')} for v in findings if v.get('Severity','').upper() in ('HIGH','CRITICAL')]
+    return {'status':'blocked' if blocked else 'passed','scanner':'Trivy (pinned binary), Ubuntu vendor vulnerability database','scope':inventory['scope'],'ubuntu_packages':len(expected),'counts':dict(sorted(counts.items())),'high_or_critical':blocked,'limitations':'No guarantee of absence of vulnerabilities. Original Axion source, optional services, target kernel and physical firmware are outside vendor package CVE coverage.'}
 
 def main():
     dest=Path('out/security-summary.json')

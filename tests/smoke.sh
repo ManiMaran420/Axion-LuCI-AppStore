@@ -17,6 +17,22 @@ Signed-By: /etc/apt/keyrings/axion-offline.gpg
 SOURCES
 sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/axion-offline.sources -o Dir::Etc::sourceparts=- update
 sudo apt-get -y install axion-actf
+# First resolve the actual runtime closure, then upgrade its installed native
+# packages on this disposable ARM64 runner before exercising any application.
+mapfile -t observers < <(find out/pool -name '*-observer_*.deb' -printf '%f\n' | cut -d_ -f1 | sort)
+test "${#observers[@]}" -ge 119
+sudo apt-get -y install axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
+python3 security/inventory.py "$RUNNER_TEMP/axion-security-root" out/dependency-inventory.json axion-actf axion-appstore axion-compat axion-luci-app-irqbalance axion-luci-app-hd-idle "${observers[@]}"
+mapfile -t runtime < <(python3 - <<'PYUPGRADE'
+import json
+for p in json.load(open('out/dependency-inventory.json'))['packages']:
+    if not p['name'].startswith('axion-'): print(p['name']+(':'+p['architecture'] if p['architecture']!='all' else ''))
+PYUPGRADE
+)
+test "${#runtime[@]}" -gt 0
+sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get -y --only-upgrade --no-install-recommends --no-remove install "${runtime[@]}"
+# Begin the store install/remove exercise from an actual uninstalled state.
+sudo apt-get -y purge axion-luci-app-hd-idle axion-luci-proto-modemmanager-observer
 axion-test-data --stdout > out/ci-preflight.json
 python3 - <<'PY'
 import json
@@ -29,8 +45,6 @@ if python3 -I /usr/lib/axion/hardware.py kmod-unknown; then exit 1; fi
 python3 tests/session.py
 sudo apt-get -y install axion-luci-app-irqbalance axion-luci-app-hd-idle
 node tests/views.js
-mapfile -t observers < <(find out/pool -name '*-observer_*.deb' -printf '%f\n' | cut -d_ -f1 | sort)
-test "${#observers[@]}" -ge 119
 sudo apt-get -y install "${observers[@]}"
 python3 tests/observers.py
 python3 actf/trace_observers.py

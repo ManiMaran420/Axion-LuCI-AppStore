@@ -38,6 +38,8 @@ class Security(unittest.TestCase):
         self.assertEqual(assess(r,inv)['status'],'passed')
         r['Results'][0]['Vulnerabilities']=[{'PkgName':'python3','Severity':'CRITICAL','VulnerabilityID':'fixture'}]
         self.assertEqual(assess(r,inv)['status'],'blocked')
+        r['Results'][0]['Vulnerabilities'][0]['Severity']='HIGH'
+        self.assertEqual(assess(r,inv)['status'],'blocked')
         r['Results'][0]['Packages']=[]
         with self.assertRaises(ValueError):assess(r,inv)
         with self.assertRaises(ValueError):assess({},inv)
