@@ -753,7 +753,7 @@
   "summary": "Identify attached disks and transport. Read only.",
   "package": "axion-luci-app-hd-idle",
   "adapter": "disk",
-  "deb_version": "0.1.4.1"
+  "deb_version": "0.1.5.1"
  },
  {
   "name": "luci-app-https-dns-proxy",
@@ -796,7 +796,7 @@
   "summary": "Interrupt counts by CPU. Read only.",
   "package": "axion-luci-app-irqbalance",
   "adapter": "parseInterrupts",
-  "deb_version": "0.1.4.1"
+  "deb_version": "0.1.5.1"
  },
  {
   "name": "luci-app-keepalived",

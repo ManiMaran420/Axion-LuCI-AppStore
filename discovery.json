@@ -1540,7 +1540,7 @@
   },
   {
     "repo": "openwrt/packages",
-    "commit": "7e5bbc818d7d6e7a3f51c2a4e82b1477cd79f1de",
+    "commit": "a213232ffa92e3254398c7e2a467c0ec17180313",
     "security_candidates": [
       "991bd47aa58e28fafee7e63fce1d17eb03684089 scapy: update to 2.8.0",
       "655bf7abcb86e12f308c3830cfc1e10e515281fb krb5: update to 1.22.5",
@@ -1554,8 +1554,7 @@
       "49292a0276ea4171b478e4a91f59585145881edd libtirpc: update to 1.3.8",
       "d6e2648067336ad3aadf85d504599558a7959a70 dbus: update to 1.16.6",
       "f0599a74be00accdf6d5030c2621708b2750f726 rpcbind: update to 1.3.1",
-      "aeeb339d0e7e7c148fc41dfaae71f89e6ede59d8 shadow: update to 4.20.5",
-      "ae17abe19c50927ee6ff43676034ea30dc09ffd8 tvheadend: update to 2026-12-21"
+      "aeeb339d0e7e7c148fc41dfaae71f89e6ede59d8 shadow: update to 4.20.5"
     ],
     "apps": []
   },
@@ -3841,8 +3840,7 @@
       "49292a0276ea4171b478e4a91f59585145881edd libtirpc: update to 1.3.8",
       "d6e2648067336ad3aadf85d504599558a7959a70 dbus: update to 1.16.6",
       "f0599a74be00accdf6d5030c2621708b2750f726 rpcbind: update to 1.3.1",
-      "aeeb339d0e7e7c148fc41dfaae71f89e6ede59d8 shadow: update to 4.20.5",
-      "ae17abe19c50927ee6ff43676034ea30dc09ffd8 tvheadend: update to 2026-12-21"
+      "aeeb339d0e7e7c148fc41dfaae71f89e6ede59d8 shadow: update to 4.20.5"
     ],
     "apps": []
   },
