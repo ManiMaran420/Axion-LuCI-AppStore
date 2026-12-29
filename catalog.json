@@ -56,7 +56,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-adblock",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -77,7 +77,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-adblock-fast",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -117,7 +117,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-advanced-reboot",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -178,7 +178,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-aria2",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -199,7 +199,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-attendedsysupgrade",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -219,7 +219,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-babeld",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -239,7 +239,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-banip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -279,7 +279,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-bird-babel",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -421,7 +421,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-crowdsec-firewall-bouncer",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -441,7 +441,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-csshnpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -482,7 +482,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ddns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -644,7 +644,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-firewall",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -753,7 +753,7 @@
   "summary": "Identify attached disks and transport. Read only.",
   "package": "axion-luci-app-hd-idle",
   "adapter": "disk",
-  "deb_version": "0.1.3.1"
+  "deb_version": "0.1.4.1"
  },
  {
   "name": "luci-app-https-dns-proxy",
@@ -772,7 +772,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-https-dns-proxy",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -796,7 +796,7 @@
   "summary": "Interrupt counts by CPU. Read only.",
   "package": "axion-luci-app-irqbalance",
   "adapter": "parseInterrupts",
-  "deb_version": "0.1.3.1"
+  "deb_version": "0.1.4.1"
  },
  {
   "name": "luci-app-keepalived",
@@ -836,7 +836,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ksmbd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "No reviewed adapter"
  },
  {
@@ -856,7 +856,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ledtrig-rssi",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -875,7 +875,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ledtrig-switch",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -897,7 +897,7 @@
   },
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-ledtrig-usbport",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -957,7 +957,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-lldpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -977,7 +977,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-lorawan-basicstation",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -1025,7 +1025,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-minidlna",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -1065,7 +1065,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-mwan3",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1105,7 +1105,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-nextdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -1126,7 +1126,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-nlbwmon",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -1195,7 +1195,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-olsr",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1217,7 +1217,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-olsr-services",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1239,7 +1239,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-olsr-viz",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1439,7 +1439,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-qos-legacy",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1459,7 +1459,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-qosify",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1500,7 +1500,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-rp-pppoe-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -1521,7 +1521,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-rustdesk-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -1541,7 +1541,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-samba4",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "No reviewed adapter"
  },
  {
@@ -1622,7 +1622,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-smartdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -1643,7 +1643,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-snmpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -1683,7 +1683,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-sqm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -1723,7 +1723,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-sshtunnel",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -1751,7 +1751,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-statistics",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -1792,7 +1792,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-tailscale-community",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -1954,7 +1954,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-uhttpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -1974,7 +1974,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-unbound",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -1995,7 +1995,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-upnp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2076,7 +2076,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-vnstat2",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -2096,7 +2096,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-watchcat",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -2141,7 +2141,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-wifihistory",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Wireless",
   "reason": "No reviewed adapter"
  },
  {
@@ -2161,7 +2161,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/applications/luci-app-wifischedule",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Wireless",
   "reason": "No reviewed adapter"
  },
  {
@@ -2240,7 +2240,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-3g",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -2259,7 +2259,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-autoip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2280,7 +2280,7 @@
   },
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-batman-adv",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -2299,7 +2299,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-external",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2318,7 +2318,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-gre",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2335,7 +2335,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-hnet",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2354,7 +2354,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-ipip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2373,7 +2373,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-ipv6",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2392,7 +2392,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-mbim",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -2411,7 +2411,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-modemmanager",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -2430,7 +2430,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-ncm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2450,7 +2450,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-nebula",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2470,7 +2470,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-openconnect",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2490,7 +2490,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-openfortivpn",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -2509,7 +2509,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-openthread",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2528,7 +2528,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-openvpn",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -2545,7 +2545,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-ppp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2564,7 +2564,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-pppossh",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2583,7 +2583,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-qmi",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -2602,7 +2602,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-relay",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2621,7 +2621,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-sstp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2641,7 +2641,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-unet",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2660,7 +2660,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-vpnc",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -2679,7 +2679,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-vti",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2699,7 +2699,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-vxlan",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2721,7 +2721,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-wireguard",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -2740,7 +2740,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-xfrm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2759,7 +2759,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/luci/tree/1db0ae9141363f166bcca188f8cbf3d4cce9a7d8/protocols/luci-proto-yggdrasil",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -2837,7 +2837,7 @@
   "drivers": {},
   "url": "https://github.com/openwrt/routing/tree/519acc39b13a55272937b13dee6c837c9dba1a8d/luci-app-cjdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -2882,7 +2882,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-3ginfo-lite",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -2942,7 +2942,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-adblock",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -2963,7 +2963,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-adblock-fast",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -3003,7 +3003,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-advanced-reboot",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -3105,7 +3105,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-appfilter",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -3126,7 +3126,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-aria2",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -3166,7 +3166,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-attendedsysupgrade",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -3183,7 +3183,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-autoreboot",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -3203,7 +3203,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-babeld",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -3223,7 +3223,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-banip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -3263,7 +3263,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-bird-babel",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -3367,7 +3367,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-cifs-mount",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -3504,7 +3504,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-crowdsec-firewall-bouncer",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -3524,7 +3524,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-csshnpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -3607,7 +3607,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ddns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -3626,7 +3626,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ddns-go",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -3674,7 +3674,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-diskman",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -3825,7 +3825,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-eqos",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -3941,7 +3941,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-firewall",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Firewall",
   "reason": "No reviewed adapter"
  },
  {
@@ -4065,7 +4065,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-hd-idle",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Alternative upstream for selected port"
  },
  {
@@ -4109,7 +4109,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-https-dns-proxy",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -4134,7 +4134,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ipsec-vpnd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -4154,7 +4154,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-irqbalance",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "Alternative upstream for selected port"
  },
  {
@@ -4215,7 +4215,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ksmbd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "No reviewed adapter"
  },
  {
@@ -4235,7 +4235,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ledtrig-rssi",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -4254,7 +4254,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ledtrig-switch",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -4276,7 +4276,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-ledtrig-usbport",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -4336,7 +4336,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-lldpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -4356,7 +4356,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-lorawan-basicstation",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -4423,7 +4423,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-minidlna",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -4442,7 +4442,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-modemband",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -4483,7 +4483,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-music-remote-center",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -4503,7 +4503,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-mwan3",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -4582,7 +4582,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-nextdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -4605,7 +4605,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-nfs",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "No reviewed adapter"
  },
  {
@@ -4666,7 +4666,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-nlbwmon",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -4755,7 +4755,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-oled",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "System",
   "reason": "No reviewed adapter"
  },
  {
@@ -4777,7 +4777,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-olsr",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -4799,7 +4799,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-olsr-services",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -4821,7 +4821,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-olsr-viz",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -4939,7 +4939,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-openvpn-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -5164,7 +5164,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-pppoe-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -5243,7 +5243,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-qos-legacy",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -5263,7 +5263,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-qosify",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -5343,7 +5343,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-rp-pppoe-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -5362,7 +5362,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-rtp2httpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -5381,7 +5381,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-rustdesk-server",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -5401,7 +5401,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-samba4",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "No reviewed adapter"
  },
  {
@@ -5502,7 +5502,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-smartdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -5529,7 +5529,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-sms-tool-js",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -5550,7 +5550,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-snmpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -5602,7 +5602,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-softethervpn",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -5641,7 +5641,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-sqm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -5681,7 +5681,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-sshtunnel",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -5709,7 +5709,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-statistics",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -5812,7 +5812,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-tailscale-community",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6015,7 +6015,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-uhttpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -6036,7 +6036,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-unblockneteasemusic",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Multimedia",
   "reason": "No reviewed adapter"
  },
  {
@@ -6056,7 +6056,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-unbound",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -6077,7 +6077,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-upnp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6100,7 +6100,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-usb-printer",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Storage",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -6200,7 +6200,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-vnstat2",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -6220,7 +6220,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-vsftpd",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Services",
   "reason": "No reviewed adapter"
  },
  {
@@ -6240,7 +6240,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-watchcat",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Monitoring",
   "reason": "No reviewed adapter"
  },
  {
@@ -6312,7 +6312,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-wifihistory",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Wireless",
   "reason": "No reviewed adapter"
  },
  {
@@ -6332,7 +6332,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-wifischedule",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Wireless",
   "reason": "No reviewed adapter"
  },
  {
@@ -6433,7 +6433,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/applications/luci-app-zerotier",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6452,7 +6452,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-3g",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -6471,7 +6471,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-autoip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6492,7 +6492,7 @@
   },
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-batman-adv",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "Kernel capability and hardware review required"
  },
  {
@@ -6511,7 +6511,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-external",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6530,7 +6530,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-gre",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6547,7 +6547,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-hnet",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6566,7 +6566,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-ipip",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6585,7 +6585,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-ipv6",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6604,7 +6604,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-mbim",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -6623,7 +6623,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-minieap",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6642,7 +6642,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-modemmanager",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -6661,7 +6661,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-ncm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6681,7 +6681,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-nebula",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6701,7 +6701,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-openconnect",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6721,7 +6721,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-openfortivpn",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6740,7 +6740,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-openthread",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6759,7 +6759,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-openvpn",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6776,7 +6776,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-ppp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6795,7 +6795,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-pppossh",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6814,7 +6814,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-qmi",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "5G and LTE",
   "reason": "No reviewed adapter"
  },
  {
@@ -6833,7 +6833,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-quectel",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6852,7 +6852,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-relay",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6871,7 +6871,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-sstp",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6891,7 +6891,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-unet",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6910,7 +6910,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-vpnc",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6929,7 +6929,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-vti",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6949,7 +6949,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-vxlan",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -6971,7 +6971,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-wireguard",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "VPN",
   "reason": "No reviewed adapter"
  },
  {
@@ -6990,7 +6990,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-xfrm",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -7009,7 +7009,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/luci/tree/d350e7c51abb1a82488bc9c90ba65e4c5604e8b9/protocols/luci-proto-yggdrasil",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  },
  {
@@ -7154,7 +7154,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/routing/tree/18168b34682cd7cd159c151c248350bc6f5649ff/luci-app-cjdns",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "DNS and DHCP",
   "reason": "No reviewed adapter"
  },
  {
@@ -7171,7 +7171,7 @@
   "drivers": {},
   "url": "https://github.com/immortalwrt/routing/tree/18168b34682cd7cd159c151c248350bc6f5649ff/luci-app-olsrd2",
   "status": "quarantined",
-  "category": "Utilities",
+  "category": "Network",
   "reason": "No reviewed adapter"
  }
 ]

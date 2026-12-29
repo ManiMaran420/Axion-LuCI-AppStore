@@ -1,6 +1,6 @@
 # Axion OS · Compatibility dashboard
 
-[Run 52417027573](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52417027573) · ARM64 smoke passed
+[Run 52417305314](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52417305314) · ARM64 smoke passed
 
 | LuCI source entries | Count |
 |---|---:|
