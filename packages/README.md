@@ -1,0 +1,1 @@
+Debian control files and payloads are staged in fresh temporary roots by converter/build.py. Only read-only parts are packaged. No maintainer scripts, kernel modules, init hooks or daemon dependencies.

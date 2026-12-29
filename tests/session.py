@@ -1,0 +1,21 @@
+import urllib.request as web, urllib.error, json,subprocess,os,signal
+p=subprocess.Popen(['sudo','axion-appstore'],stdout=subprocess.PIPE,text=True,start_new_session=True)
+try:
+    key=p.stdout.readline().split()[-1]
+    url='http://127.0.0.1:18861'
+    assert b'App Store' in web.urlopen(url).read()
+    def call(action='list',token=key,**kw):
+        req=web.Request(url+'/api',json.dumps(dict(action=action,**kw)).encode(),{'Authorization':token,'Origin':url})
+        return json.load(web.urlopen(req,timeout=60))
+    try: call(token='invalid')
+    except urllib.error.HTTPError as e: assert e.code==403
+    else: raise AssertionError()
+    name='axion-luci-app-hd-idle'
+    v=call()['state'][name]['versions'][0]
+    assert call('remove',package='apt')['logs'][-1].startswith('Refused')
+    r=call('install',package=name,version=v)
+    assert r['state'][name]['installed']==v,r['logs']
+    assert b'function disk' in web.urlopen(url+'/disk.js').read()
+    assert not call('remove',package=name)['state'][name]['installed']
+finally:
+    subprocess.run(['sudo','kill','-TERM','--','-'+str(p.pid)],check=False)

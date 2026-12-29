@@ -13,12 +13,16 @@ jobs:
     runs-on: ubuntu-24.04-arm
     timeout-minutes: 35
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           persist-credentials: false
       - run: python3 upstream/sync.py
-      - uses: actions/upload-artifact@v4
+      - run: python3 converter/build.py
+      - run: python3 security/check.py
+      - run: sudo apt-get install -y apt-utils dpkg-dev
+      - run: bash tests/smoke.sh
+      - uses: actions/upload-artifact@v6
         if: always()
         with:
-          name: discovery
+          name: arm64-test
           path: out/

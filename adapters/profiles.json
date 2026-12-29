@@ -1,0 +1,4 @@
+{
+ "luci-app-irqbalance":["irqbalance","parseInterrupts","b86fa58706128b9a8a0f8f752f06be465d630651fcb317905af75286096f8c09","Monitoring","Interrupt counts by CPU. Read only."],
+ "luci-app-hd-idle":["hd_idle","disk","76b930a5c4e166805b1f752f1b3627341c28bc8b3dcf7790ba5acf502f0215e6","Storage","Identify attached disks and transport. Read only."]
+}
