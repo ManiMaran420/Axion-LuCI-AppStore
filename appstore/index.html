@@ -114,6 +114,9 @@ async function openControl(p){
  panel.scrollIntoView()
  try{
  let data=await controlRequest(p,'status'),s=data.settings
+ let live=el('p','',panel)
+ const updateCounters=d=>{live.textContent='Hardware IRQ totals: '+(Object.entries(d.interrupt_totals||{}).map(([k,v])=>k+' '+v).join(' · ')||'Unavailable')}
+ updateCounters(data)
  status.textContent=(data.active?'Running':'Stopped')+' · '+(data.managed?'Axion-managed settings':'Native defaults')+(data.recovery_pending?' · Interrupted transaction must be restored':'')
  let form=el('form','',panel),fields={}
  for(let [key,label,type] of [['enabled','Enable service','checkbox'],['deepestcache','Cache depth','number'],['interval','Interval (seconds)','number'],['banned_cpulist','Excluded CPU IDs (comma-separated)','text'],['banirq','Excluded IRQ IDs (comma-separated)','text'],['debug','Debug logging','checkbox']]){
@@ -127,7 +130,9 @@ async function openControl(p){
   save.disabled=true;try{await controlRequest(p,'apply',settings);await openControl(p)}catch(e){status.textContent=e.message;save.disabled=false}}
  let back=el('button','Rollback last change',panel);back.disabled=!data.rollback_available
  back.onclick=async()=>{if(!confirm('Restore the prior IRQbalance configuration and service state?'))return;try{await controlRequest(p,'rollback');await openControl(p)}catch(e){status.textContent=e.message}}
- controlTimer=setInterval(async()=>{try{let d=await controlRequest(p,'status');status.textContent=(d.active?'Running':'Stopped')+' · '+(d.managed?'Axion-managed settings':'Native defaults')+(d.recovery_pending?' · Recovery pending':'')}catch(e){status.textContent=e.message;clearInterval(controlTimer)}},5000)
+ let restore=el('button','Return to native defaults',panel);restore.disabled=!data.managed||data.recovery_pending
+ restore.onclick=async()=>{if(!confirm('Remove Axion settings and restore native defaults, preserving current service on/off state?'))return;try{await controlRequest(p,'restore-native');await openControl(p)}catch(e){status.textContent=e.message}}
+ controlTimer=setInterval(async()=>{try{let d=await controlRequest(p,'status');updateCounters(d);status.textContent=(d.active?'Running':'Stopped')+' · '+(d.managed?'Axion-managed settings':'Native defaults')+(d.recovery_pending?' · Recovery pending':'')}catch(e){status.textContent=e.message;clearInterval(controlTimer)}},5000)
  }catch(e){status.textContent=e.message}
 }
 const E=(tag,text)=>text,uci={get:(config,id,key)=>key==='disk'?id:null}

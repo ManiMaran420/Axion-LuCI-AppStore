@@ -42,6 +42,20 @@ def parse(data):
     return settings
 
 
+def interrupt_sample():
+    # Bounded native counters, no device names or arbitrary paths from the client.
+    try:
+        with Path('/proc/interrupts').open() as f:lines=f.read(65536).splitlines()
+        cpus=re.findall(r'CPU\d+',lines[0]);totals=[0]*len(cpus)
+        for line in lines[1:]:
+            if not re.match(r'^\s*\d+:',line):continue
+            values=line.split(':',1)[1].split()[:len(cpus)]
+            if len(values)==len(cpus) and all(v.isdigit() for v in values):
+                totals=[a+int(b) for a,b in zip(totals,values)]
+        return dict(zip(cpus,totals))
+    except (OSError,IndexError):return {}
+
+
 def cmd(*args,check=True):
     p=subprocess.run(args,check=check,capture_output=True,text=True,timeout=25,env={'PATH':'/usr/sbin:/usr/bin:/sbin:/bin','LC_ALL':'C'})
     return p.stdout.strip()
@@ -127,7 +141,7 @@ class NativeIRQ:
         cpus,irqs=self.facts();snap=self.snapshot()
         s=parse(snap['config']) or dict(enabled=snap['enabled'],deepestcache=2,interval=10,banned_cpulist=[],banirq=[],debug=False)
         s['enabled']=snap['enabled']
-        return dict(settings=s,active=snap['active'],managed=snap['config'] is not None,cpus=cpus,irqs=irqs)
+        return dict(settings=s,active=snap['active'],managed=snap['config'] is not None,cpus=cpus,irqs=irqs,interrupt_totals=interrupt_sample())
 
 
 class Transaction:
@@ -145,10 +159,14 @@ class Transaction:
                 if not last:raise ValueError('No saved transaction')
                 if not last['pending'] and last['after']!=current:raise ValueError('External changes detected; rollback refused')
                 self.b.apply(last['before']);atomic(self.journal,None);return self.b.status()
-            if action!='apply':raise ValueError('Unknown control operation')
+            if action not in ('apply','restore-native'):raise ValueError('Unknown control operation')
             if last and last['pending']:raise ValueError('Interrupted transaction: restore previous state first')
-            s=validate(settings,*self.b.facts())
-            target=dict(config=render(s),enabled=s['enabled'],active=s['enabled'])
+            if action=='restore-native':
+                if current['config'] is None:raise ValueError('Native defaults already active')
+                target={**current,'config':None}
+            else:
+                s=validate(settings,*self.b.facts())
+                target=dict(config=render(s),enabled=s['enabled'],active=s['enabled'])
             record=dict(before=current,after=target,pending=True)
             atomic(self.journal,json.dumps(record))
             try:
@@ -162,14 +180,14 @@ class Transaction:
 
 
 def dispatch(req):
-    if not isinstance(req,dict) or req.get('package')!=PACKAGE or req.get('operation') not in ('status','apply','rollback'):raise ValueError('Unreviewed app or operation')
+    if not isinstance(req,dict) or req.get('package')!=PACKAGE or req.get('operation') not in ('status','apply','rollback','restore-native'):raise ValueError('Unreviewed app or operation')
     if set(req)!=({'action','package','operation','settings'} if req['operation']=='apply' else {'action','package','operation'}):raise ValueError('Unexpected request fields')
     return Transaction(NativeIRQ()).do(req['operation'],req.get('settings'))
 
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('operation',choices=['status','apply','rollback'])
+    parser.add_argument('operation',choices=['status','apply','rollback','restore-native'])
     args=parser.parse_args();req=dict(action='control',package=PACKAGE,operation=args.operation)
     if args.operation=='apply':
         import sys

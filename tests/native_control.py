@@ -19,6 +19,12 @@ try:
     except ValueError:pass
     else:raise AssertionError('Invalid input accepted')
     assert b.snapshot()==before
-    print(json.dumps({'package':'axion-luci-app-irqbalance','real_native_service':True,'native_process_args':True,'enable_disable':True,'rollback':True,'invalid_input_refused':True,'physical_hardware':False}))
+    # Exercise multiple writes then release control back to the native vendor unit.
+    s['enabled']=before['enabled'];t.do('apply',s)
+    s['interval']=12;t.do('apply',s);result=t.do('restore-native');assert not result['managed']
+    assert b.snapshot()['config'] is None
+    # Restore original active and enablement state for this disposable test.
+    b.apply(before);t.journal.unlink()
+    print(json.dumps({'package':'axion-luci-app-irqbalance','real_native_service':True,'native_process_args':True,'enable_disable':True,'rollback':True,'restore_native_defaults':True,'invalid_input_refused':True,'physical_hardware':False}))
 finally:
     if t.journal.exists():t.do('rollback')

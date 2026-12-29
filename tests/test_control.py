@@ -35,4 +35,7 @@ class ControlTests(unittest.TestCase):
             record=json.loads(t.journal.read_text());record['pending']=True;t.journal.write_text(json.dumps(record))
             with self.assertRaisesRegex(ValueError,'Interrupted'):t.do('apply',BASE)
             t.do('rollback');self.assertEqual(b.snapshot(),before)
+            t.do('apply',BASE);t.do('apply',{**BASE,'interval':15});t.do('restore-native')
+            self.assertIsNone(b.snapshot()['config']);self.assertTrue(b.snapshot()['active'])
+            t.do('rollback');self.assertEqual(parse(b.snapshot()['config'])['interval'],15)
 if __name__=='__main__':unittest.main()
