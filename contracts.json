@@ -184,7 +184,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-acl",
     "license": "Apache-2.0",
     "dependencies": [
@@ -286,7 +286,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-acme",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -404,7 +404,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-adblock",
     "license": "Apache-2.0",
     "dependencies": [
@@ -570,7 +570,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-adblock-fast",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -722,7 +722,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-adguardhome",
     "license": "GPL-2.0-only",
     "dependencies": [
@@ -838,7 +838,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-advanced-reboot",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -1097,7 +1097,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-antiblock",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -1213,7 +1213,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-apinger",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1421,7 +1421,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-aria2",
     "license": "MIT",
     "dependencies": [
@@ -1605,7 +1605,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-attendedsysupgrade",
     "license": "GPL-2.0",
     "dependencies": [
@@ -1795,7 +1795,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-babeld",
     "license": "Apache-2.0",
     "dependencies": [
@@ -1905,7 +1905,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-banip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2063,7 +2063,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-bcp38",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2157,7 +2157,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-bird-babel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2429,7 +2429,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-bmx7",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -2654,7 +2654,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-chrony",
     "license": "Apache-2.0",
     "dependencies": [
@@ -2945,7 +2945,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-clamav",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3079,7 +3079,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-cloudflared",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3185,7 +3185,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-commands",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3271,7 +3271,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-coovachilli",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3498,7 +3498,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-crowdsec-firewall-bouncer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -3592,7 +3592,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-csshnpd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -3889,7 +3889,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-dawn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -4001,7 +4001,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ddns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -4758,7 +4758,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-dockerman",
     "license": "AGPL-3.0",
     "dependencies": [
@@ -5106,7 +5106,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-dump1090",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5206,7 +5206,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-email",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5306,7 +5306,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-eoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5498,7 +5498,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-example",
     "license": "GPL-2.0",
     "dependencies": [
@@ -5693,7 +5693,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-filebrowser",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5832,7 +5832,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-filemanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -5958,7 +5958,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-firewall",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6084,7 +6084,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-frpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6214,7 +6214,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-frps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6338,7 +6338,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-fwknopd",
     "license": "GPL-2.0",
     "dependencies": [
@@ -6351,26 +6351,24 @@
       "indexed_on_build_host": false
      },
      {
+      "raw": "+luci-lib-uqr",
+      "name": "luci-lib-uqr",
+      "conditional": false,
+      "kind": "compatibility-adapter",
+      "candidate": null
+     },
+     {
       "raw": "+fwknopd",
       "name": "fwknopd",
       "conditional": false,
       "kind": "apt-candidate",
       "candidate": "fwknopd",
       "indexed_on_build_host": false
-     },
-     {
-      "raw": "+qrencode",
-      "name": "qrencode",
-      "conditional": false,
-      "kind": "apt-candidate",
-      "candidate": "qrencode",
-      "indexed_on_build_host": true
      }
     ],
     "static": {
      "literal_paths": [
       "/etc/fwknop/access.conf",
-      "/usr/bin/qrencode",
       "/usr/sbin/fwknopd"
      ],
      "operation_candidates": [
@@ -6528,7 +6526,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-gps",
     "license": "Apache-2.0",
     "dependencies": [
@@ -6676,7 +6674,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-hd-idle",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7009,7 +7007,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-https-dns-proxy",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -7236,7 +7234,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-irqbalance",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7412,7 +7410,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-keepalived",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -7550,7 +7548,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ksmbd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7685,7 +7683,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ledtrig-rssi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7779,7 +7777,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ledtrig-switch",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7868,7 +7866,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ledtrig-usbport",
     "license": "Apache-2.0",
     "dependencies": [
@@ -7982,7 +7980,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-librespeed",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8108,7 +8106,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-libreswan",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -8214,7 +8212,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-lldpd",
     "license": "MIT",
     "dependencies": [
@@ -8334,7 +8332,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-lorawan-basicstation",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8442,7 +8440,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-lxc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8726,7 +8724,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-minidlna",
     "license": "Apache-2.0",
     "dependencies": [
@@ -8912,7 +8910,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-mosquitto",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9083,7 +9081,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-mwan3",
     "license": "GPL-2.0",
     "dependencies": [
@@ -9276,7 +9274,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-natmap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9440,7 +9438,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-nextdns",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9759,7 +9757,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-nlbwmon",
     "license": "Apache-2.0",
     "dependencies": [
@@ -9960,7 +9958,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-nut",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10178,7 +10176,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ocserv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10215,7 +10213,8 @@
       "/etc/ocserv/server-cert.pem",
       "/proc/net/ipv6_route",
       "/usr/bin/certtool",
-      "/usr/bin/occtl"
+      "/usr/bin/occtl",
+      "/usr/libexec/ocserv-hash"
      ],
      "operation_candidates": [
       "declare",
@@ -10228,7 +10227,7 @@
       "init",
       "rc"
      ],
-     "scanned": 6,
+     "scanned": 7,
      "truncated": false
     },
     "kernel": []
@@ -10394,7 +10393,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-olsr",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10572,7 +10571,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-olsr-services",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10710,7 +10709,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-olsr-viz",
     "license": "Apache-2.0",
     "dependencies": [
@@ -10903,7 +10902,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-omcproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11307,7 +11306,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-openlist",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11405,7 +11404,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-openthread",
     "license": "BSD-3-Clause",
     "dependencies": [
@@ -11659,7 +11658,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-openwisp",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -11823,7 +11822,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-p910nd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -11929,7 +11928,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-package-manager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12047,7 +12046,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-pagekitec",
     "license": "Apache-2.0",
     "dependencies": [
@@ -12635,7 +12634,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-pbr",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -12904,7 +12903,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-privoxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13157,7 +13156,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-qos-legacy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13251,7 +13250,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-qosify",
     "license": "MIT",
     "dependencies": [
@@ -13417,7 +13416,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-radicale3",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13681,7 +13680,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-rp-pppoe-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13837,7 +13836,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-rustdesk-server",
     "license": "Apache-2.0",
     "dependencies": [
@@ -13964,7 +13963,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-samba4",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14162,7 +14161,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ser2net",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14260,7 +14259,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-sfp-info",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14384,7 +14383,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-shunt",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14526,7 +14525,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-smartdns",
     "license": "GPL-3.0-or-later",
     "dependencies": [
@@ -14795,7 +14794,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-snmpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -14941,7 +14940,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-softether",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15296,7 +15295,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-sqm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15414,7 +15413,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-squid",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15534,7 +15533,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-sshtunnel",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15644,7 +15643,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-statistics",
     "license": "Apache-2.0",
     "dependencies": [
@@ -15942,7 +15941,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-strongswan-swanctl",
     "license": "GPL-2.0-or-later",
     "dependencies": [
@@ -16314,7 +16313,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-tailscale-community",
     "license": "",
     "dependencies": [
@@ -16531,7 +16530,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-tinyproxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16643,7 +16642,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-tor",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16773,7 +16772,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-transmission",
     "license": "Apache-2.0",
     "dependencies": [
@@ -16941,7 +16940,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-travelmate",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17093,7 +17092,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ttyd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17247,7 +17246,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-uapi",
     "license": "MIT",
     "dependencies": [
@@ -17375,7 +17374,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-udpxy",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17474,7 +17473,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-uhttpd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17679,7 +17678,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-unbound",
     "license": "Apache-2.0",
     "dependencies": [
@@ -17821,7 +17820,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-upnp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18064,7 +18063,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-usteer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18186,7 +18185,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-ustreamer",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18294,7 +18293,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-v2raya",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18455,7 +18454,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-vnstat2",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18656,7 +18655,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-watchcat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -18679,8 +18678,7 @@
     ],
     "static": {
      "literal_paths": [
-      "/etc/watchcat.user.sh",
-      "/usr/bin/watchcat.sh"
+      "/etc/watchcat.user.sh"
      ],
      "operation_candidates": [],
      "rpc_labels": [],
@@ -18909,7 +18907,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-weechat",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19093,7 +19091,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-wifihistory",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19313,7 +19311,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-wifischedule",
     "license": "ISC",
     "dependencies": [
@@ -19423,7 +19421,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-wol",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19537,7 +19535,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-xfrpc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19643,7 +19641,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "applications/luci-app-xinetd",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19895,7 +19893,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-3g",
     "license": "Apache-2.0",
     "dependencies": [
@@ -19991,7 +19989,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-autoip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20080,7 +20078,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-batman-adv",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20178,7 +20176,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-external",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20267,7 +20265,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-gre",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20345,7 +20343,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-hnet",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -20416,7 +20414,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-ipip",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20494,7 +20492,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-ipv6",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20600,7 +20598,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-mbim",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20783,7 +20781,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-modemmanager",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20869,7 +20867,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-ncm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -20957,7 +20955,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-nebula",
     "license": "AGPL-3.0-or-later",
     "dependencies": [
@@ -21051,7 +21049,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-openconnect",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21157,7 +21155,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-openfortivpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21263,7 +21261,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-openthread",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21352,7 +21350,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-openvpn",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21508,7 +21506,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-ppp",
     "license": "Apache-2.0",
     "dependencies": [],
@@ -21586,7 +21584,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-pppossh",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21700,7 +21698,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-qmi",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21859,7 +21857,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-relay",
     "license": "Apache-2.0",
     "dependencies": [
@@ -21941,7 +21939,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-sstp",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22019,7 +22017,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-unet",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22113,7 +22111,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-vpnc",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22191,7 +22189,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-vti",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22280,7 +22278,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-vxlan",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22391,7 +22389,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-wireguard",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22539,7 +22537,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-xfrm",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22617,7 +22615,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "protocols/luci-proto-yggdrasil",
     "license": "",
     "dependencies": [
@@ -22802,7 +22800,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "themes/luci-theme-bootstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22880,7 +22878,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "themes/luci-theme-footstrap",
     "license": "Apache-2.0",
     "dependencies": [
@@ -22984,7 +22982,7 @@
   "sources": [
    {
     "repo": "openwrt/luci",
-    "commit": "933e681bb31737beb88f149775f1527654e1203f",
+    "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
     "path": "themes/luci-theme-material",
     "license": "Apache-2.0",
     "dependencies": [

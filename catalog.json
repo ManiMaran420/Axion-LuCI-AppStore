@@ -3,7 +3,7 @@
   "name": "luci-app-acl",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-acl",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI account management module",
   "license": "Apache-2.0",
   "version": "",
@@ -13,7 +13,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-acl",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-acl",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -75,7 +75,7 @@
   "name": "luci-app-acme",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-acme",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "ACME package - LuCI interface",
   "license": "GPL-3.0-or-later",
   "version": "",
@@ -86,7 +86,7 @@
    "acme": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-acme",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-acme",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-acme-observer",
@@ -104,7 +104,7 @@
     "os"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -174,11 +174,11 @@
   "name": "luci-app-adblock",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-adblock",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for Adblock",
   "license": "Apache-2.0",
   "version": "4.6.0",
-  "release": "4",
+  "release": "5",
   "dependencies": "+luci-base +luci-lib-uqr +adblock",
   "mapping": {
    "luci-base": "axion-compat",
@@ -186,7 +186,7 @@
    "adblock": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-adblock",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-adblock",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-adblock-observer",
@@ -204,7 +204,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 12,
@@ -295,7 +295,7 @@
   "name": "luci-app-adblock-fast",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-adblock-fast",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "AdBlock-Fast Web UI",
   "license": "AGPL-3.0-or-later",
   "version": "1.2.4",
@@ -307,7 +307,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-adblock-fast",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-adblock-fast",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-adblock-fast-observer",
@@ -325,7 +325,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -424,7 +424,7 @@
   "name": "luci-app-adguardhome",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-adguardhome",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for AdGuard Home",
   "license": "GPL-2.0-only",
   "version": "",
@@ -435,7 +435,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-adguardhome",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-adguardhome",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-adguardhome-observer",
@@ -453,7 +453,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -517,7 +517,7 @@
   "name": "luci-app-advanced-reboot",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-advanced-reboot",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Advanced Linksys Reboot Web UI",
   "license": "AGPL-3.0-or-later",
   "version": "1.1.2",
@@ -528,7 +528,7 @@
    "jshn": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-advanced-reboot",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-advanced-reboot",
   "status": "quarantined",
   "category": "System",
   "reason": "No reviewed adapter",
@@ -629,7 +629,7 @@
   "name": "luci-app-antiblock",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-antiblock",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "AntiBlock Web UI",
   "license": "GPL-3.0-or-later",
   "version": "",
@@ -640,7 +640,7 @@
    "antiblock": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-antiblock",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-antiblock",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -709,7 +709,7 @@
   "name": "luci-app-apinger",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-apinger",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for the Apinger",
   "license": "GPL-2.0",
   "version": "",
@@ -721,7 +721,7 @@
    "apinger-rrd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-apinger",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-apinger",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -800,7 +800,7 @@
   "name": "luci-app-aria2",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-aria2",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Aria2",
   "license": "MIT",
   "version": "",
@@ -811,7 +811,7 @@
    "aria2": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-aria2",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-aria2",
   "status": "built",
   "category": "Services",
   "package": "axion-luci-app-aria2-observer",
@@ -827,7 +827,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -886,7 +886,7 @@
   "name": "luci-app-attendedsysupgrade",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-attendedsysupgrade",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for attended sysupgrades",
   "license": "GPL-2.0",
   "version": "",
@@ -898,7 +898,7 @@
    "cgi-io": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-attendedsysupgrade",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-attendedsysupgrade",
   "status": "quarantined",
   "category": "System",
   "reason": "No reviewed adapter",
@@ -994,7 +994,7 @@
   "name": "luci-app-babeld",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-babeld",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for babeld",
   "license": "Apache-2.0",
   "version": "",
@@ -1005,7 +1005,7 @@
    "babeld": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-babeld",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-babeld",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-babeld-observer",
@@ -1023,7 +1023,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -1082,18 +1082,18 @@
   "name": "luci-app-banip",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-banip",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for banIP",
   "license": "Apache-2.0",
   "version": "2.0.1",
-  "release": "4",
+  "release": "5",
   "dependencies": "+luci-base +banip",
   "mapping": {
    "luci-base": "axion-compat",
    "banip": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-banip",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-banip",
   "status": "built",
   "category": "Firewall",
   "package": "axion-luci-app-banip-observer",
@@ -1111,7 +1111,7 @@
     "firewall"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 13,
@@ -1204,7 +1204,7 @@
   "name": "luci-app-bcp38",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-bcp38",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "BCP38 LuCI interface",
   "license": "Apache-2.0",
   "version": "",
@@ -1215,7 +1215,7 @@
    "bcp38": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-bcp38",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-bcp38",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-bcp38-observer",
@@ -1234,7 +1234,7 @@
     "rules"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -1278,7 +1278,7 @@
   "name": "luci-app-bird-babel",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-bird-babel",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for BIRD Babel neighbours and history",
   "license": "Apache-2.0",
   "version": "",
@@ -1289,7 +1289,7 @@
    "bird-babel-collector": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-bird-babel",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-bird-babel",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-bird-babel-observer",
@@ -1307,7 +1307,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -1371,7 +1371,7 @@
   "name": "luci-app-bmx7",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-bmx7",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for BMX7",
   "license": "GPL-2.0-or-later",
   "version": "",
@@ -1386,7 +1386,7 @@
    "bmx7-iwinfo": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-bmx7",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-bmx7",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -1472,7 +1472,7 @@
   "name": "luci-app-chrony",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-chrony",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for chrony",
   "license": "Apache-2.0",
   "version": "",
@@ -1483,7 +1483,7 @@
    "chrony": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-chrony",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-chrony",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-chrony-observer",
@@ -1501,7 +1501,7 @@
     "time"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -1553,7 +1553,7 @@
   "name": "luci-app-clamav",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-clamav",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "ClamAV LuCI interface",
   "license": "Apache-2.0",
   "version": "",
@@ -1564,7 +1564,7 @@
    "clamav": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-clamav",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-clamav",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-clamav-observer",
@@ -1582,7 +1582,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -1648,7 +1648,7 @@
   "name": "luci-app-cloudflared",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-cloudflared",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI for Cloudflared",
   "license": "Apache-2.0",
   "version": "1.2",
@@ -1658,7 +1658,7 @@
    "cloudflared": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-cloudflared",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-cloudflared",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-cloudflared-observer",
@@ -1676,7 +1676,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -1733,7 +1733,7 @@
   "name": "luci-app-commands",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-commands",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Shell Command Module",
   "license": "Apache-2.0",
   "version": "",
@@ -1743,7 +1743,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-commands",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-commands",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -1791,7 +1791,7 @@
   "name": "luci-app-coovachilli",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-coovachilli",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Coova Chilli",
   "license": "Apache-2.0",
   "version": "",
@@ -1802,7 +1802,7 @@
    "coova-chilli": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-coovachilli",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-coovachilli",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -1856,7 +1856,7 @@
   "name": "luci-app-crowdsec-firewall-bouncer",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-crowdsec-firewall-bouncer",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "CrowdSec firewall bouncer LuCI interface",
   "license": "Apache-2.0",
   "version": "",
@@ -1867,7 +1867,7 @@
    "crowdsec-firewall-bouncer": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-crowdsec-firewall-bouncer",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-crowdsec-firewall-bouncer",
   "status": "quarantined",
   "category": "Firewall",
   "reason": "No reviewed adapter",
@@ -1914,7 +1914,7 @@
   "name": "luci-app-csshnpd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-csshnpd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "NoPorts Web UI",
   "license": "GPL-2.0",
   "version": "",
@@ -1925,7 +1925,7 @@
    "csshnpd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-csshnpd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-csshnpd",
   "status": "quarantined",
   "category": "Services",
   "reason": "No reviewed adapter",
@@ -1958,6 +1958,12 @@
       "root/usr/share/luci/menu.d/luci-app-csshnpd.json",
       "root/usr/share/rpcd/acl.d/luci-app-csshnpd.json"
      ]
+    },
+    "ubus_rpc": {
+     "file_count": 1,
+     "examples": [
+      "root/usr/share/rpcd/acl.d/luci-app-csshnpd.json"
+     ]
     }
    },
    "truncated": false
@@ -1985,7 +1991,7 @@
   "name": "luci-app-dawn",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-dawn",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for DAWN",
   "license": "Apache-2.0",
   "version": "",
@@ -1996,7 +2002,7 @@
    "dawn": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-dawn",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-dawn",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-dawn-observer",
@@ -2015,7 +2021,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -2071,7 +2077,7 @@
   "name": "luci-app-ddns",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ddns",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Dynamic DNS Client (ddns-scripts)",
   "license": "Apache-2.0",
   "version": "",
@@ -2083,7 +2089,7 @@
    "ucode-mod-math": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ddns",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ddns",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-ddns-observer",
@@ -2101,7 +2107,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -2194,7 +2200,7 @@
   "name": "luci-app-dockerman",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-dockerman",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for docker",
   "license": "AGPL-3.0",
   "version": "",
@@ -2210,7 +2216,7 @@
    "ucode-mod-socket": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-dockerman",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-dockerman",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-dockerman-observer",
@@ -2229,7 +2235,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 19,
@@ -2374,7 +2380,7 @@
   "name": "luci-app-dump1090",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-dump1090",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for dump1090",
   "license": "Apache-2.0",
   "version": "",
@@ -2385,7 +2391,7 @@
    "dump1090": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-dump1090",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-dump1090",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-dump1090-observer",
@@ -2403,7 +2409,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -2448,7 +2454,7 @@
   "name": "luci-app-email",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-email",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI app for email server configuration (EmailRelay)",
   "license": "Apache-2.0",
   "version": "",
@@ -2459,7 +2465,7 @@
    "emailrelay": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-email",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-email",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-email-observer",
@@ -2475,7 +2481,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -2518,7 +2524,7 @@
   "name": "luci-app-eoip",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-eoip",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for EoIP",
   "license": "Apache-2.0",
   "version": "",
@@ -2529,7 +2535,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-eoip",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-eoip",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -2578,7 +2584,7 @@
   "name": "luci-app-example",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-example",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI example app for js based luci",
   "license": "GPL-2.0",
   "version": "",
@@ -2588,7 +2594,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-example",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-example",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -2662,7 +2668,7 @@
   "name": "luci-app-filebrowser",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-filebrowser",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI File Browser module",
   "license": "Apache-2.0",
   "version": "1.1.0",
@@ -2672,7 +2678,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-filebrowser",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-filebrowser",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -2711,7 +2717,7 @@
   "name": "luci-app-filemanager",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-filemanager",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI File Manager module",
   "license": "Apache-2.0",
   "version": "",
@@ -2721,7 +2727,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-filemanager",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-filemanager",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -2781,7 +2787,7 @@
   "name": "luci-app-firewall",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-firewall",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Firewall and port forwarding application",
   "license": "Apache-2.0",
   "version": "",
@@ -2792,7 +2798,7 @@
    "uci-firewall": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-firewall",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-firewall",
   "status": "built",
   "category": "Firewall",
   "package": "axion-luci-app-firewall-observer",
@@ -2810,7 +2816,7 @@
     "firewall"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 11,
@@ -2907,7 +2913,7 @@
   "name": "luci-app-frpc",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-frpc",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for frp client",
   "license": "Apache-2.0",
   "version": "",
@@ -2918,7 +2924,7 @@
    "frpc": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-frpc",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-frpc",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -2973,7 +2979,7 @@
   "name": "luci-app-frps",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-frps",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for frp server",
   "license": "Apache-2.0",
   "version": "",
@@ -2984,7 +2990,7 @@
    "frps": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-frps",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-frps",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -3040,19 +3046,19 @@
   "name": "luci-app-fwknopd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-fwknopd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Fwknopd config - web config for the firewall knock daemon",
   "license": "GPL-2.0",
   "version": "",
   "release": "",
-  "dependencies": "+luci-base +fwknopd +qrencode",
+  "dependencies": "+luci-base +luci-lib-uqr +fwknopd",
   "mapping": {
    "luci-base": "axion-compat",
-   "fwknopd": null,
-   "qrencode": null
+   "luci-lib-uqr": null,
+   "fwknopd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-fwknopd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-fwknopd",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-fwknopd-observer",
@@ -3070,7 +3076,7 @@
     "firewall"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -3116,6 +3122,12 @@
      "examples": [
       "root/etc/uci-defaults/40_luci-fwknopd"
      ]
+    },
+    "ubus_rpc": {
+     "file_count": 1,
+     "examples": [
+      "root/usr/share/rpcd/acl.d/luci-app-fwknopd.json"
+     ]
     }
    },
    "truncated": false
@@ -3130,20 +3142,19 @@
     "indexed_on_build_host": false
    },
    {
+    "raw": "+luci-lib-uqr",
+    "name": "luci-lib-uqr",
+    "conditional": false,
+    "kind": "compatibility-adapter",
+    "candidate": null
+   },
+   {
     "raw": "+fwknopd",
     "name": "fwknopd",
     "conditional": false,
     "kind": "apt-candidate",
     "candidate": "fwknopd",
     "indexed_on_build_host": false
-   },
-   {
-    "raw": "+qrencode",
-    "name": "qrencode",
-    "conditional": false,
-    "kind": "apt-candidate",
-    "candidate": "qrencode",
-    "indexed_on_build_host": true
    }
   ]
  },
@@ -3151,7 +3162,7 @@
   "name": "luci-app-gps",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-gps",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI GPS status page (gpsd)",
   "license": "Apache-2.0",
   "version": "",
@@ -3165,7 +3176,7 @@
    "gpsd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-gps",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-gps",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-gps-observer",
@@ -3184,7 +3195,7 @@
     "serial"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -3251,7 +3262,7 @@
   "name": "luci-app-hd-idle",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-hd-idle",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Hard Disk Idle Spin-Down module",
   "license": "Apache-2.0",
   "version": "",
@@ -3263,14 +3274,14 @@
    "lsblk": "util-linux"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-hd-idle",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-hd-idle",
   "status": "built",
   "category": "Storage",
   "summary": "Identify attached disks and transport. Read only.",
   "package": "axion-luci-app-hd-idle",
   "adapter": "disk",
   "scope": "upstream-partial",
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -3342,7 +3353,7 @@
   "name": "luci-app-https-dns-proxy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-https-dns-proxy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "DNS Over HTTPS Proxy Web UI",
   "license": "AGPL-3.0-or-later",
   "version": "2026.05.06",
@@ -3353,7 +3364,7 @@
    "https-dns-proxy": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-https-dns-proxy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-https-dns-proxy",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-https-dns-proxy-observer",
@@ -3369,7 +3380,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 55,
@@ -3449,7 +3460,7 @@
   "name": "luci-app-irqbalance",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-irqbalance",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for irqbalance",
   "license": "Apache-2.0",
   "version": "",
@@ -3460,14 +3471,14 @@
    "irqbalance": "irqbalance"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-irqbalance",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-irqbalance",
   "status": "built",
   "category": "Monitoring",
   "summary": "Interrupt counts by CPU. Read only.",
   "package": "axion-luci-app-irqbalance",
   "adapter": "parseInterrupts",
   "scope": "upstream-partial",
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -3527,7 +3538,7 @@
   "name": "luci-app-keepalived",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-keepalived",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for the Keepalived",
   "license": "GPL-2.0-or-later",
   "version": "",
@@ -3539,7 +3550,7 @@
    "keepalived-sync": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-keepalived",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-keepalived",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-keepalived-observer",
@@ -3557,7 +3568,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 16,
@@ -3636,7 +3647,7 @@
   "name": "luci-app-ksmbd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ksmbd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Network Shares - Ksmbd the SMB kernel fileserver",
   "license": "Apache-2.0",
   "version": "",
@@ -3647,7 +3658,7 @@
    "ksmbd-server": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ksmbd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ksmbd",
   "status": "built",
   "category": "Storage",
   "package": "axion-luci-app-ksmbd-observer",
@@ -3665,7 +3676,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -3739,7 +3750,7 @@
   "name": "luci-app-ledtrig-rssi",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ledtrig-rssi",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for ledtrigger rssi",
   "license": "Apache-2.0",
   "version": "",
@@ -3750,7 +3761,7 @@
    "rssileds": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ledtrig-rssi",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ledtrig-rssi",
   "status": "built",
   "category": "System",
   "package": "axion-luci-app-ledtrig-rssi-observer",
@@ -3767,7 +3778,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -3797,7 +3808,7 @@
   "name": "luci-app-ledtrig-switch",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ledtrig-switch",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for ledtrigger switch",
   "license": "Apache-2.0",
   "version": "",
@@ -3807,7 +3818,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ledtrig-switch",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ledtrig-switch",
   "status": "built",
   "category": "System",
   "package": "axion-luci-app-ledtrig-switch-observer",
@@ -3824,7 +3835,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -3846,7 +3857,7 @@
   "name": "luci-app-ledtrig-usbport",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ledtrig-usbport",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for ledtrigger usbport",
   "license": "Apache-2.0",
   "version": "",
@@ -3861,7 +3872,7 @@
     "ledtrig_usbport"
    ]
   },
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ledtrig-usbport",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ledtrig-usbport",
   "status": "built",
   "category": "Storage",
   "package": "axion-luci-app-ledtrig-usbport-observer",
@@ -3875,7 +3886,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -3920,7 +3931,7 @@
   "name": "luci-app-librespeed",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-librespeed",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LibreSpeed internet speed measurements",
   "license": "Apache-2.0",
   "version": "",
@@ -3931,7 +3942,7 @@
    "librespeed-common": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-librespeed",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-librespeed",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -3991,7 +4002,7 @@
   "name": "luci-app-libreswan",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-libreswan",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Luci Application for IPSec VPN (Libreswan)",
   "license": "GPL-2.0-or-later",
   "version": "",
@@ -4002,7 +4013,7 @@
    "libreswan": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-libreswan",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-libreswan",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-libreswan-observer",
@@ -4020,7 +4031,7 @@
     "xfrm"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 8,
@@ -4073,7 +4084,7 @@
   "name": "luci-app-lldpd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-lldpd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for LLDP daemon",
   "license": "MIT",
   "version": "",
@@ -4084,7 +4095,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-lldpd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-lldpd",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-lldpd-observer",
@@ -4103,7 +4114,7 @@
     "lldp"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -4158,7 +4169,7 @@
   "name": "luci-app-lorawan-basicstation",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-lorawan-basicstation",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for LoRaWAN basicstation",
   "license": "Apache-2.0",
   "version": "",
@@ -4169,7 +4180,7 @@
    "basicstation": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-lorawan-basicstation",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-lorawan-basicstation",
   "status": "quarantined",
   "category": "Monitoring",
   "reason": "No reviewed adapter",
@@ -4224,7 +4235,7 @@
   "name": "luci-app-lxc",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-lxc",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LXC management Web UI",
   "license": "Apache-2.0",
   "version": "",
@@ -4243,7 +4254,7 @@
    "!LXC_BUSYBOX_OPTIONS:tar": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-lxc",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-lxc",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-lxc-observer",
@@ -4261,7 +4272,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -4390,7 +4401,7 @@
   "name": "luci-app-minidlna",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-minidlna",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for miniDLNA",
   "license": "Apache-2.0",
   "version": "",
@@ -4401,7 +4412,7 @@
    "minidlna": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-minidlna",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-minidlna",
   "status": "built",
   "category": "Multimedia",
   "package": "axion-luci-app-minidlna-observer",
@@ -4419,7 +4430,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -4465,7 +4476,7 @@
   "name": "luci-app-mosquitto",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-mosquitto",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Mosquitto LuCI interface",
   "license": "Apache-2.0",
   "version": "",
@@ -4476,7 +4487,7 @@
    "mosquitto": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-mosquitto",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-mosquitto",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-mosquitto-observer",
@@ -4492,7 +4503,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -4537,7 +4548,7 @@
   "name": "luci-app-mwan3",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-mwan3",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for the MWAN3 MultiWAN Manager",
   "license": "GPL-2.0",
   "version": "",
@@ -4548,7 +4559,7 @@
    "mwan3": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-mwan3",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-mwan3",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-mwan3-observer",
@@ -4565,7 +4576,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 16,
@@ -4660,7 +4671,7 @@
   "name": "luci-app-natmap",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-natmap",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for natmap",
   "license": "Apache-2.0",
   "version": "",
@@ -4671,7 +4682,7 @@
    "natmap": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-natmap",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-natmap",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -4731,7 +4742,7 @@
   "name": "luci-app-nextdns",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-nextdns",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for NextDNS",
   "license": "Apache-2.0",
   "version": "",
@@ -4742,7 +4753,7 @@
    "nextdns": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-nextdns",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-nextdns",
   "status": "quarantined",
   "category": "DNS and DHCP",
   "reason": "No reviewed adapter",
@@ -4796,7 +4807,7 @@
   "name": "luci-app-nlbwmon",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-nlbwmon",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Netlink based bandwidth accounting",
   "license": "Apache-2.0",
   "version": "",
@@ -4808,7 +4819,7 @@
    "nlbwmon": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-nlbwmon",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-nlbwmon",
   "status": "built",
   "category": "Monitoring",
   "package": "axion-luci-app-nlbwmon-observer",
@@ -4826,7 +4837,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -4914,7 +4925,7 @@
   "name": "luci-app-nut",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-nut",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Network UPS Tools Configuration",
   "license": "Apache-2.0",
   "version": "",
@@ -4931,7 +4942,7 @@
    "USE_GLIBC:ldd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-nut",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-nut",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-nut-observer",
@@ -4950,7 +4961,7 @@
     "thermal"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -5050,7 +5061,7 @@
   "name": "luci-app-ocserv",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ocserv",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for OpenConnect VPN",
   "license": "Apache-2.0",
   "version": "",
@@ -5062,7 +5073,7 @@
    "certtool": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ocserv",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ocserv",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-ocserv-observer",
@@ -5080,15 +5091,15 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
-   "scanned": 7,
+   "scanned": 8,
    "surfaces": {
     "uci": {
      "file_count": 5,
      "examples": [
-      "htdocs/luci-static/resources/view/ocserv/main.js",
+      "htdocs/luci-static/resources/ocserv/service.js",
       "htdocs/luci-static/resources/view/ocserv/user-config.js",
       "htdocs/luci-static/resources/view/ocserv/users.js",
       "root/usr/share/luci/menu.d/luci-app-ocserv.json",
@@ -5096,11 +5107,9 @@
      ]
     },
     "ubus_rpc": {
-     "file_count": 4,
+     "file_count": 2,
      "examples": [
-      "htdocs/luci-static/resources/view/ocserv/main.js",
-      "htdocs/luci-static/resources/view/ocserv/user-config.js",
-      "htdocs/luci-static/resources/view/ocserv/users.js",
+      "htdocs/luci-static/resources/ocserv/service.js",
       "root/usr/share/rpcd/acl.d/luci-app-ocserv.json"
      ]
     },
@@ -5114,10 +5123,9 @@
      ]
     },
     "process_execution": {
-     "file_count": 4,
+     "file_count": 3,
      "examples": [
       "htdocs/luci-static/resources/view/ocserv/main.js",
-      "htdocs/luci-static/resources/view/ocserv/user-config.js",
       "htdocs/luci-static/resources/view/ocserv/users.js",
       "htdocs/luci-static/resources/view/status/include/80_ocserv.js"
      ]
@@ -5171,7 +5179,7 @@
   "name": "luci-app-olsr",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-olsr",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "OLSR configuration and status module",
   "license": "Apache-2.0",
   "version": "",
@@ -5184,7 +5192,7 @@
    "olsrd-mod-sgwdynspeed": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-olsr",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-olsr",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-olsr-observer",
@@ -5202,7 +5210,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 25,
@@ -5299,7 +5307,7 @@
   "name": "luci-app-olsr-services",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-olsr-services",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Show services announced with the nameservice plugin",
   "license": "Apache-2.0",
   "version": "",
@@ -5312,7 +5320,7 @@
    "olsrd-mod-nameservice": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-olsr-services",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-olsr-services",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -5382,7 +5390,7 @@
   "name": "luci-app-olsr-viz",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-olsr-viz",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "OLSR Visualisation",
   "license": "Apache-2.0",
   "version": "",
@@ -5395,7 +5403,7 @@
    "olsrd-mod-txtinfo": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-olsr-viz",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-olsr-viz",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -5465,7 +5473,7 @@
   "name": "luci-app-omcproxy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-omcproxy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for omcproxy",
   "license": "Apache-2.0",
   "version": "0.1.0",
@@ -5476,7 +5484,7 @@
    "omcproxy": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-omcproxy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-omcproxy",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -5524,7 +5532,7 @@
   "name": "luci-app-openlist",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-openlist",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI app for OpenList",
   "license": "Apache-2.0",
   "version": "",
@@ -5534,7 +5542,7 @@
    "openlist": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-openlist",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-openlist",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -5583,7 +5591,7 @@
   "name": "luci-app-openthread",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-openthread",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for OpenThread Border Router",
   "license": "BSD-3-Clause",
   "version": "",
@@ -5595,7 +5603,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-openthread",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-openthread",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -5652,7 +5660,7 @@
   "name": "luci-app-openwisp",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-openwisp",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for OpenWISP",
   "license": "GPL-2.0-or-later",
   "version": "",
@@ -5663,7 +5671,7 @@
    "openwisp-config": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-openwisp",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-openwisp",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -5710,7 +5718,7 @@
   "name": "luci-app-p910nd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-p910nd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "p910nd - Printer server module",
   "license": "Apache-2.0",
   "version": "",
@@ -5721,7 +5729,7 @@
    "p910nd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-p910nd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-p910nd",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-p910nd-observer",
@@ -5739,7 +5747,7 @@
     "printer"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -5798,7 +5806,7 @@
   "name": "luci-app-package-manager",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-package-manager",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Package management application",
   "license": "Apache-2.0",
   "version": "",
@@ -5808,7 +5816,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-package-manager",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-package-manager",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-package-manager-observer",
@@ -5825,7 +5833,7 @@
     "os"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -5888,7 +5896,7 @@
   "name": "luci-app-pagekitec",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-pagekitec",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for PageKite",
   "license": "Apache-2.0",
   "version": "",
@@ -5899,7 +5907,7 @@
    "pagekitec": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-pagekitec",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-pagekitec",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -5946,7 +5954,7 @@
   "name": "luci-app-pbr",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-pbr",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Policy Based Routing Service Web UI",
   "license": "AGPL-3.0-or-later",
   "version": "1.2.4",
@@ -5958,7 +5966,7 @@
    "pbr": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-pbr",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-pbr",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-pbr-observer",
@@ -5975,7 +5983,7 @@
     "rules"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -6065,7 +6073,7 @@
   "name": "luci-app-privoxy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-privoxy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Privoxy WEB proxy",
   "license": "Apache-2.0",
   "version": "",
@@ -6076,7 +6084,7 @@
    "privoxy": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-privoxy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-privoxy",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-privoxy-observer",
@@ -6092,7 +6100,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -6151,7 +6159,7 @@
   "name": "luci-app-qos-legacy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-qos-legacy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Configuration for the ancient qos-scripts package",
   "license": "Apache-2.0",
   "version": "",
@@ -6162,7 +6170,7 @@
    "qos-scripts": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-qos-legacy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-qos-legacy",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-qos-legacy-observer",
@@ -6179,7 +6187,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6237,7 +6245,7 @@
   "name": "luci-app-qosify",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-qosify",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI interface for qosify",
   "license": "MIT",
   "version": "",
@@ -6248,7 +6256,7 @@
    "qosify": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-qosify",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-qosify",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-qosify-observer",
@@ -6265,7 +6273,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -6357,7 +6365,7 @@
   "name": "luci-app-radicale3",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-radicale3",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Radicale v3 CalDAV/CardDAV Server",
   "license": "Apache-2.0",
   "version": "",
@@ -6369,7 +6377,7 @@
    "rpcd-mod-rad3-enc": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-radicale3",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-radicale3",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-radicale3-observer",
@@ -6385,7 +6393,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -6452,7 +6460,7 @@
   "name": "luci-app-rp-pppoe-server",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-rp-pppoe-server",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Roaring Penguin PPPoE Server",
   "license": "Apache-2.0",
   "version": "",
@@ -6463,7 +6471,7 @@
    "rp-pppoe-server": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-rp-pppoe-server",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-rp-pppoe-server",
   "status": "built",
   "category": "Services",
   "package": "axion-luci-app-rp-pppoe-server-observer",
@@ -6479,7 +6487,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6526,7 +6534,7 @@
   "name": "luci-app-rustdesk-server",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-rustdesk-server",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for RustDesk Server",
   "license": "Apache-2.0",
   "version": "20260313",
@@ -6538,7 +6546,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-rustdesk-server",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-rustdesk-server",
   "status": "quarantined",
   "category": "Services",
   "reason": "No reviewed adapter",
@@ -6626,7 +6634,7 @@
   "name": "luci-app-samba4",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-samba4",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Network Shares - Samba 4 SMB/CIFS fileserver",
   "license": "Apache-2.0",
   "version": "",
@@ -6637,7 +6645,7 @@
    "samba4-server": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-samba4",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-samba4",
   "status": "built",
   "category": "Storage",
   "package": "axion-luci-app-samba4-observer",
@@ -6656,7 +6664,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6714,7 +6722,7 @@
   "name": "luci-app-ser2net",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ser2net",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for ser2net",
   "license": "Apache-2.0",
   "version": "",
@@ -6725,7 +6733,7 @@
    "ser2net": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ser2net",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ser2net",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-ser2net-observer",
@@ -6743,7 +6751,7 @@
     "serial"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -6794,7 +6802,7 @@
   "name": "luci-app-sfp-info",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-sfp-info",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "SFP/QSFP Transceiver Diagnostics",
   "license": "Apache-2.0",
   "version": "1.1",
@@ -6806,7 +6814,7 @@
    "ucode-mod-math": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-sfp-info",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-sfp-info",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-sfp-info-observer",
@@ -6822,7 +6830,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6880,7 +6888,7 @@
   "name": "luci-app-shunt",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-shunt",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for shunt",
   "license": "Apache-2.0",
   "version": "0.6.1",
@@ -6891,7 +6899,7 @@
    "shunt": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-shunt",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-shunt",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -6993,7 +7001,7 @@
   "name": "luci-app-smartdns",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-smartdns",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI for smartdns",
   "license": "GPL-3.0-or-later",
   "version": "1.2023.42",
@@ -7004,7 +7012,7 @@
    "smartdns": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-smartdns",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-smartdns",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-smartdns-observer",
@@ -7022,7 +7030,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7093,7 +7101,7 @@
   "name": "luci-app-snmpd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-snmpd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Net-SNMP LuCI interface",
   "license": "Apache-2.0",
   "version": "",
@@ -7105,7 +7113,7 @@
    "USE_GLIBC:ldd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-snmpd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-snmpd",
   "status": "built",
   "category": "Multimedia",
   "package": "axion-luci-app-snmpd-observer",
@@ -7121,7 +7129,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -7196,7 +7204,7 @@
   "name": "luci-app-softether",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-softether",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Softether management application",
   "license": "Apache-2.0",
   "version": "",
@@ -7207,7 +7215,7 @@
    "softethervpn5-client": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-softether",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-softether",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -7248,7 +7256,7 @@
   "name": "luci-app-sqm",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-sqm",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for SQM Scripts",
   "license": "Apache-2.0",
   "version": "",
@@ -7259,7 +7267,7 @@
    "sqm-scripts": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-sqm",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-sqm",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-sqm-observer",
@@ -7276,7 +7284,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7334,7 +7342,7 @@
   "name": "luci-app-squid",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-squid",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Squid LuCI Interface",
   "license": "Apache-2.0",
   "version": "",
@@ -7345,7 +7353,7 @@
    "squid": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-squid",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-squid",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-squid-observer",
@@ -7361,7 +7369,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7420,18 +7428,18 @@
   "name": "luci-app-sshtunnel",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-sshtunnel",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for SSH Tunnels (sshtunnel package)",
   "license": "Apache-2.0",
   "version": "1.1.1",
-  "release": "1",
+  "release": "2",
   "dependencies": "+luci-base +sshtunnel",
   "mapping": {
    "luci-base": "axion-compat",
    "sshtunnel": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-sshtunnel",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-sshtunnel",
   "status": "built",
   "category": "Services",
   "package": "axion-luci-app-sshtunnel-observer",
@@ -7447,7 +7455,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -7479,6 +7487,12 @@
       "root/usr/share/luci/menu.d/luci-app-sshtunnel.json",
       "root/usr/share/rpcd/acl.d/luci-app-sshtunnel.json"
      ]
+    },
+    "ubus_rpc": {
+     "file_count": 1,
+     "examples": [
+      "root/usr/share/rpcd/acl.d/luci-app-sshtunnel.json"
+     ]
     }
    },
    "truncated": false
@@ -7506,7 +7520,7 @@
   "name": "luci-app-statistics",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-statistics",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Statistics Application",
   "license": "Apache-2.0",
   "version": "",
@@ -7525,7 +7539,7 @@
    "collectd-mod-network": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-statistics",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-statistics",
   "status": "built",
   "category": "Monitoring",
   "package": "axion-luci-app-statistics-observer",
@@ -7546,7 +7560,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 124,
@@ -7723,7 +7737,7 @@
   "name": "luci-app-strongswan-swanctl",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-strongswan-swanctl",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for strongSwan via swanctl",
   "license": "GPL-2.0-or-later",
   "version": "",
@@ -7734,7 +7748,7 @@
    "swanmon": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-strongswan-swanctl",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-strongswan-swanctl",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-strongswan-swanctl-observer",
@@ -7752,7 +7766,7 @@
     "xfrm"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 14,
@@ -7839,7 +7853,7 @@
   "name": "luci-app-tailscale-community",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-tailscale-community",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for Tailscale",
   "license": "",
   "version": "",
@@ -7851,7 +7865,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-tailscale-community",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-tailscale-community",
   "status": "built",
   "category": "VPN",
   "package": "axion-luci-app-tailscale-community-observer",
@@ -7869,7 +7883,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -7970,7 +7984,7 @@
   "name": "luci-app-tinyproxy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-tinyproxy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Tinyproxy - HTTP(S)-Proxy configuration",
   "license": "Apache-2.0",
   "version": "",
@@ -7981,7 +7995,7 @@
    "tinyproxy": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-tinyproxy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-tinyproxy",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-tinyproxy-observer",
@@ -7997,7 +8011,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -8035,6 +8049,12 @@
       "root/usr/share/luci/menu.d/luci-app-tinyproxy.json",
       "root/usr/share/rpcd/acl.d/luci-app-tinyproxy.json"
      ]
+    },
+    "ubus_rpc": {
+     "file_count": 1,
+     "examples": [
+      "root/usr/share/rpcd/acl.d/luci-app-tinyproxy.json"
+     ]
     }
    },
    "truncated": false
@@ -8062,7 +8082,7 @@
   "name": "luci-app-tor",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-tor",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI app to configure Tor",
   "license": "Apache-2.0",
   "version": "1.1.0",
@@ -8074,7 +8094,7 @@
    "tor-hs": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-tor",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-tor",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-tor-observer",
@@ -8092,7 +8112,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -8153,7 +8173,7 @@
   "name": "luci-app-transmission",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-transmission",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Transmission",
   "license": "Apache-2.0",
   "version": "",
@@ -8164,7 +8184,7 @@
    "transmission-daemon": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-transmission",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-transmission",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-transmission-observer",
@@ -8182,7 +8202,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -8241,7 +8261,7 @@
   "name": "luci-app-travelmate",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-travelmate",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for Travelmate",
   "license": "Apache-2.0",
   "version": "3.2.1",
@@ -8253,7 +8273,7 @@
    "travelmate": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-travelmate",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-travelmate",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-travelmate-observer",
@@ -8273,7 +8293,7 @@
     "wired"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -8373,7 +8393,7 @@
   "name": "luci-app-ttyd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ttyd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "ttyd - Command-line tool for sharing terminal over the web",
   "license": "Apache-2.0",
   "version": "",
@@ -8384,7 +8404,7 @@
    "ttyd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ttyd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ttyd",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -8433,7 +8453,7 @@
   "name": "luci-app-uapi",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-uapi",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for uapi",
   "license": "MIT",
   "version": "",
@@ -8444,7 +8464,7 @@
    "uapi": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-uapi",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-uapi",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -8514,7 +8534,7 @@
   "name": "luci-app-udpxy",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-udpxy",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for udpxy",
   "license": "Apache-2.0",
   "version": "",
@@ -8525,7 +8545,7 @@
    "udpxy": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-udpxy",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-udpxy",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -8573,7 +8593,7 @@
   "name": "luci-app-uhttpd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-uhttpd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "uHTTPd Webserver Configuration",
   "license": "Apache-2.0",
   "version": "",
@@ -8584,7 +8604,7 @@
    "uhttpd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-uhttpd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-uhttpd",
   "status": "quarantined",
   "category": "Services",
   "reason": "No reviewed adapter",
@@ -8601,9 +8621,10 @@
      ]
     },
     "ubus_rpc": {
-     "file_count": 1,
+     "file_count": 2,
      "examples": [
-      "htdocs/luci-static/resources/view/uhttpd/uhttpd.js"
+      "htdocs/luci-static/resources/view/uhttpd/uhttpd.js",
+      "root/usr/share/rpcd/acl.d/luci-app-uhttpd.json"
      ]
     },
     "file_access": {
@@ -8659,7 +8680,7 @@
   "name": "luci-app-unbound",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-unbound",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Unbound Recursive DNS Resolver Configuration",
   "license": "Apache-2.0",
   "version": "",
@@ -8670,7 +8691,7 @@
    "unbound-daemon": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-unbound",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-unbound",
   "status": "built",
   "category": "DNS and DHCP",
   "package": "axion-luci-app-unbound-observer",
@@ -8688,7 +8709,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 8,
@@ -8762,7 +8783,7 @@
   "name": "luci-app-upnp",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-upnp",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "UPnP IGD & PCP/NAT-PMP configuration module | Universal Plug and Play",
   "license": "Apache-2.0",
   "version": "",
@@ -8774,7 +8795,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-upnp",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-upnp",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-app-upnp-observer",
@@ -8792,7 +8813,7 @@
     "firewall"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -8856,7 +8877,7 @@
   "name": "luci-app-usteer",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-usteer",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI usteer app for js based luci",
   "license": "Apache-2.0",
   "version": "",
@@ -8867,7 +8888,7 @@
    "usteer": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-usteer",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-usteer",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-usteer-observer",
@@ -8886,7 +8907,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -8952,7 +8973,7 @@
   "name": "luci-app-ustreamer",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-ustreamer",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "uStreamer service configuration module",
   "license": "Apache-2.0",
   "version": "",
@@ -8963,7 +8984,7 @@
    "ustreamer": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-ustreamer",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-ustreamer",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-ustreamer-observer",
@@ -8981,7 +9002,7 @@
     "video"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -9034,7 +9055,7 @@
   "name": "luci-app-v2raya",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-v2raya",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for v2rayA",
   "license": "Apache-2.0",
   "version": "",
@@ -9044,7 +9065,7 @@
    "v2raya": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-v2raya",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-v2raya",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -9093,7 +9114,7 @@
   "name": "luci-app-vnstat2",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-vnstat2",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for vnStat 2",
   "license": "Apache-2.0",
   "version": "",
@@ -9105,7 +9126,7 @@
    "vnstati2": "vnstati"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-vnstat2",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-vnstat2",
   "status": "built",
   "category": "Monitoring",
   "package": "axion-luci-app-vnstat2-observer",
@@ -9125,7 +9146,7 @@
     "vnstat"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -9198,7 +9219,7 @@
   "name": "luci-app-watchcat",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-watchcat",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Watchcat",
   "license": "Apache-2.0",
   "version": "",
@@ -9209,7 +9230,7 @@
    "watchcat": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-watchcat",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-watchcat",
   "status": "built",
   "category": "Monitoring",
   "package": "axion-luci-app-watchcat-observer",
@@ -9226,7 +9247,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -9270,7 +9291,7 @@
   "name": "luci-app-weechat",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-weechat",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for WeeChat IRC client",
   "license": "Apache-2.0",
   "version": "",
@@ -9282,7 +9303,7 @@
    "rpcd-mod-ucode": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-weechat",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-weechat",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-weechat-observer",
@@ -9296,7 +9317,7 @@
    "units": [],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -9375,7 +9396,7 @@
   "name": "luci-app-wifihistory",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-wifihistory",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI support for WiFi Station History",
   "license": "Apache-2.0",
   "version": "",
@@ -9390,7 +9411,7 @@
    "ucode-mod-uci": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-wifihistory",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-wifihistory",
   "status": "built",
   "category": "Wireless",
   "package": "axion-luci-app-wifihistory-observer",
@@ -9410,7 +9431,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 22,
@@ -9524,7 +9545,7 @@
   "name": "luci-app-wifischedule",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-wifischedule",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Turns WiFi on and off according to a schedule",
   "license": "ISC",
   "version": "",
@@ -9535,7 +9556,7 @@
    "wifischedule": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-wifischedule",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-wifischedule",
   "status": "built",
   "category": "Wireless",
   "package": "axion-luci-app-wifischedule-observer",
@@ -9554,7 +9575,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -9591,6 +9612,12 @@
       "root/usr/share/luci/menu.d/luci-app-wifischedule.json",
       "root/usr/share/rpcd/acl.d/luci-app-wifischedule.json"
      ]
+    },
+    "ubus_rpc": {
+     "file_count": 1,
+     "examples": [
+      "root/usr/share/rpcd/acl.d/luci-app-wifischedule.json"
+     ]
     }
    },
    "truncated": false
@@ -9618,7 +9645,7 @@
   "name": "luci-app-wol",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-wol",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for Wake-on-LAN",
   "license": "Apache-2.0",
   "version": "",
@@ -9629,7 +9656,7 @@
    "etherwake": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-wol",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-wol",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-wol-observer",
@@ -9646,7 +9673,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -9699,7 +9726,7 @@
   "name": "luci-app-xfrpc",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-xfrpc",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for xfrpc",
   "license": "Apache-2.0",
   "version": "",
@@ -9710,7 +9737,7 @@
    "xfrpc": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-xfrpc",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-xfrpc",
   "status": "quarantined",
   "category": "Utilities",
   "reason": "No reviewed adapter",
@@ -9764,7 +9791,7 @@
   "name": "luci-app-xinetd",
   "repo": "openwrt/luci",
   "path": "applications/luci-app-xinetd",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "LuCI Support for xinetd",
   "license": "Apache-2.0",
   "version": "",
@@ -9775,7 +9802,7 @@
    "xinetd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/applications/luci-app-xinetd",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/applications/luci-app-xinetd",
   "status": "built",
   "category": "Utilities",
   "package": "axion-luci-app-xinetd-observer",
@@ -9791,7 +9818,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -9843,7 +9870,7 @@
   "name": "luci-proto-3g",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-3g",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for 3G",
   "license": "Apache-2.0",
   "version": "",
@@ -9853,7 +9880,7 @@
    "comgt": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-3g",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-3g",
   "status": "built",
   "category": "5G and LTE",
   "package": "axion-luci-proto-3g-observer",
@@ -9873,7 +9900,7 @@
     "serial"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -9914,7 +9941,7 @@
   "name": "luci-proto-autoip",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-autoip",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for Avahi IPv4LL configuration",
   "license": "Apache-2.0",
   "version": "",
@@ -9924,7 +9951,7 @@
    "avahi-autoipd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-autoip",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-autoip",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-autoip-observer",
@@ -9940,7 +9967,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -9962,7 +9989,7 @@
   "name": "luci-proto-batman-adv",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-batman-adv",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for the batman-adv protocol",
   "license": "Apache-2.0",
   "version": "",
@@ -9976,7 +10003,7 @@
     "batman_adv"
    ]
   },
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-batman-adv",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-batman-adv",
   "status": "quarantined",
   "category": "Network",
   "reason": "Kernel capability and hardware review required",
@@ -10027,7 +10054,7 @@
   "name": "luci-proto-external",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-external",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for externally managed protocol",
   "license": "Apache-2.0",
   "version": "",
@@ -10037,7 +10064,7 @@
    "external-protocol": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-external",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-external",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -10062,7 +10089,7 @@
   "name": "luci-proto-gre",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-gre",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for GRE tunnels (RFC2784)",
   "license": "Apache-2.0",
   "version": "",
@@ -10072,7 +10099,7 @@
    "gre": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-gre",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-gre",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-gre-observer",
@@ -10089,7 +10116,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -10111,7 +10138,7 @@
   "name": "luci-proto-hnet",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-hnet",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for hnet",
   "license": "Apache-2.0",
   "version": "",
@@ -10119,7 +10146,7 @@
   "dependencies": "",
   "mapping": {},
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-hnet",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-hnet",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -10135,7 +10162,7 @@
   "name": "luci-proto-ipip",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-ipip",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for IPIP tunnels (IPv4-in-IPv4 RFC2003)",
   "license": "Apache-2.0",
   "version": "",
@@ -10145,7 +10172,7 @@
    "ipip": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-ipip",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-ipip",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-ipip-observer",
@@ -10162,7 +10189,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10184,7 +10211,7 @@
   "name": "luci-proto-ipv6",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-ipv6",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for DHCPv6/6in4/6to4/6rd/DS-Lite/IPIP6",
   "license": "Apache-2.0",
   "version": "",
@@ -10194,7 +10221,7 @@
    "@IPV6": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-ipv6",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-ipv6",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-ipv6-observer",
@@ -10210,7 +10237,7 @@
     "ipv6"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -10236,7 +10263,7 @@
   "name": "luci-proto-mbim",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-mbim",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for MBIM",
   "license": "Apache-2.0",
   "version": "",
@@ -10246,7 +10273,7 @@
    "umbim": "libmbim-utils"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-mbim",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-mbim",
   "status": "built",
   "category": "5G and LTE",
   "package": "axion-luci-proto-mbim-observer",
@@ -10266,7 +10293,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10302,7 +10329,7 @@
   "name": "luci-proto-modemmanager",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-modemmanager",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for ModemManager",
   "license": "Apache-2.0",
   "version": "",
@@ -10312,7 +10339,7 @@
    "modemmanager": "modemmanager"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-modemmanager",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-modemmanager",
   "status": "built",
   "category": "5G and LTE",
   "package": "axion-luci-proto-modemmanager-observer",
@@ -10331,7 +10358,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -10362,7 +10389,7 @@
   "name": "luci-proto-ncm",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-ncm",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for NCM",
   "license": "Apache-2.0",
   "version": "",
@@ -10372,7 +10399,7 @@
    "comgt-ncm": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-ncm",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-ncm",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-ncm-observer",
@@ -10391,7 +10418,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10426,7 +10453,7 @@
   "name": "luci-proto-nebula",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-nebula",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for Nebula",
   "license": "AGPL-3.0-or-later",
   "version": "1.8.2",
@@ -10437,7 +10464,7 @@
    "nebula-proto": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-nebula",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-nebula",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-nebula-observer",
@@ -10456,7 +10483,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10493,7 +10520,7 @@
   "name": "luci-proto-openconnect",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-openconnect",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for OpenConnect VPN",
   "license": "Apache-2.0",
   "version": "",
@@ -10504,7 +10531,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-openconnect",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-openconnect",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-openconnect-observer",
@@ -10524,7 +10551,7 @@
     "wired"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -10574,7 +10601,7 @@
   "name": "luci-proto-openfortivpn",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-openfortivpn",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for OpenFortivpn",
   "license": "Apache-2.0",
   "version": "",
@@ -10585,7 +10612,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-openfortivpn",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-openfortivpn",
   "status": "built",
   "category": "VPN",
   "package": "axion-luci-proto-openfortivpn-observer",
@@ -10601,7 +10628,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -10645,7 +10672,7 @@
   "name": "luci-proto-openthread",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-openthread",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for the Thread border router protocol",
   "license": "Apache-2.0",
   "version": "",
@@ -10655,7 +10682,7 @@
    "openthread-br": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-openthread",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-openthread",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -10693,7 +10720,7 @@
   "name": "luci-proto-openvpn",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-openvpn",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for OpenVPN",
   "license": "Apache-2.0",
   "version": "",
@@ -10703,7 +10730,7 @@
    "openvpn": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-openvpn",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-openvpn",
   "status": "built",
   "category": "VPN",
   "package": "axion-luci-proto-openvpn-observer",
@@ -10721,7 +10748,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -10792,7 +10819,7 @@
   "name": "luci-proto-ppp",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-ppp",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for PPP/PPPoE/PPPoA/PPtP",
   "license": "Apache-2.0",
   "version": "",
@@ -10800,7 +10827,7 @@
   "dependencies": "",
   "mapping": {},
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-ppp",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-ppp",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-ppp-observer",
@@ -10816,7 +10843,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -10858,7 +10885,7 @@
   "name": "luci-proto-pppossh",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-pppossh",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for pppossh",
   "license": "Apache-2.0",
   "version": "",
@@ -10868,7 +10895,7 @@
    "pppossh": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-pppossh",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-pppossh",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -10900,7 +10927,7 @@
   "name": "luci-proto-qmi",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-qmi",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for QMI",
   "license": "Apache-2.0",
   "version": "",
@@ -10910,7 +10937,7 @@
    "uqmi": "libqmi-utils"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-qmi",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-qmi",
   "status": "built",
   "category": "5G and LTE",
   "package": "axion-luci-proto-qmi-observer",
@@ -10930,7 +10957,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10966,7 +10993,7 @@
   "name": "luci-proto-relay",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-relay",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for relayd pseudo bridges",
   "license": "Apache-2.0",
   "version": "",
@@ -10976,7 +11003,7 @@
    "relayd": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-relay",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-relay",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -11014,7 +11041,7 @@
   "name": "luci-proto-sstp",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-sstp",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for SSTP",
   "license": "Apache-2.0",
   "version": "",
@@ -11024,7 +11051,7 @@
    "sstp-client": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-sstp",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-sstp",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-sstp-observer",
@@ -11044,7 +11071,7 @@
     "wired"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -11066,7 +11093,7 @@
   "name": "luci-proto-unet",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-unet",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for unetd VPN",
   "license": "Apache-2.0",
   "version": "",
@@ -11077,7 +11104,7 @@
    "unet-cli": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-unet",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-unet",
   "status": "quarantined",
   "category": "Network",
   "reason": "No reviewed adapter",
@@ -11110,7 +11137,7 @@
   "name": "luci-proto-vpnc",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-vpnc",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for VPNC VPN",
   "license": "Apache-2.0",
   "version": "",
@@ -11120,7 +11147,7 @@
    "vpnc": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-vpnc",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-vpnc",
   "status": "built",
   "category": "VPN",
   "package": "axion-luci-proto-vpnc-observer",
@@ -11140,7 +11167,7 @@
     "wired"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -11162,7 +11189,7 @@
   "name": "luci-proto-vti",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-vti",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for VTI interfaces",
   "license": "Apache-2.0",
   "version": "",
@@ -11172,7 +11199,7 @@
    "vti": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-vti",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-vti",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-vti-observer",
@@ -11189,7 +11216,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -11211,7 +11238,7 @@
   "name": "luci-proto-vxlan",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-vxlan",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for Virtual eXtensible Local Area Network (VXLAN, RFC7348)",
   "license": "Apache-2.0",
   "version": "",
@@ -11222,7 +11249,7 @@
    "ip-bridge": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-vxlan",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-vxlan",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-vxlan-observer",
@@ -11239,7 +11266,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -11277,7 +11304,7 @@
   "name": "luci-proto-wireguard",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-wireguard",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for WireGuard VPN",
   "license": "Apache-2.0",
   "version": "",
@@ -11290,7 +11317,7 @@
    "resolveip": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-wireguard",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-wireguard",
   "status": "built",
   "category": "VPN",
   "package": "axion-luci-proto-wireguard-observer",
@@ -11307,7 +11334,7 @@
     "wireguard"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -11376,7 +11403,7 @@
   "name": "luci-proto-xfrm",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-xfrm",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for XFRM interfaces",
   "license": "Apache-2.0",
   "version": "",
@@ -11386,7 +11413,7 @@
    "xfrm": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-xfrm",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-xfrm",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-xfrm-observer",
@@ -11403,7 +11430,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -11432,7 +11459,7 @@
   "name": "luci-proto-yggdrasil",
   "repo": "openwrt/luci",
   "path": "protocols/luci-proto-yggdrasil",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Support for Yggdrasil Network",
   "license": "",
   "version": "1.1.1",
@@ -11442,7 +11469,7 @@
    "yggdrasil": null
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/protocols/luci-proto-yggdrasil",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/protocols/luci-proto-yggdrasil",
   "status": "built",
   "category": "Network",
   "package": "axion-luci-proto-yggdrasil-observer",
@@ -11461,7 +11488,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -11503,7 +11530,7 @@
   "name": "luci-theme-bootstrap",
   "repo": "openwrt/luci",
   "path": "themes/luci-theme-bootstrap",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Bootstrap Theme (default)",
   "license": "Apache-2.0",
   "version": "",
@@ -11513,7 +11540,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/themes/luci-theme-bootstrap",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/themes/luci-theme-bootstrap",
   "status": "quarantined",
   "category": "Themes",
   "reason": "No reviewed adapter",
@@ -11566,7 +11593,7 @@
   "name": "luci-theme-footstrap",
   "repo": "openwrt/luci",
   "path": "themes/luci-theme-footstrap",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Footstrap Theme",
   "license": "Apache-2.0",
   "version": "",
@@ -11576,7 +11603,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/themes/luci-theme-footstrap",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/themes/luci-theme-footstrap",
   "status": "quarantined",
   "category": "Themes",
   "reason": "No reviewed adapter",
@@ -11674,7 +11701,7 @@
   "name": "luci-theme-material",
   "repo": "openwrt/luci",
   "path": "themes/luci-theme-material",
-  "commit": "933e681bb31737beb88f149775f1527654e1203f",
+  "commit": "b1e837ff600cec30079d82681411db6b7b6132b2",
   "title": "Material Theme",
   "license": "Apache-2.0",
   "version": "",
@@ -11684,7 +11711,7 @@
    "luci-base": "axion-compat"
   },
   "drivers": {},
-  "url": "https://github.com/openwrt/luci/tree/933e681bb31737beb88f149775f1527654e1203f/themes/luci-theme-material",
+  "url": "https://github.com/openwrt/luci/tree/b1e837ff600cec30079d82681411db6b7b6132b2/themes/luci-theme-material",
   "status": "quarantined",
   "category": "Themes",
   "reason": "No reviewed adapter",
@@ -11768,7 +11795,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 11,
@@ -11949,7 +11976,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 12,
@@ -12650,7 +12677,7 @@
     "audio"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -12745,7 +12772,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -13190,7 +13217,7 @@
     "neighbors"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -13915,7 +13942,7 @@
     "wired"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -14067,7 +14094,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -14444,7 +14471,7 @@
     "cpufreq"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -14516,7 +14543,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -15189,7 +15216,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 14,
@@ -15476,7 +15503,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 8,
@@ -16169,7 +16196,7 @@
     "thermal"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -18248,7 +18275,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -18382,7 +18409,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 11,
@@ -18553,7 +18580,7 @@
     "audio"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -18903,7 +18930,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -19036,7 +19063,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -20571,7 +20598,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -21666,7 +21693,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -21760,7 +21787,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 10,
@@ -22017,7 +22044,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -22360,7 +22387,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -22421,7 +22448,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -23223,7 +23250,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 15,
@@ -24353,7 +24380,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -26161,7 +26188,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -27098,7 +27125,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -28142,7 +28169,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.12.1",
+  "deb_version": "0.1.13.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,

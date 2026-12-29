@@ -1,20 +1,12 @@
 {
-  "status": "blocked",
+  "status": "passed",
   "scanner": "Trivy (pinned binary), Ubuntu vendor vulnerability database",
   "scope": "installed Depends/Pre-Depends closure of tested Axion packages; optional observed services excluded",
   "ubuntu_packages": 77,
   "counts": {
-    "HIGH": 1,
     "LOW": 4,
-    "MEDIUM": 108
+    "MEDIUM": 32
   },
-  "high_or_critical": [
-    {
-      "package": "passwd",
-      "id": "CVE-2026-150246",
-      "installed": "1:4.13+dfsg1-4ubuntu3.2",
-      "fixed": "1:4.13+dfsg1-4ubuntu3.4"
-    }
-  ],
+  "high_or_critical": [],
   "limitations": "No guarantee of absence of vulnerabilities. Original Axion source, optional services, target kernel and physical firmware are outside vendor package CVE coverage."
 }

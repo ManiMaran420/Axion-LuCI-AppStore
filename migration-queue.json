@@ -1386,7 +1386,8 @@
    "uci",
    "file_access",
    "process_execution",
-   "acl"
+   "acl",
+   "ubus_rpc"
   ],
   "requirements": [
    "native backend and integration tests",
@@ -1700,7 +1701,8 @@
    "process_execution",
    "firewall_ownership",
    "acl",
-   "hardware_access"
+   "hardware_access",
+   "ubus_rpc"
   ],
   "requirements": [
    "native backend and integration tests",
@@ -3022,7 +3024,8 @@
    "file_access",
    "process_execution",
    "uci",
-   "acl"
+   "acl",
+   "ubus_rpc"
   ],
   "requirements": [
    "native backend and integration tests",
@@ -3123,7 +3126,8 @@
    "file_access",
    "process_execution",
    "procd_service",
-   "acl"
+   "acl",
+   "ubus_rpc"
   ],
   "requirements": [
    "native backend and integration tests",
@@ -3528,7 +3532,8 @@
    "file_access",
    "process_execution",
    "hardware_access",
-   "acl"
+   "acl",
+   "ubus_rpc"
   ],
   "requirements": [
    "native backend and integration tests",
