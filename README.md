@@ -1,6 +1,6 @@
 # Axion OS · Compatibility dashboard
 
-[Run 52488307947](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52488307947) · Incomplete or failed. Check logs.
+[Run 52488699778](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52488699778) · ARM64 smoke passed
 
 | LuCI source entries | Count |
 |---|---:|
@@ -11,7 +11,7 @@
 | Native read-only observers | 72 |
 | Distinct names still awaiting full port validation | 208 |
 | Built | 74 |
-| Passed suite | 0 |
+| Passed suite | 74 |
 | Incompatible or unreviewed, including duplicate sources | 274 |
 | Published in signed TEST | 0 |
 

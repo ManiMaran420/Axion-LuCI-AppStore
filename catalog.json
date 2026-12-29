@@ -189,7 +189,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 12,
@@ -310,7 +310,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -796,7 +796,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -992,7 +992,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -1423,7 +1423,7 @@
     "time"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -1504,7 +1504,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -1992,7 +1992,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -2120,7 +2120,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 19,
@@ -2673,7 +2673,7 @@
     "firewall"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 11,
@@ -3032,7 +3032,7 @@
     "serial"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -3118,7 +3118,7 @@
   "package": "axion-luci-app-hd-idle",
   "adapter": "disk",
   "scope": "upstream-partial",
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -3217,7 +3217,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 55,
@@ -3315,7 +3315,7 @@
   "package": "axion-luci-app-irqbalance",
   "adapter": "parseInterrupts",
   "scope": "upstream-partial",
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -3405,7 +3405,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 16,
@@ -3513,7 +3513,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -3691,7 +3691,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -3901,7 +3901,7 @@
     "lldp"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -4059,7 +4059,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -4217,7 +4217,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -4290,7 +4290,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -4363,7 +4363,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 16,
@@ -4624,7 +4624,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -4748,7 +4748,7 @@
     "thermal"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -5577,7 +5577,7 @@
     "os"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -5726,7 +5726,7 @@
     "rules"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -5843,7 +5843,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -5930,7 +5930,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6016,7 +6016,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -6136,7 +6136,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -6394,7 +6394,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6481,7 +6481,7 @@
     "serial"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -6560,7 +6560,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -6760,7 +6760,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -6859,7 +6859,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -7014,7 +7014,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7099,7 +7099,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7271,7 +7271,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 124,
@@ -7579,7 +7579,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -7706,7 +7706,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -7875,7 +7875,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -8364,7 +8364,7 @@
     "dns"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 8,
@@ -8547,7 +8547,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -8772,7 +8772,7 @@
     "vnstat"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -8873,7 +8873,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -9046,7 +9046,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 22,
@@ -9190,7 +9190,7 @@
     "wifi"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -9663,7 +9663,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -9736,7 +9736,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -9784,7 +9784,7 @@
     "ipv6"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -9840,7 +9840,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -9905,7 +9905,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -10233,7 +10233,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -10328,7 +10328,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -10442,7 +10442,7 @@
     "usbdrivers"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 2,
@@ -10703,7 +10703,7 @@
     "routes"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 3,
@@ -10771,7 +10771,7 @@
     "wireguard"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -11366,7 +11366,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 12,
@@ -13421,7 +13421,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -13796,7 +13796,7 @@
     "cpufreq"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -13868,7 +13868,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 7,
@@ -14525,7 +14525,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 14,
@@ -14796,7 +14796,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 8,
@@ -15485,7 +15485,7 @@
     "thermal"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -17671,7 +17671,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 11,
@@ -18176,7 +18176,7 @@
     "traffic"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -18309,7 +18309,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -19830,7 +19830,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -21226,7 +21226,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -21569,7 +21569,7 @@
     "load"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 4,
@@ -21630,7 +21630,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 5,
@@ -22429,7 +22429,7 @@
     "modem"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 15,
@@ -23548,7 +23548,7 @@
     "storage"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
@@ -25352,7 +25352,7 @@
    ],
    "probes": []
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 9,
@@ -26289,7 +26289,7 @@
     "links"
    ]
   },
-  "deb_version": "0.1.7.1",
+  "deb_version": "0.1.8.1",
   "source_audit": {
    "status": "static scan; human review required",
    "scanned": 6,
