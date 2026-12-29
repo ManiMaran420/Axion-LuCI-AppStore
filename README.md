@@ -1,2 +1,5 @@
 # Axion-LuCI-AppStore
-OpenWrt applications. Native Armbian power. ARM64 Debian packages for Axion OS.
+
+**OpenWrt applications. Native Armbian power.** · Axion OS
+
+Under development. No stable packages. Special thanks to OpenWrt, ImmortalWrt, LuCI, Armbian and Debian.
