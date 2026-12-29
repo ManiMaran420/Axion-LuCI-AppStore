@@ -15,7 +15,10 @@ Components: main
 Architectures: arm64
 Signed-By: /etc/apt/keyrings/axion-offline.gpg
 SOURCES
-sudo apt-get -o Dir::Etc::sourcelist=sources.list.d/axion-offline.sources -o Dir::Etc::sourceparts=- update
+# Refresh ALL configured signed sources. A restricted local-source update can
+# clean the global Ubuntu APT lists and hide security upgrade candidates.
+sudo apt-get update
+apt-cache policy passwd libc6 libexpat1 python3.12
 sudo apt-get -y install axion-actf
 # First resolve the actual runtime closure, then upgrade its installed native
 # packages on this disposable ARM64 runner before exercising any application.
@@ -30,7 +33,7 @@ for p in json.load(open('out/dependency-inventory.json'))['packages']:
 PYUPGRADE
 )
 test "${#runtime[@]}" -gt 0
-sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=a apt-get -y --only-upgrade --no-install-recommends --no-remove install "${runtime[@]}"
+sudo env DEBIAN_FRONTEND=noninteractive NEEDRESTART_MODE=l apt-get -y --only-upgrade --no-install-recommends --no-remove install "${runtime[@]}"
 # Begin the store install/remove exercise from an actual uninstalled state.
 sudo apt-get -y purge axion-luci-app-hd-idle axion-luci-proto-modemmanager-observer
 axion-test-data --stdout > out/ci-preflight.json
