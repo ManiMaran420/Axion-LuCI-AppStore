@@ -1,4 +1,28 @@
 {
-  "changes": [],
+  "changes": [
+    {
+      "package": [
+        "openwrt/luci",
+        "applications/luci-app-adblock-fast",
+        "luci-app-adblock-fast"
+      ],
+      "changed": [
+        "release"
+      ]
+    },
+    {
+      "package": [
+        "openwrt/luci",
+        "protocols/luci-proto-amneziawg",
+        "luci-proto-amneziawg"
+      ],
+      "changed": [
+        "version",
+        "release",
+        "dependencies",
+        "license"
+      ]
+    }
+  ],
   "removed": []
 }

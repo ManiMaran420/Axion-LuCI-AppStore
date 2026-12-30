@@ -3641,6 +3641,24 @@
   "full_port_status": "not validated"
  },
  {
+  "name": "luci-proto-amneziawg",
+  "priority": "backlog",
+  "owner": "review required",
+  "scope": "unported",
+  "surfaces": [
+   "uci",
+   "ubus_rpc",
+   "acl"
+  ],
+  "requirements": [
+   "native backend and integration tests",
+   "verify source license and dependencies",
+   "native configuration owner and UCI adapter",
+   "bounded RPC and filesystem/command policy"
+  ],
+  "full_port_status": "not validated"
+ },
+ {
   "name": "luci-proto-autoip",
   "priority": "backlog",
   "owner": "review required",
