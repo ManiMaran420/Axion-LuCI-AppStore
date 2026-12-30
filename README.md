@@ -1,6 +1,6 @@
 # Axion OS · Compatibility dashboard
 
-[Run 52618328327](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52618328327) · ARM64 smoke passed · Runtime CVE gate: passed · Signed APT: signed
+[Run 52734596948](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52734596948) · ARM64 smoke passed · Runtime CVE gate: passed · Signed APT: signed
 
 | LuCI source entries | Count |
 |---|---:|

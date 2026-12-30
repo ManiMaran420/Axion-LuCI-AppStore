@@ -5,7 +5,7 @@
   "ubuntu_packages": 81,
   "counts": {
     "LOW": 4,
-    "MEDIUM": 36
+    "MEDIUM": 34
   },
   "high_or_critical": [],
   "limitations": "No guarantee of absence of vulnerabilities. Original Axion source, optional services, target kernel and physical firmware are outside vendor package CVE coverage."

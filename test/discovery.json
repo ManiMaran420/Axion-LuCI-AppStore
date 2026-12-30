@@ -1541,7 +1541,7 @@
   },
   {
     "repo": "openwrt/packages",
-    "commit": "52336aab4fe15139f90f136de9e1debe5df53ede",
+    "commit": "7c6afe490aa4b6ca8402c700da242d56f94e1f00",
     "security_candidates": [
       "6bda3cdcc0fb999c076954f707b5f124fb5fb44b openssh: update to 10.7_p2",
       "c250f8ca195058a62433086f00c27ad1c6e96bdc gensio: update to 3.0.6",
@@ -3830,7 +3830,7 @@
   },
   {
     "repo": "immortalwrt/packages",
-    "commit": "2ae29a3b91592a597af54299b48e99dd47d888fd",
+    "commit": "d24cf88c4424b5956d400ffa3360e65609d23dcd",
     "security_candidates": [],
     "apps": []
   },

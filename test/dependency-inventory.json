@@ -142,745 +142,745 @@
     },
     {
       "name": "axion-actf",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-actf"
     },
     {
       "name": "axion-appstore",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-appstore"
     },
     {
       "name": "axion-compat",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-compat"
     },
     {
       "name": "axion-luci-app-3ginfo-lite-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-3ginfo-lite-observer"
     },
     {
       "name": "axion-luci-app-acme-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-acme-observer"
     },
     {
       "name": "axion-luci-app-adblock-fast-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-adblock-fast-observer"
     },
     {
       "name": "axion-luci-app-adblock-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-adblock-observer"
     },
     {
       "name": "axion-luci-app-adguardhome-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-adguardhome-observer"
     },
     {
       "name": "axion-luci-app-airplay2-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-airplay2-observer"
     },
     {
       "name": "axion-luci-app-amule-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-amule-observer"
     },
     {
       "name": "axion-luci-app-aria2-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-aria2-observer"
     },
     {
       "name": "axion-luci-app-arpbind-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-arpbind-observer"
     },
     {
       "name": "axion-luci-app-babeld-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-babeld-observer"
     },
     {
       "name": "axion-luci-app-banip-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-banip-observer"
     },
     {
       "name": "axion-luci-app-bcp38-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-bcp38-observer"
     },
     {
       "name": "axion-luci-app-bird-babel-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-bird-babel-observer"
     },
     {
       "name": "axion-luci-app-cd8021x-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cd8021x-observer"
     },
     {
       "name": "axion-luci-app-chrony-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-chrony-observer"
     },
     {
       "name": "axion-luci-app-cifs-mount-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cifs-mount-observer"
     },
     {
       "name": "axion-luci-app-cjdns-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cjdns-observer"
     },
     {
       "name": "axion-luci-app-clamav-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-clamav-observer"
     },
     {
       "name": "axion-luci-app-cloudflared-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cloudflared-observer"
     },
     {
       "name": "axion-luci-app-cpufreq-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cpufreq-observer"
     },
     {
       "name": "axion-luci-app-cpulimit-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-cpulimit-observer"
     },
     {
       "name": "axion-luci-app-dawn-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-dawn-observer"
     },
     {
       "name": "axion-luci-app-ddns-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ddns-observer"
     },
     {
       "name": "axion-luci-app-diskman-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-diskman-observer"
     },
     {
       "name": "axion-luci-app-docker-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-docker-observer"
     },
     {
       "name": "axion-luci-app-dockerman-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-dockerman-observer"
     },
     {
       "name": "axion-luci-app-dump1090-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-dump1090-observer"
     },
     {
       "name": "axion-luci-app-email-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-email-observer"
     },
     {
       "name": "axion-luci-app-fancontrol-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-fancontrol-observer"
     },
     {
       "name": "axion-luci-app-firewall-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-firewall-observer"
     },
     {
       "name": "axion-luci-app-fwknopd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-fwknopd-observer"
     },
     {
       "name": "axion-luci-app-gps-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-gps-observer"
     },
     {
       "name": "axion-luci-app-hd-idle",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-hd-idle"
     },
     {
       "name": "axion-luci-app-https-dns-proxy-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-https-dns-proxy-observer"
     },
     {
       "name": "axion-luci-app-irqbalance",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-irqbalance"
     },
     {
       "name": "axion-luci-app-keepalived-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-keepalived-observer"
     },
     {
       "name": "axion-luci-app-ksmbd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ksmbd-observer"
     },
     {
       "name": "axion-luci-app-ledtrig-rssi-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ledtrig-rssi-observer"
     },
     {
       "name": "axion-luci-app-ledtrig-switch-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ledtrig-switch-observer"
     },
     {
       "name": "axion-luci-app-ledtrig-usbport-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ledtrig-usbport-observer"
     },
     {
       "name": "axion-luci-app-libreswan-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-libreswan-observer"
     },
     {
       "name": "axion-luci-app-lldpd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-lldpd-observer"
     },
     {
       "name": "axion-luci-app-lxc-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-lxc-observer"
     },
     {
       "name": "axion-luci-app-microsocks-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-microsocks-observer"
     },
     {
       "name": "axion-luci-app-minidlna-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-minidlna-observer"
     },
     {
       "name": "axion-luci-app-modemband-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-modemband-observer"
     },
     {
       "name": "axion-luci-app-mosquitto-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-mosquitto-observer"
     },
     {
       "name": "axion-luci-app-music-remote-center-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-music-remote-center-observer"
     },
     {
       "name": "axion-luci-app-mwan3-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-mwan3-observer"
     },
     {
       "name": "axion-luci-app-netdata-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-netdata-observer"
     },
     {
       "name": "axion-luci-app-nfs-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-nfs-observer"
     },
     {
       "name": "axion-luci-app-nlbwmon-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-nlbwmon-observer"
     },
     {
       "name": "axion-luci-app-nut-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-nut-observer"
     },
     {
       "name": "axion-luci-app-ocserv-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ocserv-observer"
     },
     {
       "name": "axion-luci-app-olsr-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-olsr-observer"
     },
     {
       "name": "axion-luci-app-openvpn-server-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-openvpn-server-observer"
     },
     {
       "name": "axion-luci-app-p910nd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-p910nd-observer"
     },
     {
       "name": "axion-luci-app-package-manager-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-package-manager-observer"
     },
     {
       "name": "axion-luci-app-pbr-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-pbr-observer"
     },
     {
       "name": "axion-luci-app-pppoe-relay-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-pppoe-relay-observer"
     },
     {
       "name": "axion-luci-app-pppoe-server-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-pppoe-server-observer"
     },
     {
       "name": "axion-luci-app-privoxy-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-privoxy-observer"
     },
     {
       "name": "axion-luci-app-qbittorrent-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-qbittorrent-observer"
     },
     {
       "name": "axion-luci-app-qos-legacy-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-qos-legacy-observer"
     },
     {
       "name": "axion-luci-app-qosify-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-qosify-observer"
     },
     {
       "name": "axion-luci-app-radicale3-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-radicale3-observer"
     },
     {
       "name": "axion-luci-app-ramfree-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ramfree-observer"
     },
     {
       "name": "axion-luci-app-rclone-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-rclone-observer"
     },
     {
       "name": "axion-luci-app-rp-pppoe-server-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-rp-pppoe-server-observer"
     },
     {
       "name": "axion-luci-app-samba4-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-samba4-observer"
     },
     {
       "name": "axion-luci-app-ser2net-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ser2net-observer"
     },
     {
       "name": "axion-luci-app-sfp-info-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-sfp-info-observer"
     },
     {
       "name": "axion-luci-app-smartdns-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-smartdns-observer"
     },
     {
       "name": "axion-luci-app-sms-tool-js-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-sms-tool-js-observer"
     },
     {
       "name": "axion-luci-app-snmpd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-snmpd-observer"
     },
     {
       "name": "axion-luci-app-sqm-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-sqm-observer"
     },
     {
       "name": "axion-luci-app-squid-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-squid-observer"
     },
     {
       "name": "axion-luci-app-sshtunnel-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-sshtunnel-observer"
     },
     {
       "name": "axion-luci-app-statistics-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-statistics-observer"
     },
     {
       "name": "axion-luci-app-strongswan-swanctl-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-strongswan-swanctl-observer"
     },
     {
       "name": "axion-luci-app-syncthing-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-syncthing-observer"
     },
     {
       "name": "axion-luci-app-tailscale-community-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-tailscale-community-observer"
     },
     {
       "name": "axion-luci-app-tinyproxy-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-tinyproxy-observer"
     },
     {
       "name": "axion-luci-app-tor-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-tor-observer"
     },
     {
       "name": "axion-luci-app-transmission-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-transmission-observer"
     },
     {
       "name": "axion-luci-app-travelmate-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-travelmate-observer"
     },
     {
       "name": "axion-luci-app-unbound-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-unbound-observer"
     },
     {
       "name": "axion-luci-app-upnp-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-upnp-observer"
     },
     {
       "name": "axion-luci-app-usteer-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-usteer-observer"
     },
     {
       "name": "axion-luci-app-ustreamer-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-ustreamer-observer"
     },
     {
       "name": "axion-luci-app-vnstat2-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-vnstat2-observer"
     },
     {
       "name": "axion-luci-app-vsftpd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-vsftpd-observer"
     },
     {
       "name": "axion-luci-app-watchcat-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-watchcat-observer"
     },
     {
       "name": "axion-luci-app-weechat-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-weechat-observer"
     },
     {
       "name": "axion-luci-app-wifihistory-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-wifihistory-observer"
     },
     {
       "name": "axion-luci-app-wifischedule-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-wifischedule-observer"
     },
     {
       "name": "axion-luci-app-wol-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-wol-observer"
     },
     {
       "name": "axion-luci-app-xinetd-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-xinetd-observer"
     },
     {
       "name": "axion-luci-app-zerotier-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-app-zerotier-observer"
     },
     {
       "name": "axion-luci-proto-3g-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-3g-observer"
     },
     {
       "name": "axion-luci-proto-autoip-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-autoip-observer"
     },
     {
       "name": "axion-luci-proto-gre-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-gre-observer"
     },
     {
       "name": "axion-luci-proto-ipip-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-ipip-observer"
     },
     {
       "name": "axion-luci-proto-ipv6-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-ipv6-observer"
     },
     {
       "name": "axion-luci-proto-mbim-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-mbim-observer"
     },
     {
       "name": "axion-luci-proto-modemmanager-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-modemmanager-observer"
     },
     {
       "name": "axion-luci-proto-ncm-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-ncm-observer"
     },
     {
       "name": "axion-luci-proto-nebula-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-nebula-observer"
     },
     {
       "name": "axion-luci-proto-openconnect-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-openconnect-observer"
     },
     {
       "name": "axion-luci-proto-openfortivpn-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-openfortivpn-observer"
     },
     {
       "name": "axion-luci-proto-openvpn-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-openvpn-observer"
     },
     {
       "name": "axion-luci-proto-ppp-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-ppp-observer"
     },
     {
       "name": "axion-luci-proto-qmi-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-qmi-observer"
     },
     {
       "name": "axion-luci-proto-quectel-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-quectel-observer"
     },
     {
       "name": "axion-luci-proto-sstp-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-sstp-observer"
     },
     {
       "name": "axion-luci-proto-vpnc-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-vpnc-observer"
     },
     {
       "name": "axion-luci-proto-vti-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-vti-observer"
     },
     {
       "name": "axion-luci-proto-vxlan-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-vxlan-observer"
     },
     {
       "name": "axion-luci-proto-wireguard-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-wireguard-observer"
     },
     {
       "name": "axion-luci-proto-xfrm-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-xfrm-observer"
     },
     {
       "name": "axion-luci-proto-yggdrasil-observer",
-      "version": "0.1.15.1",
+      "version": "0.1.16.1",
       "architecture": "arm64",
       "source": "axion-luci-proto-yggdrasil-observer"
     },
