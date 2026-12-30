@@ -40,6 +40,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-actf for Armbian
 
+Package: axion-actf
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: python3, kmod, axion-compat, axion-appstore
+Filename: pool/axion-actf_0.1.18.1_arm64.deb
+Size: 35728
+MD5sum: f27e87fc3910ecf9bf491ce0dfb8909f
+SHA1: 31672a73b6498fc480f9963cd1dad28428474d7e
+SHA256: 37d73d037d5cd55138d6d31800f6d4a37db31b68b5e4f681ed8eec6f32b75083
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-actf for Armbian
+
 Package: axion-appstore
 Version: 0.1.15.1
 Architecture: arm64
@@ -78,6 +92,20 @@ Size: 220116
 MD5sum: fab10919c5b32cf58df832a73668a005
 SHA1: cb3512ed0638d88292b48f857fd8087bd9c48722
 SHA256: 39b154c4e59af10578e0d5d2fd09d47473be8263d16d2ecef51406a3b58ebb0d
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-appstore for Armbian
+
+Package: axion-appstore
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, apt, dpkg
+Filename: pool/axion-appstore_0.1.18.1_arm64.deb
+Size: 220116
+MD5sum: 1702e330c5dfdc6e9bd0d4a76a4125e2
+SHA1: 05cb4c92ea02dc51237bd819691cec6d1a408d65
+SHA256: 58a46e6034485e369dfd484929dbf68f9cf381fb66b1c7b3a4a06cb743251fc1
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-appstore for Armbian
@@ -124,6 +152,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-compat for Armbian
 
+Package: axion-compat
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: python3, util-linux
+Filename: pool/axion-compat_0.1.18.1_arm64.deb
+Size: 13072
+MD5sum: 244780eaa1cb38fec19b3ccfb3b890f7
+SHA1: c6f5246fbc4630320c98b23309bd605b2888a17a
+SHA256: f9050c0d87c989c242e6801b929a6d73b14cf4d6e00e504f5d562e56931f0970
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-compat for Armbian
+
 Package: axion-luci-app-3ginfo-lite-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -162,6 +204,20 @@ Size: 5516
 MD5sum: d34711b04258d9768819bf0779873434
 SHA1: 5837a53ba607d629a891bd6a7f6a2560d3bfbfe3
 SHA256: d7424bb8a84badf5b7a7cf2c3e11a3d992914e81d79bcaa9639b4caf1452232d
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-3ginfo-lite-observer for Armbian
+
+Package: axion-luci-app-3ginfo-lite-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-3ginfo-lite-observer_0.1.18.1_arm64.deb
+Size: 5516
+MD5sum: bd63abab7fd2e92dfd9538967fc3a82a
+SHA1: d3dbd340badfd3ce385fbf256431852395ee23fa
+SHA256: 8f2596370b9ab90220eab42f6fb76d49f2e55112fe94f9d94d405cc03ba35759
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-3ginfo-lite-observer for Armbian
@@ -208,6 +264,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-acme-observer for Armbian
 
+Package: axion-luci-app-acme-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-acme-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 73abb08ca0a473107edcd0512d751e7a
+SHA1: d9af3f3ddc50d0404978c816a14caf6e05a39734
+SHA256: b7f9a8801d055f57885d7962406bfd565bbb80bcb210fda5717b78abc0a7b64e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-acme-observer for Armbian
+
 Package: axion-luci-app-adblock-fast-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -246,6 +316,20 @@ Size: 5496
 MD5sum: b85d56f0f62cfba7c43d818bf848bf35
 SHA1: 7e6870591370b1a9c1622d357ea0ba184497f1dc
 SHA256: 5bcfcde3db06192c3cad7e17d1c0e164c14666f3bf72a6b25e79194f158df674
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-adblock-fast-observer for Armbian
+
+Package: axion-luci-app-adblock-fast-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-adblock-fast-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: e7b08ff3c5a98dc2fee1008640b1ec18
+SHA1: 35570a6470549985667cc0dd81d313c3e92c4908
+SHA256: 88bac874b16ec61bdcea04f0dbc07ba35f43e2b8a5f271f25a3e44620c084710
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-adblock-fast-observer for Armbian
@@ -292,6 +376,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-adblock-observer for Armbian
 
+Package: axion-luci-app-adblock-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-adblock-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 45a28c533eb7586275394b34ed26d737
+SHA1: 8afbcb4f50cddbdaa2e53e461f3298b6f9604ba6
+SHA256: 4a0d746b9ed5c94ddcc460a0d40fce1d22c1dba81a2c2a928f357f950d42d39f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-adblock-observer for Armbian
+
 Package: axion-luci-app-adguardhome-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -330,6 +428,20 @@ Size: 5476
 MD5sum: f0163a0ee2504c6d5367df95565e65f7
 SHA1: 5bdf42156c4f07ff8818ef23e640c7250eb27aed
 SHA256: 2b3c6e36896eefa9baded4e74062803a5d76974a3e168eadbb6ff9e0f2c870f3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-adguardhome-observer for Armbian
+
+Package: axion-luci-app-adguardhome-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-adguardhome-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: c087844ccecefe6e93f385e11bb86471
+SHA1: 210b6ddf04ebfa06ef934bfe4a97c6b3981c8157
+SHA256: 6ab1689b28b0257ba46984694dfb50984d49d07952835e1f34f1f4233474f027
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-adguardhome-observer for Armbian
@@ -376,6 +488,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-airplay2-observer for Armbian
 
+Package: axion-luci-app-airplay2-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-airplay2-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: 3d732ed435763d8a14c77c2f0138ee7e
+SHA1: a75672296bb061dd9c7e4bf6219a508d2ae42191
+SHA256: 314c45f92716ccecd1b1215c6da2fc035f5bb2b7e78a922a69cafdeb27a5783b
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-airplay2-observer for Armbian
+
 Package: axion-luci-app-amule-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -414,6 +540,20 @@ Size: 5452
 MD5sum: 3ecc43ca7596cbb95d8c801f187022c7
 SHA1: b11037c50e2b3e734ac7ee6ca5355321630e9197
 SHA256: f100cf330c714db5264d43fcf41d54f19f9bf02264c3df99cb423dc308984582
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-amule-observer for Armbian
+
+Package: axion-luci-app-amule-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-amule-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: f2196ac078195ab64b3fb2e3135b17cf
+SHA1: ce11a5bb729f8e56929e1b6b237cad42e68512b0
+SHA256: 689eb26fd8100f69243f41346dabb4b0820cca1e30d1f946004cbd3ab6a47a55
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-amule-observer for Armbian
@@ -460,6 +600,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-aria2-observer for Armbian
 
+Package: axion-luci-app-aria2-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-aria2-observer_0.1.18.1_arm64.deb
+Size: 5440
+MD5sum: c9901e4522ed1b3414c186e8e096bd54
+SHA1: 2fea26085be54610816c54d572de4f6270b3975d
+SHA256: 44e341bf05a359de9f04b7e5ea700498c3d9dffddda10621a9f724e89809cd22
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-aria2-observer for Armbian
+
 Package: axion-luci-app-arpbind-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -498,6 +652,20 @@ Size: 5436
 MD5sum: fb905dba269f6a9a00b88b409f93aa19
 SHA1: 7157af86186442266aa9646fc97e77caacebf393
 SHA256: 6ac044172346c63d8cdb422929b91e36aeee32f995c332417dc2bfc535f803bb
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-arpbind-observer for Armbian
+
+Package: axion-luci-app-arpbind-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-arpbind-observer_0.1.18.1_arm64.deb
+Size: 5436
+MD5sum: 02d01587382d91156b9095553ac68e3f
+SHA1: 140effb2a50d9cd2263747ce7941588b53af7078
+SHA256: 8a24d4e416fbbfe3e0f5264a9b6534628388106014e72cb786cddac681a217e4
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-arpbind-observer for Armbian
@@ -544,6 +712,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-babeld-observer for Armbian
 
+Package: axion-luci-app-babeld-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-babeld-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: 3d2c72c1840c49233b3927edccdf53b7
+SHA1: fbd49693f1e7e3e76417d9bb990d1d65eaa16821
+SHA256: d73d5ab5d638616ab1f48a073f0969ce4ff05d26ddf9bcaac32f8a4409d53f81
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-babeld-observer for Armbian
+
 Package: axion-luci-app-banip-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -582,6 +764,20 @@ Size: 5460
 MD5sum: 1eef43d07eaafb9c848b7ca612f966f5
 SHA1: 7db242c0bed9de1d452896fa68123aeb6b97e5e7
 SHA256: c035ea32362d5a736213eee58e9d985886b0b56bed85fedfd19f7fae815acfc4
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-banip-observer for Armbian
+
+Package: axion-luci-app-banip-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-banip-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 035e73431f961f7b55cfd59e02951036
+SHA1: 244630356e92824f3d5df19ac466bcf6c5cee809
+SHA256: 0f4780b2e7c29395372b37097f4042778cabb51a388a0a9c2a5cd24cb61b7cbe
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-banip-observer for Armbian
@@ -628,6 +824,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-bcp38-observer for Armbian
 
+Package: axion-luci-app-bcp38-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-bcp38-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: bbee09e03b8c69baa949de77edb0714f
+SHA1: 38157022719abd66549a86d8a7217559cae13fbb
+SHA256: 956ab14ba3133f1f8d3a1795090807c8afd0b89b96fc5e299bcb7c1d40b94281
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-bcp38-observer for Armbian
+
 Package: axion-luci-app-bird-babel-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -666,6 +876,20 @@ Size: 5488
 MD5sum: fd703349ea0ccf1a40502bc758a82708
 SHA1: cdd9a67ea01a2c7e9f7c326ed19537c1c7688f2e
 SHA256: 5151f66533b64cb154ffc53d9163b4d9bf198a63d1ee83c936edab663069a007
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-bird-babel-observer for Armbian
+
+Package: axion-luci-app-bird-babel-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-bird-babel-observer_0.1.18.1_arm64.deb
+Size: 5488
+MD5sum: 68fcfbac1450a742c74f9eda571e9e29
+SHA1: cd02f94eccbc9423f1546ec3fb0a64fcf6accfca
+SHA256: 5f03b3da3ea16ab877c8651987bc719a91fdcdafedda36d529272749d0986cb1
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-bird-babel-observer for Armbian
@@ -712,6 +936,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cd8021x-observer for Armbian
 
+Package: axion-luci-app-cd8021x-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cd8021x-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: 65411565c42124a1f2d81a0200546d0d
+SHA1: 9ef7332e1dad9eaa14bbb402fec07bd765f6a8c6
+SHA256: 1c1f9cbbeda1ae634eaae8fa7743a3de5d6c5d6f7dc684bba8eef697933af9b3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cd8021x-observer for Armbian
+
 Package: axion-luci-app-chrony-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -750,6 +988,20 @@ Size: 5448
 MD5sum: 9132fcf11ad96858e2a97464b6f0d00c
 SHA1: 2e2f3449e8a251b6822b6455bfe59f9db8e513c7
 SHA256: f4334b7f5a6d5ffecfffadca50db658c85848721467ea1c1473b7a6fc448d699
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-chrony-observer for Armbian
+
+Package: axion-luci-app-chrony-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-chrony-observer_0.1.18.1_arm64.deb
+Size: 5448
+MD5sum: cb9dcb4c8f3e8cbb846e53e6e5d0728d
+SHA1: fa19b0867c77816b0cfaf9d81c7292c43921d49d
+SHA256: 851d7b2b0786de57c35cae88aa246fd383bcf79d56bd969f0981b02b5400aa74
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-chrony-observer for Armbian
@@ -796,6 +1048,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cifs-mount-observer for Armbian
 
+Package: axion-luci-app-cifs-mount-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cifs-mount-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 6906b7d15a52643298f07087e804ae89
+SHA1: e2204d847ef5aa320e8ec44cc0add608326701f8
+SHA256: 0d2ecc031818834291e95d362536b401133516352cd754d8ef10fcb5b819c50f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cifs-mount-observer for Armbian
+
 Package: axion-luci-app-cjdns-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -834,6 +1100,20 @@ Size: 5496
 MD5sum: 4706134da9c15957c45255c7399226e1
 SHA1: a6ef6b1b0c018b223f31b4db2ec145939a67df1a
 SHA256: 58636a5f016ab0be70367dc40c7525af65b73af02c009424645bc68ba34b8c9c
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cjdns-observer for Armbian
+
+Package: axion-luci-app-cjdns-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cjdns-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: 7d0f67d41b5e0c026d24b4371368f4fc
+SHA1: 6dcff4835dfedf121a89930dff1ec6250da79822
+SHA256: 74b5db56a814d9e1d3a63a2761ce9d141e2d577a6146ce65b8e7ff06e70bc409
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cjdns-observer for Armbian
@@ -880,6 +1160,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-clamav-observer for Armbian
 
+Package: axion-luci-app-clamav-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-clamav-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: ff2fc7151162178eb402c4a825104977
+SHA1: e50f7c9db42235937c09d4128ade684c72f6de42
+SHA256: 54c11773cc76374ac026092d4958fc909bd833282ccdffc373298e947ab5ff08
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-clamav-observer for Armbian
+
 Package: axion-luci-app-cloudflared-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -918,6 +1212,20 @@ Size: 5440
 MD5sum: e3b355c09dabd1d11433c62fe03e0c74
 SHA1: d5cc087519acd4629c411dc2ff05e9f218074f87
 SHA256: 1763fbecaa89faba249e486304204afd36d0aeb8e47ae4181b7524a647047f03
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cloudflared-observer for Armbian
+
+Package: axion-luci-app-cloudflared-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cloudflared-observer_0.1.18.1_arm64.deb
+Size: 5436
+MD5sum: 25023eeb72d495926ff6d770d81a1239
+SHA1: 6a245eca837c4eb1600d9d93265601af8c88a7f8
+SHA256: 1d103077bddd845600a9940276afe5a76f8616127d3c15b026c73bd61acc25e6
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cloudflared-observer for Armbian
@@ -964,6 +1272,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cpufreq-observer for Armbian
 
+Package: axion-luci-app-cpufreq-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cpufreq-observer_0.1.18.1_arm64.deb
+Size: 5436
+MD5sum: 59122c2f1a86780ae6685393bf3a832d
+SHA1: f536c33c0f0b7b3f26a8732b3894ddb41d435d14
+SHA256: 61c70a573f5eec839e6b0d8b6e04af0999d3cb900683ea092323be8397adfb52
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cpufreq-observer for Armbian
+
 Package: axion-luci-app-cpulimit-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1002,6 +1324,20 @@ Size: 5444
 MD5sum: ea9f95cb00f10416ad266dea033b5e5c
 SHA1: 4aa6aeccae30fd038898b1b12bac6c5ee7c059dc
 SHA256: e787b906c3cdb420f4d0e1d6cf3d4174b6d86c2e8b40596a12638b6f2b28c47a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-cpulimit-observer for Armbian
+
+Package: axion-luci-app-cpulimit-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-cpulimit-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: 2949c00d37df1bcfb3bb8471b50979e6
+SHA1: bce4b7ef287f2a3a4bcb3a8c061ce6027d944c8f
+SHA256: d0e3bae2a12791040c67de6c2ef6eb88acb31cc0a60078fb8d2d8651b9e7f535
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-cpulimit-observer for Armbian
@@ -1048,6 +1384,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-dawn-observer for Armbian
 
+Package: axion-luci-app-dawn-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-dawn-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: 1e86a2fe3cea792870d1cf44c214975f
+SHA1: 325b012a2ed2c57120c3de326896cddd9b018b56
+SHA256: e30c81ad49e73a95474c35a3f0ef3815a7907fa07f7ef9aa11d221a67077b33a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-dawn-observer for Armbian
+
 Package: axion-luci-app-ddns-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1086,6 +1436,20 @@ Size: 5496
 MD5sum: 56f84ce62a78386bae47fb670e7a6ac6
 SHA1: 48b1565723b5a881dd57fd091ec73e4fbf0b0bdc
 SHA256: 84cdb345200e0f09424c59d27b7935e215dc736cf2329345acee0ebd4875f6e3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ddns-observer for Armbian
+
+Package: axion-luci-app-ddns-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ddns-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: f52f44fddb24f8321459fc83d075d276
+SHA1: bfdfd806c94d038a9a26bec9387980947d3d0548
+SHA256: 3e68b46ded4cc57be0c461132a9f585c9a1cc23dc1b1f0f22332e600c0c8f674
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ddns-observer for Armbian
@@ -1132,6 +1496,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-diskman-observer for Armbian
 
+Package: axion-luci-app-diskman-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-diskman-observer_0.1.18.1_arm64.deb
+Size: 5824
+MD5sum: 3540ceced8b577b5f5acf9d89d9ad39a
+SHA1: c452395aa55381b55371a3077094934778e6e114
+SHA256: 383bf99a6c07abd16a19d80c4880d29b6307ea16818345658d0092b415cc29db
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-diskman-observer for Armbian
+
 Package: axion-luci-app-docker-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1170,6 +1548,20 @@ Size: 5496
 MD5sum: aa02e9efa548ca913bedf2963914acf1
 SHA1: aa2d627bb334e24fe88af750973de99082717743
 SHA256: 649e6b4d3b337db3a8f0e7b391710b01610a7b340351ee3b7f5775ef56dbeb8e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-docker-observer for Armbian
+
+Package: axion-luci-app-docker-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-docker-observer_0.1.18.1_arm64.deb
+Size: 5492
+MD5sum: ad88be55555c7f6d7821517adec156c8
+SHA1: 79dfbb0f29ef0f207493955103aa5bbf50b07dd2
+SHA256: 7da34a06c5523708d2c7fb0ae3f1cfa209b797e3ca104cc0cd090735b1d5e35a
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-docker-observer for Armbian
@@ -1216,6 +1608,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-dockerman-observer for Armbian
 
+Package: axion-luci-app-dockerman-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-dockerman-observer_0.1.18.1_arm64.deb
+Size: 5548
+MD5sum: 3dee88392de1926089ff5d9a648dd85b
+SHA1: 9b755d71423a71d0349960fa5978f46f9d4d4800
+SHA256: c4939605164dab38caca7d269a2f0e0e40bec1a752fc1b6375c69fd8cf6d34e6
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-dockerman-observer for Armbian
+
 Package: axion-luci-app-dump1090-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1254,6 +1660,20 @@ Size: 5460
 MD5sum: 6344e1d863db4cfc12ad66da9cdf01b6
 SHA1: 2ddb354c2b34c71cc2ea93bc50a0aa687c8aa315
 SHA256: 2be74e20d69c28cd7cdba8367fdc970ef86dd90f22706f5ef30165bd78fae3aa
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-dump1090-observer for Armbian
+
+Package: axion-luci-app-dump1090-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-dump1090-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: fa08c62b065730b14c4d9bbdf806918e
+SHA1: 38141899d8804cd37007bca0d8b64c36954bbb73
+SHA256: adaf5e8931d4b6b36e7b8b8cfc932a6712a87901ea5da125bd948b1e0eeac30d
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-dump1090-observer for Armbian
@@ -1300,6 +1720,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-email-observer for Armbian
 
+Package: axion-luci-app-email-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-email-observer_0.1.18.1_arm64.deb
+Size: 5456
+MD5sum: 18fe9d013a2989aec5593a91f660660d
+SHA1: ce9dcf135aa7f57abd0b3f4d17aeef5dbad1531a
+SHA256: a368ca68bdd9c694b4fadd7a731b3f769cb436ed3f6417e18d786cb9dd9e7ed0
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-email-observer for Armbian
+
 Package: axion-luci-app-fancontrol-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1338,6 +1772,20 @@ Size: 5492
 MD5sum: 971f122fb7bcf2072d64a89f102d050c
 SHA1: 7b65ab71b96106c888939388a343b18e743d155d
 SHA256: 8f78e38c5b1b07ed140e6ec6bf2bbbfde0393507f9e2a8da4d30e03e350a0331
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-fancontrol-observer for Armbian
+
+Package: axion-luci-app-fancontrol-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-fancontrol-observer_0.1.18.1_arm64.deb
+Size: 5488
+MD5sum: 4fe251d670b79f4b13fdc751cc210e78
+SHA1: 2b28d29e880119f2cbe8790340ea8fb92d63903d
+SHA256: 36530ab7681189314d12c3d400c93f74d975a716faaa35a731d19adfef33e829
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-fancontrol-observer for Armbian
@@ -1384,6 +1832,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-firewall-observer for Armbian
 
+Package: axion-luci-app-firewall-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-firewall-observer_0.1.18.1_arm64.deb
+Size: 5456
+MD5sum: 42ba73f329b4c599493d7fd3f57535f7
+SHA1: 08c0760171fc9e32bc1cb18ad0667ffd41fe752c
+SHA256: 631099ed9a4ff4700fa42397e461942baf90eafe8a681148ac09f913017d0da8
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-firewall-observer for Armbian
+
 Package: axion-luci-app-fwknopd-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1422,6 +1884,20 @@ Size: 5488
 MD5sum: 7e23c109a620fcbe9645271c18784664
 SHA1: 4e3ff48489802f1a2da24658a61f5eb4a0570059
 SHA256: fe337d8842b1542d62e24b498acc5ee9ff54e8b1131e029bf2c8f22ac94d686f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-fwknopd-observer for Armbian
+
+Package: axion-luci-app-fwknopd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-fwknopd-observer_0.1.18.1_arm64.deb
+Size: 5484
+MD5sum: e5f1d8df8433e2828d833f4215850b3f
+SHA1: da1b385cc508fa738f9081f225448c1fe5cb7395
+SHA256: 1d1cf6e4d8502ec75b424e37b0d7cef16f001ec6037ab2d53428fba539c389c8
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-fwknopd-observer for Armbian
@@ -1468,6 +1944,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-gps-observer for Armbian
 
+Package: axion-luci-app-gps-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-gps-observer_0.1.18.1_arm64.deb
+Size: 5504
+MD5sum: b56b0211312f1d184d960c198919d694
+SHA1: a3587e2b9ffb7fa57a457f4d854fcdcb305f5999
+SHA256: b12fa857480617beda6bd1e3d6f11050ff3df61c36bf79cad95e78a8fd3e373a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-gps-observer for Armbian
+
 Package: axion-luci-app-hd-idle
 Version: 0.1.15.1
 Architecture: arm64
@@ -1506,6 +1996,20 @@ Size: 6656
 MD5sum: 20442adf728ed8767f714897363dee9b
 SHA1: c0c90cccf97ca710cb530467a51cbfd7597e3293
 SHA256: 216a66868b3e159f312807b1933cbba2b6316192ea382b42de6af31c9bbd8ca3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-hd-idle for Armbian
+
+Package: axion-luci-app-hd-idle
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, util-linux
+Filename: pool/axion-luci-app-hd-idle_0.1.18.1_arm64.deb
+Size: 6656
+MD5sum: 95d27c1e472e6e73e2813abed2aeb775
+SHA1: 8db01cad2bfbeec58358a45c399d11855434d8fa
+SHA256: f9a6176d3c3dfb0c707c071586e75b941fd569160e2152c4d353a729ee5bc5d6
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-hd-idle for Armbian
@@ -1552,6 +2056,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-https-dns-proxy-observer for Armbian
 
+Package: axion-luci-app-https-dns-proxy-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-https-dns-proxy-observer_0.1.18.1_arm64.deb
+Size: 5480
+MD5sum: a34c6f2d8f4619645598af07dbb7a683
+SHA1: 75108bf60bc2610f51062c8d73bec9283bbc6afc
+SHA256: 4f72f12bccf4bc1a1b6fc51fba6e2204ed95e68431e6b0d0210ffbfac06f7de6
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-https-dns-proxy-observer for Armbian
+
 Package: axion-luci-app-irqbalance
 Version: 0.1.15.1
 Architecture: arm64
@@ -1590,6 +2108,20 @@ Size: 9640
 MD5sum: da1eb2b329838df066247e0b764a5e97
 SHA1: 2c948dad7d4acbacfc0fd82d417f2ce2ab4556dd
 SHA256: 2d184eeb4d1ad7b4c996ec7906497ce2e5ee4e60b9ab508acd2eee39c7344f56
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-irqbalance for Armbian
+
+Package: axion-luci-app-irqbalance
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat
+Filename: pool/axion-luci-app-irqbalance_0.1.18.1_arm64.deb
+Size: 9636
+MD5sum: edf6eb96aa05ab3ac4249dd07176d079
+SHA1: b5de4cc7363020a46e6543ab029a96f24f8f88e0
+SHA256: a3acb47cf285c9a0996920794bfb854286ab576a1bf7f74adc3ff4dd572a774e
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-irqbalance for Armbian
@@ -1636,6 +2168,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-keepalived-observer for Armbian
 
+Package: axion-luci-app-keepalived-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-keepalived-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: 16ecc53e789ae320d27ba9c0f82643fd
+SHA1: c99d67ae4180301c012e51eb68ed24427db635a5
+SHA256: 1f706b521e88c5d3e5f50c752a15b0f0f6af8e7e1f16c3a5912d5e36cccb2640
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-keepalived-observer for Armbian
+
 Package: axion-luci-app-ksmbd-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1674,6 +2220,20 @@ Size: 5472
 MD5sum: 403f0b1d5fd65d8988f2fc9265461275
 SHA1: 856f28c02ea35db7a32025d6fd0eb15673946703
 SHA256: 1a42f577c37a06df383a346a9dd5c83a125fe1d090a78818ce26b1f7d901b6bf
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ksmbd-observer for Armbian
+
+Package: axion-luci-app-ksmbd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ksmbd-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 1116abeca397ea5e45fc76d6f3cf13c1
+SHA1: 6ffe8c5601b9cd70a2ac654255d3d2867573ae27
+SHA256: e2bc96791aa12e9c78416e41445b27ec9bf80f82549572557f49a628ccff8288
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ksmbd-observer for Armbian
@@ -1720,6 +2280,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ledtrig-rssi-observer for Armbian
 
+Package: axion-luci-app-ledtrig-rssi-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ledtrig-rssi-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: baa11af638f7f3c8648448f969d36505
+SHA1: 330080576f0d6dcaf491f7111823430eeaaade9d
+SHA256: 4c21733749a2abadac6971f9b6d067387c0472743001361f31d4b00c4b73a52f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ledtrig-rssi-observer for Armbian
+
 Package: axion-luci-app-ledtrig-switch-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1758,6 +2332,20 @@ Size: 5464
 MD5sum: 43dc52eb402ce53c126a845f5cd5becb
 SHA1: 6d8114e5e908a81fa322a5716b24c23d7c6af900
 SHA256: 43755408383fe42d96f4fa2f3428f75631156b75f28103f9d5d1f97b07cf342e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ledtrig-switch-observer for Armbian
+
+Package: axion-luci-app-ledtrig-switch-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ledtrig-switch-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: a6a69d75a8fbc96e9ff0abaa686165bc
+SHA1: 3b463b1093fc1f212c1505b8362e68243eaf1826
+SHA256: 9ce99cef96291fda267b786772de950266c769afcae2ebdd3e352db4a96eb8ed
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ledtrig-switch-observer for Armbian
@@ -1804,6 +2392,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ledtrig-usbport-observer for Armbian
 
+Package: axion-luci-app-ledtrig-usbport-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ledtrig-usbport-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: 8139eb2cd34288af6762e8f59173e838
+SHA1: e84bee281d13ff4b6f9bd9da08901911cdc00989
+SHA256: fdf57da50c6e0388e34a090f5e7fe9ca850884c09ff47506072326e59ae4e576
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ledtrig-usbport-observer for Armbian
+
 Package: axion-luci-app-libreswan-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1842,6 +2444,20 @@ Size: 5480
 MD5sum: af24c14e6871f1c8055d49e3c84ea356
 SHA1: c6fa91ab4ab765d2467defdf997bf904f012dd0b
 SHA256: 47d782b3a8ee6c398ea880ba1fb965a9a8e94c090e13f8de4fd6b5b7e46e692a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-libreswan-observer for Armbian
+
+Package: axion-luci-app-libreswan-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-libreswan-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: a04a98abddfa19f8bb1f42ad246e4f6b
+SHA1: 3bdc1b735f32adc5297a699a417bb78733c8c19f
+SHA256: 445776c085d2f2689889823723481ab083e87fd5507fa60d374414a88198a6d4
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-libreswan-observer for Armbian
@@ -1888,6 +2504,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-lldpd-observer for Armbian
 
+Package: axion-luci-app-lldpd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-lldpd-observer_0.1.18.1_arm64.deb
+Size: 5456
+MD5sum: 0cbc70b6d2886decc065ac33c3860c7c
+SHA1: 8d2a9c0f98f0222a129ca4bfe1786d2cd2f52a29
+SHA256: 97f75956faa409ed03fdeda0e9f2c4780ec00c1eb1c0bc66cb8419f3d965c101
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-lldpd-observer for Armbian
+
 Package: axion-luci-app-lxc-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -1926,6 +2556,20 @@ Size: 5540
 MD5sum: 5ec1a93bcdd1e20d600c7f9a3f19f051
 SHA1: c536f9a486cb9c7ff043ca2d1a2b2d022a472a19
 SHA256: a6d6f3b4e47f1f2c20b87c48c438c8d63e5383ed2416f96211a19fd7c95e894b
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-lxc-observer for Armbian
+
+Package: axion-luci-app-lxc-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-lxc-observer_0.1.18.1_arm64.deb
+Size: 5536
+MD5sum: c14ebb344b7185220518591b59b74d75
+SHA1: 96047c3fdb03532710a98243129421220318f6fe
+SHA256: f211b6498eddfaf5de8f5045ae4535e7b50662b997e56686e1a1254abd42c3a6
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-lxc-observer for Armbian
@@ -1972,6 +2616,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-microsocks-observer for Armbian
 
+Package: axion-luci-app-microsocks-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-microsocks-observer_0.1.18.1_arm64.deb
+Size: 5440
+MD5sum: 27e101e28253bfd0c7ea67e50e4f4281
+SHA1: 6061843d5a5805457d635a937ab6455afff3bf54
+SHA256: 3e60d47d35c4db8bfb8cf53dd32ed8015befb415c7ffa7ae545c065c273abada
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-microsocks-observer for Armbian
+
 Package: axion-luci-app-minidlna-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2010,6 +2668,20 @@ Size: 5456
 MD5sum: 08a4e7973005a1d9790c2b0b25148a83
 SHA1: 0c227d2c2fffc06f4a46fd29f0bc9a8237589c36
 SHA256: a1d0a2e8140189b348d60cc4fe7a1cdb8eb15da2af2f5b6d67a8f1ced0c4524c
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-minidlna-observer for Armbian
+
+Package: axion-luci-app-minidlna-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-minidlna-observer_0.1.18.1_arm64.deb
+Size: 5456
+MD5sum: c2b15357bf08ce8f4bc05f346b6f9435
+SHA1: d21931704a0a64aaa0b88c2e4f367019e62baa11
+SHA256: 8f8b53b20b492f76113d1c3636e98d67f9738ad447ea34e2f9dbc08bce601334
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-minidlna-observer for Armbian
@@ -2056,6 +2728,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-modemband-observer for Armbian
 
+Package: axion-luci-app-modemband-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-modemband-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: a5f2dafb45ec2822535d16c9c02e493b
+SHA1: 2be28ac6ad0dc25a536ac3fe4f76ca214b929aaf
+SHA256: 7bd6b7c74583799d1d9458c9b65bb18c443eaf23d03ea907496d9bdef19aa78a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-modemband-observer for Armbian
+
 Package: axion-luci-app-mosquitto-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2094,6 +2780,20 @@ Size: 5448
 MD5sum: 9c66018876adba1af8a9c2f10200a8fc
 SHA1: 57da225d090b236ed0ab74113bcc6a937e641c53
 SHA256: d505e67b1a3376d81e8a1210e7ddb9f90e48ef7ed8bdfd682f59234cb8e04da1
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-mosquitto-observer for Armbian
+
+Package: axion-luci-app-mosquitto-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-mosquitto-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: c405927d47d09b58e755aaefb6400c93
+SHA1: 1cacf062f68ab64785f453c64e9c4dbdb88469eb
+SHA256: 6ef4950738277ee1952fcb2f8887086003c85c881c6ed661831ab5d3bbdc1364
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-mosquitto-observer for Armbian
@@ -2140,6 +2840,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-music-remote-center-observer for Armbian
 
+Package: axion-luci-app-music-remote-center-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-music-remote-center-observer_0.1.18.1_arm64.deb
+Size: 5488
+MD5sum: dd20eadc9b7fae3bede32b23be375bad
+SHA1: b783b980493bab9bdb3dc076704d0d08ee7257d6
+SHA256: 3da29dfbb65ee9fec1ff28484e5f5a930f0740a05c707306b9ce0e8dc8a6b923
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-music-remote-center-observer for Armbian
+
 Package: axion-luci-app-mwan3-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2178,6 +2892,20 @@ Size: 5468
 MD5sum: c4c4166c7f8a66028496595622724331
 SHA1: 074ed5f381def33a492ad4435d8e3360bd167791
 SHA256: d82c00fb60ad6bb566fffab1e13396628717023454d2dfeaad37211bd70bbe91
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-mwan3-observer for Armbian
+
+Package: axion-luci-app-mwan3-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-mwan3-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 06d487212f570507b2a7f142f60133b1
+SHA1: 505446e0cbe54f34a4c0ca308e71c32fcfdd6a7c
+SHA256: 89e2fb8255df159ad726c1712e1319307245a495fe1d71e27643636d4eb18732
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-mwan3-observer for Armbian
@@ -2224,6 +2952,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-netdata-observer for Armbian
 
+Package: axion-luci-app-netdata-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-netdata-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: 64b0b7872b107d02708d2449322a5954
+SHA1: c7822bb157c2cdf9ad98261adf074bbed5e6b18f
+SHA256: 8b976fdb4274f12ed94d98b7cab521e5f2257fe18eaf1fd3f62dfb75e9eec12d
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-netdata-observer for Armbian
+
 Package: axion-luci-app-nfs-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2262,6 +3004,20 @@ Size: 5472
 MD5sum: 721220290bae09970efed0f2df56d2c7
 SHA1: 51aebe205c09854aa4af53580fd54f40602acd87
 SHA256: d1f9aa436eb1121add07356a2cf8b5f08528d6e5c1142d8cb3695b817b70a4b7
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-nfs-observer for Armbian
+
+Package: axion-luci-app-nfs-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-nfs-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 38a20df109c4564a1f67c90f9026a176
+SHA1: cc127e7d1d85cc98c4d70ed0a2aa636aab88f2aa
+SHA256: 5ed7d1c65fe85307fa71af4d4bd7b064a5742c823b6ba4d502b9a4c542a704cd
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-nfs-observer for Armbian
@@ -2308,6 +3064,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-nlbwmon-observer for Armbian
 
+Package: axion-luci-app-nlbwmon-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-nlbwmon-observer_0.1.18.1_arm64.deb
+Size: 5480
+MD5sum: 6d8281e78365b480a263ab561cf8803a
+SHA1: cc529ef700368ec5672f4338d177c48d0399d498
+SHA256: ac4133b59096d351dfe77b320d49eb47b7fad52605cf3e18cf5064d910a5a3d3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-nlbwmon-observer for Armbian
+
 Package: axion-luci-app-nut-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2346,6 +3116,20 @@ Size: 5540
 MD5sum: 780bed12b0b3ebfbaa33b91ab36076bd
 SHA1: 6f8eb44058d2ad7fee06a0a1be50956f789d2ce8
 SHA256: a004352b8f52b3e286d7284822ae25c8f259c8e56388c1a31563e947035a52c2
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-nut-observer for Armbian
+
+Package: axion-luci-app-nut-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-nut-observer_0.1.18.1_arm64.deb
+Size: 5536
+MD5sum: ff0a217f7b1d65339a4bc3fab8f8bc06
+SHA1: 41445f9f24cb421b123b085a4c6c311483ca51b6
+SHA256: 7000176e97e55f817ed8fc37b3dc6a571f78e643e728a3c4c9d21144c705e51b
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-nut-observer for Armbian
@@ -2392,6 +3176,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ocserv-observer for Armbian
 
+Package: axion-luci-app-ocserv-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ocserv-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: a70b40bf1e9f5d6756726b0bb0d7f28e
+SHA1: 0abba02dcb6e3669ae02f0c6edc3011ada50fe67
+SHA256: 44f384f00605d12c2d121ce8f2176a190e2d0479fc26802dcb582e4849fa6930
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ocserv-observer for Armbian
+
 Package: axion-luci-app-olsr-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2430,6 +3228,20 @@ Size: 5484
 MD5sum: 444a516850639e4e6868a9f57a4d64e3
 SHA1: b714f997f1a294f0ddf1acdd85e1d863a0c2ea33
 SHA256: ebc81a27ed5f8b30ebf6a59561297400ffbffd9c32a488ba7ef21d0d3eb5c5c6
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-olsr-observer for Armbian
+
+Package: axion-luci-app-olsr-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-olsr-observer_0.1.18.1_arm64.deb
+Size: 5484
+MD5sum: cef2010fd4228ccee85ea185e5903d18
+SHA1: b594a0dd880acec173272955a4dbca8c71462d1c
+SHA256: 37f088c353ce5020130a67c3d025f5628f893722394355ce40d53d0727c75ab2
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-olsr-observer for Armbian
@@ -2476,6 +3288,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-openvpn-server-observer for Armbian
 
+Package: axion-luci-app-openvpn-server-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-openvpn-server-observer_0.1.18.1_arm64.deb
+Size: 5500
+MD5sum: a9802206ccafc1f45bc7152445221e25
+SHA1: e749234e7b78d10ab7fae8aad9808b89131ae52b
+SHA256: 9e60e0f77af818c92a70db1e5211e7b6c959fe08221b937c4aca2d6c6ff5f0b0
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-openvpn-server-observer for Armbian
+
 Package: axion-luci-app-p910nd-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2514,6 +3340,20 @@ Size: 5452
 MD5sum: 1865341969b5ac0a8a03c091f98e584e
 SHA1: 077f8170a49efe8e6f17e740df7ab3363cdad0b3
 SHA256: c804078c9b7d6be89b8ea2d8d04a21fe2314b8b991137f07df783815ea90856f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-p910nd-observer for Armbian
+
+Package: axion-luci-app-p910nd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-p910nd-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: ea157fbeeb8599fc590b2bc21feff9de
+SHA1: fbd540233d8c978d8b3240f0f32c5567d7234717
+SHA256: 41cf6868546347cafec4ed5a5eab2228deed0987e6f5620bd9d45a9ad93fa1e4
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-p910nd-observer for Armbian
@@ -2560,6 +3400,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-package-manager-observer for Armbian
 
+Package: axion-luci-app-package-manager-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-package-manager-observer_0.1.18.1_arm64.deb
+Size: 5436
+MD5sum: 0a03c8634b2a12955e57e502fd7a67c2
+SHA1: 0673aeb4d4f1146ddb0061bb58cca8a18bdcaa26
+SHA256: c3704918ee365c7194e6976c0fb553feeaa0341ab62190470843be0931bc5288
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-package-manager-observer for Armbian
+
 Package: axion-luci-app-pbr-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2598,6 +3452,20 @@ Size: 5492
 MD5sum: 14ad02b00024ada2eb3fd9d27476334c
 SHA1: d8776b5019b802bd279f677b00156ae82dca7cea
 SHA256: ca8426b77ab09a5532e5fe5957a45d252460eb08c67cac119d4447c0aa71c8bd
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-pbr-observer for Armbian
+
+Package: axion-luci-app-pbr-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-pbr-observer_0.1.18.1_arm64.deb
+Size: 5488
+MD5sum: f8e1c8aac0200b1efb6d69cab2a6f343
+SHA1: 4f1e5100006a0dc528c41b9c3159eb478d8055b0
+SHA256: e7afb716a0a838242d8aaa0e65cf2345155edc05bbf3b5eb0a9e1eedb256f2f9
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-pbr-observer for Armbian
@@ -2644,6 +3512,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-pppoe-relay-observer for Armbian
 
+Package: axion-luci-app-pppoe-relay-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-pppoe-relay-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: a928b867456c3ec60fab21b88528a2a7
+SHA1: 7de0d01b07c91db321921a99c10c73b9c3d10aab
+SHA256: 4716e67bee836ee2241411142f0038bec9fa6c1420c01f69e564f00e5d6ac6ad
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-pppoe-relay-observer for Armbian
+
 Package: axion-luci-app-pppoe-server-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2682,6 +3564,20 @@ Size: 5468
 MD5sum: 04e6a2985b18703c63c6a4d9ffc1d885
 SHA1: fbe28d6cfc5a6a2b465e4c2f66c18806b03e395c
 SHA256: 951847d993c50842a62c7f5b5c453e28f72e34190c54f0f72d58edee5345367b
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-pppoe-server-observer for Armbian
+
+Package: axion-luci-app-pppoe-server-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-pppoe-server-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: b7107f13b9777cda4b7c183efeddd0e5
+SHA1: e642593a9dc793030580a08f0440485db7f2dd5a
+SHA256: 025fb62af973e79a289463dc634ba1666bd71dc3059665db7aca8cf8ebbc68d2
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-pppoe-server-observer for Armbian
@@ -2728,6 +3624,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-privoxy-observer for Armbian
 
+Package: axion-luci-app-privoxy-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-privoxy-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: 9136f5cf4b4ec0f9e9a65c7492a715b9
+SHA1: 3954cf8f4be4829536b95b6d160a8f34f037dc83
+SHA256: 5b097b9ace256259ced83409de7ce0a71df54859f9a15b6755bd71f1d57362fc
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-privoxy-observer for Armbian
+
 Package: axion-luci-app-qbittorrent-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2766,6 +3676,20 @@ Size: 5436
 MD5sum: bae64c15f164148076a3a5a0088ea5dd
 SHA1: d621c7d174dadbbaa7276bcf439c9a799b4aee5a
 SHA256: 8f692761a330263e45fffdc9dc90176f9d9acb53b9d17fe216d361c2efa83903
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-qbittorrent-observer for Armbian
+
+Package: axion-luci-app-qbittorrent-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-qbittorrent-observer_0.1.18.1_arm64.deb
+Size: 5432
+MD5sum: 37c7ee555c5a1fb37f97dbdfece13f82
+SHA1: abd8ef57c53fc608cba26a213963ab191a4c052d
+SHA256: ed3ca25235b747f4a4efd73e444fd624caab83b66f275356ab71434ea5596e0e
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-qbittorrent-observer for Armbian
@@ -2812,6 +3736,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-qos-legacy-observer for Armbian
 
+Package: axion-luci-app-qos-legacy-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-qos-legacy-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: 5f91990b87aa50293b24e26973a76130
+SHA1: 02d481a005f97b35d6b064cfe87c0c7dc5ff90d6
+SHA256: b299c05f81def836c8ce4c658bc8341009e7ab6be2b597ac6f5a460af00f70cb
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-qos-legacy-observer for Armbian
+
 Package: axion-luci-app-qosify-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2850,6 +3788,20 @@ Size: 5456
 MD5sum: e5815c53322468132977bb549155cf42
 SHA1: 5355728966a4c7d895db1e3a257d2be77832af47
 SHA256: 47db98683496f715b85128dc4fc308484e1752ecada92d7e442e4a04eb4eb590
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-qosify-observer for Armbian
+
+Package: axion-luci-app-qosify-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-qosify-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: 570c5c0e337458af07c4524803850e61
+SHA1: b96579cdf633a4b460e03bb44c4e3ab8790e0fe6
+SHA256: 7d673a15cfdd969663880f5b967c95f3bbdc8dbc067d83a4883cefde8d176cae
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-qosify-observer for Armbian
@@ -2896,6 +3848,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-radicale3-observer for Armbian
 
+Package: axion-luci-app-radicale3-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-radicale3-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: 837c986671beb83021f8b145aacc02c5
+SHA1: 310c8923332f1f20a06186dabaa9fb88bceb9460
+SHA256: 0c12f9a9107960c88a250ad80328e3754f3afc0b37080e94b431239c47b27b25
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-radicale3-observer for Armbian
+
 Package: axion-luci-app-ramfree-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -2934,6 +3900,20 @@ Size: 5416
 MD5sum: 667582836a3f5eb1c6b1b0fa5b4b9013
 SHA1: 854ed43e579db056a9593a20ddb7501b9743fba6
 SHA256: aff7126cc380bf21177a071f37069d1997dc116bbf5a78177887313fdc4468aa
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ramfree-observer for Armbian
+
+Package: axion-luci-app-ramfree-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ramfree-observer_0.1.18.1_arm64.deb
+Size: 5416
+MD5sum: f40e2828df6bd2137bfdbf2180a0d5ec
+SHA1: 398ed9432d2326f58e581f8e14074fb0646bed16
+SHA256: 42904f091bef8137f4a293e26ece0e6f59330cb0d21fb643bf807a37ad0b1599
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ramfree-observer for Armbian
@@ -2980,6 +3960,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-rclone-observer for Armbian
 
+Package: axion-luci-app-rclone-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-rclone-observer_0.1.18.1_arm64.deb
+Size: 5516
+MD5sum: 091836f7b05c92457d7fbc579e23bece
+SHA1: 1a43d48f817c562d92159d9b59e1afcb888e12d4
+SHA256: f95c705a3d5bd7ca5eea25ece49b6e8c259c7aa7bdd3d2e608b57d3a0406dafc
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-rclone-observer for Armbian
+
 Package: axion-luci-app-rp-pppoe-server-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3018,6 +4012,20 @@ Size: 5460
 MD5sum: 43f228fa3a4ecce7121b81c74b5222e6
 SHA1: 1be39a133291833e790c337b64be4e8d73649b20
 SHA256: 23273eb5ba6296da5d18079333ab2feb80b6a107dae8487027904c1dad1dca67
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-rp-pppoe-server-observer for Armbian
+
+Package: axion-luci-app-rp-pppoe-server-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-rp-pppoe-server-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 6cf5aaa885f9a47dde60d2230c365295
+SHA1: f8f993f82fc3ad2cd02a502a3fb3d38fdeed30c6
+SHA256: ba30b2225ba8056028704e818f73b4c0d5912febcf359620cf6b1d8874ebbec6
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-rp-pppoe-server-observer for Armbian
@@ -3064,6 +4072,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-samba4-observer for Armbian
 
+Package: axion-luci-app-samba4-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-samba4-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: f9783672c18af4323591ab0506418ac6
+SHA1: 3d61926b71e2c87a2acba6f48098257d10ca48f5
+SHA256: c5f3447933a1da46704889ff5f95069a524fd2b576df6e1af7ecfc4c4ada3e99
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-samba4-observer for Armbian
+
 Package: axion-luci-app-ser2net-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3102,6 +4124,20 @@ Size: 5456
 MD5sum: b05b19a426f59e860fc2bf384e21f1e9
 SHA1: ec37def5393a31592892e8f7d3d09736f1509a74
 SHA256: 8c9c2a45d76415a86a3b2ad841aa8ee557422511fbb842ba614bc17a14e7e7f5
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ser2net-observer for Armbian
+
+Package: axion-luci-app-ser2net-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ser2net-observer_0.1.18.1_arm64.deb
+Size: 5448
+MD5sum: fb91226ea0661771e5eaa39b07c46a82
+SHA1: 19a879c724c86c4eebb189a95ba27760d4d05628
+SHA256: 252d7d82fa110dae2adfa2508d4caeb7e145357669be3f4cb284fe4774b77d13
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ser2net-observer for Armbian
@@ -3148,6 +4184,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-sfp-info-observer for Armbian
 
+Package: axion-luci-app-sfp-info-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-sfp-info-observer_0.1.18.1_arm64.deb
+Size: 5492
+MD5sum: d945e7fde4bcc7812820efc20a8a5a68
+SHA1: c2523516f79f451c694be51a5b6180e82dcd8796
+SHA256: 89315ce53af2a57c5977ca8a9d12ee8f7094793d44624dd5d83b241d3df7d0ab
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-sfp-info-observer for Armbian
+
 Package: axion-luci-app-smartdns-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3186,6 +4236,20 @@ Size: 5460
 MD5sum: e8ead508ed63a646fc46bb315ee0376b
 SHA1: dd2cc5e3b2853a7c3cd5aa42a7105067c55a32c2
 SHA256: c1b823cef84d4c2265c8eec53d87152a19702d7267c0792fb86677d75060244c
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-smartdns-observer for Armbian
+
+Package: axion-luci-app-smartdns-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-smartdns-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: e9671757499c32f74c926b4cc4b7c4fb
+SHA1: 1a126e49c8f3d8a4770ecaa6d41ee56a8b88b6f9
+SHA256: 851e8d9a1e14e0a0c97e2a71b4cf9eabb7b43827de366c286618754a0ac9a6d8
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-smartdns-observer for Armbian
@@ -3232,6 +4296,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-sms-tool-js-observer for Armbian
 
+Package: axion-luci-app-sms-tool-js-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-sms-tool-js-observer_0.1.18.1_arm64.deb
+Size: 5524
+MD5sum: e7de7e776e0266b4ae39ee99e5187097
+SHA1: f1ceca392c698275602f193b1e22504d29d4bf78
+SHA256: 9599d4380c709469e80c32a496c08eb8c73399855251d38fd080f3fcd545b243
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-sms-tool-js-observer for Armbian
+
 Package: axion-luci-app-snmpd-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3270,6 +4348,20 @@ Size: 5460
 MD5sum: 7ca4fd7f2c58da11e68074409b887e0f
 SHA1: 288749ea19d51c82db8df9101cfcc17837f9525a
 SHA256: a02c772f9e25601c981ca8ce33cdfc1bbdca9a8b67ddfd49f09bbdb834e38c96
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-snmpd-observer for Armbian
+
+Package: axion-luci-app-snmpd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-snmpd-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: f0d084da71785c0eed2956d65bc12cca
+SHA1: 92c801a9f972bafaed2f516b8072154ba06cb1ad
+SHA256: ff13fa03999b428bee399f242ae59ce0009745885631db0848221c8acc7d65a9
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-snmpd-observer for Armbian
@@ -3316,6 +4408,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-sqm-observer for Armbian
 
+Package: axion-luci-app-sqm-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-sqm-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: e0581feb4e4b607885bd27591d326bba
+SHA1: dc5f984dc08067eaf37ad409216e4305070da117
+SHA256: f0fa283e6e2509f3ffeef86047211e0d5d088ab7b03a86cfcfa95d3fc383447f
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-sqm-observer for Armbian
+
 Package: axion-luci-app-squid-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3354,6 +4460,20 @@ Size: 5444
 MD5sum: 242ca68674200b872460e96c82151ba6
 SHA1: 0763df17519e5d444d6e43bc2d8b3b1be424e9c8
 SHA256: 0f3313aedb8f5a04501980e1164cc87d3a2e8c3354aa4e02795b0c2bddf3ac29
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-squid-observer for Armbian
+
+Package: axion-luci-app-squid-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-squid-observer_0.1.18.1_arm64.deb
+Size: 5440
+MD5sum: 1f7172064a102d940d864e7ea1d616dc
+SHA1: 2ae0a113e5af19c40dec33211a92b0ec3716c9c1
+SHA256: 56fcbeb0e578f55e6f28ccc54cd6889f0c287d363e7b49ebc671bbbc1281beae
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-squid-observer for Armbian
@@ -3400,6 +4520,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-sshtunnel-observer for Armbian
 
+Package: axion-luci-app-sshtunnel-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-sshtunnel-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 16387af8a9380dcfa0a55ad5125ae39c
+SHA1: a5513c3fb898534fe85eb0f5f79f2557ec524c21
+SHA256: 62fe6de985e2f157eef4a540ae7e462f48c0918173ff34a97b16e2326885b311
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-sshtunnel-observer for Armbian
+
 Package: axion-luci-app-statistics-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3438,6 +4572,20 @@ Size: 5584
 MD5sum: e29aa62a08e46e72403f1f58011e63d1
 SHA1: d62d7b2f9376618cb4a0973d93647b91c5cb7999
 SHA256: 34705710eb11a5df7322f2bec88ad165522fe256babde39bdf0b32bd93f5833e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-statistics-observer for Armbian
+
+Package: axion-luci-app-statistics-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-statistics-observer_0.1.18.1_arm64.deb
+Size: 5588
+MD5sum: 76b8547b32bd51b8cce6986d81d5d0dc
+SHA1: e09176e6823e5d39e88670cc386a6806a274f233
+SHA256: b17fad93992e924ab88d97039f476f37244fbbb417c2fe2c745ee9dce0ad073c
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-statistics-observer for Armbian
@@ -3484,6 +4632,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-strongswan-swanctl-observer for Armbian
 
+Package: axion-luci-app-strongswan-swanctl-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-strongswan-swanctl-observer_0.1.18.1_arm64.deb
+Size: 5480
+MD5sum: 098a02af4142998d4f52ff2f655ea7f4
+SHA1: c77520fef929a3b1f10aee77278b2bc9e3d54979
+SHA256: f1273dc4632cdc66872e13219c630652abc04b0bf1c151490521f7fdad6bc034
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-strongswan-swanctl-observer for Armbian
+
 Package: axion-luci-app-syncthing-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3522,6 +4684,20 @@ Size: 5448
 MD5sum: dd6537eb43a15321635114c0ee0d3cad
 SHA1: e6937fed3367935cf8bb6d5bb5466ecae946cd89
 SHA256: 147241326bf07471b3ade500220cd19e184657f69516390d801082aec72fdd5c
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-syncthing-observer for Armbian
+
+Package: axion-luci-app-syncthing-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-syncthing-observer_0.1.18.1_arm64.deb
+Size: 5448
+MD5sum: 7bb843613dd9d9f413f8f34603e93f42
+SHA1: 1bc740be1ebf439a7ee02b7360b61a72cb0d470b
+SHA256: d68195c3a5f3f45a996194694bdc2ad6368505c92e3ac5e2fec1439882faa436
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-syncthing-observer for Armbian
@@ -3568,6 +4744,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-tailscale-community-observer for Armbian
 
+Package: axion-luci-app-tailscale-community-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-tailscale-community-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: fcb8d7e16ea91631d4f25feb441333dd
+SHA1: 209beda132cd81fac1993fa85e6f60ff19a92af3
+SHA256: 79975d129d08c270ce52a163da55b6ffe3583a51b096c7c9c1f3434818be5b96
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-tailscale-community-observer for Armbian
+
 Package: axion-luci-app-tinyproxy-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3606,6 +4796,20 @@ Size: 5456
 MD5sum: 30e777c573bba1b99d1431f90180e6dd
 SHA1: 8d6f222ac7d7f6d6f8af97b79fbe5fdaac98b9fa
 SHA256: 9bbe41e9e7fa39952d41bfe27360ba41c7e8f1451ee2348425964b9abd242745
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-tinyproxy-observer for Armbian
+
+Package: axion-luci-app-tinyproxy-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-tinyproxy-observer_0.1.18.1_arm64.deb
+Size: 5456
+MD5sum: 892bd16432b59a01c637575f94b6e415
+SHA1: c96e56a4482cd694a9f615c62133d1339bd56750
+SHA256: 1fb6bda6a57380ffc6558b5d0e078826bdaff9d23a2b870360680f39305e9904
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-tinyproxy-observer for Armbian
@@ -3652,6 +4856,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-tor-observer for Armbian
 
+Package: axion-luci-app-tor-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-tor-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: c115fdc3ddc82a9001862fd564b71de6
+SHA1: ad7403e9034671c31f379dc635fae059bd01b8aa
+SHA256: 29a2ca3a0cc725f38117b6c8e1b9d6a411365ce6eb2f5ed23cd3c3c9a8ffb76e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-tor-observer for Armbian
+
 Package: axion-luci-app-transmission-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3690,6 +4908,20 @@ Size: 5468
 MD5sum: 936a8afc1093b582912f94d14a42739d
 SHA1: be90fcde4a5f6157af76cdae2211bf6a1b6808cd
 SHA256: 1ca29223f99d31f64433113c899ba96ce837d9da5ee358efd9b7db7b478d1473
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-transmission-observer for Armbian
+
+Package: axion-luci-app-transmission-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-transmission-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 09955ff15046b2a3e01605b5713d066a
+SHA1: 58bc5f5ec1adbdccbf5b209dfef5cd4e166e7000
+SHA256: 6b92cf99d40766501702017b96b38319b3f034721848cb1829281bd9092a2786
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-transmission-observer for Armbian
@@ -3736,6 +4968,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-travelmate-observer for Armbian
 
+Package: axion-luci-app-travelmate-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-travelmate-observer_0.1.18.1_arm64.deb
+Size: 5516
+MD5sum: d96e979a94f094fd6e7b8c5918728807
+SHA1: 32d0a7032df3695ecbd355d848af6bc73f24e907
+SHA256: 339da4bd6b6f3930a1e5f9b21a77fbd514be19d58d5fa14c34e7ebcda51c9beb
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-travelmate-observer for Armbian
+
 Package: axion-luci-app-unbound-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3774,6 +5020,20 @@ Size: 5472
 MD5sum: 71a12d3c4697ae199f0358c56e486a3c
 SHA1: ad7642dccd06e291e5ed04670477ad6d481167f0
 SHA256: 2fcacad84dc07ac761223d2012e4e2d49d46fa02a48a7f12c589eae867a48029
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-unbound-observer for Armbian
+
+Package: axion-luci-app-unbound-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-unbound-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: b9c0882c256152368b30434c5b8ae04a
+SHA1: 0f54f4c0c88d7b3abc0d877186a6ed079b63f9b7
+SHA256: 2e269a227a51d06881fadf552d57de8a726dd28a4c5556e623dc60dcd848966c
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-unbound-observer for Armbian
@@ -3820,6 +5080,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-upnp-observer for Armbian
 
+Package: axion-luci-app-upnp-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-upnp-observer_0.1.18.1_arm64.deb
+Size: 5508
+MD5sum: a017a00ef1b74835c98fb4cb54d8a557
+SHA1: 2818b2fd9d8028173f9fb47650732422925fc501
+SHA256: af7aab6319bfd2a3bd5097fe6e107cc5389b23bff73b2ce38878dab9401b412b
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-upnp-observer for Armbian
+
 Package: axion-luci-app-usteer-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3858,6 +5132,20 @@ Size: 5468
 MD5sum: afa0708c61d30b57e466c53c9e4a065d
 SHA1: 1f753092f24ce7d09dca6f4adae3ec16f56ea8de
 SHA256: 63a4d6d44a952efc5cf0ff6ea904ead07d81ffa9ab4c500fb9a128bf577f2280
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-usteer-observer for Armbian
+
+Package: axion-luci-app-usteer-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-usteer-observer_0.1.18.1_arm64.deb
+Size: 5472
+MD5sum: 5378af5f89da56443c1a553fa51f3652
+SHA1: 00e3fca8ebd73793f64e194ce177df45c83e9b33
+SHA256: 1de014fbbcf8e6ba2649248be3f16d095b95161594f7d95f29ae4223650fcce1
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-usteer-observer for Armbian
@@ -3904,6 +5192,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-ustreamer-observer for Armbian
 
+Package: axion-luci-app-ustreamer-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-ustreamer-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 4e29794204b91c3d754c80c9a61dea84
+SHA1: 28085364158b7d89fb50795d9754cc998a2d3ebf
+SHA256: 596161006b54e50a0670c6fc0c27d51995804c9222ca2dcd79d249c134073129
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-ustreamer-observer for Armbian
+
 Package: axion-luci-app-vnstat2-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -3942,6 +5244,20 @@ Size: 5484
 MD5sum: 7c6e360bb8c945c19cbed9b286cf4a4f
 SHA1: a3ef4ed05c2da7595b729859e67b6261ef5846f9
 SHA256: 774822fccf4af3f541516006eed437a31271a4f69fdb81b5a6209ae15bd50a98
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-vnstat2-observer for Armbian
+
+Package: axion-luci-app-vnstat2-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-vnstat2-observer_0.1.18.1_arm64.deb
+Size: 5484
+MD5sum: d48d523bb51786859b649d88d602a921
+SHA1: c39c7cbc661240124bf5cde8a7e78a98ab7ed40b
+SHA256: 0cf15caa49278d57032006eb98c52744a3eaf1bc9802f7230e0559d70e69d120
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-vnstat2-observer for Armbian
@@ -3988,6 +5304,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-vsftpd-observer for Armbian
 
+Package: axion-luci-app-vsftpd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-vsftpd-observer_0.1.18.1_arm64.deb
+Size: 5432
+MD5sum: 5b391d508c9505dda5298cb176d3cee9
+SHA1: 46bb34ae2a46e5a87c4b83190a41e2bbcb41dec8
+SHA256: 506d17cbc66ee80404e286e8ce9923a98ae3486ff3c7cb01ebf28afbe4ac1945
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-vsftpd-observer for Armbian
+
 Package: axion-luci-app-watchcat-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4026,6 +5356,20 @@ Size: 5468
 MD5sum: 32486740492b56d4fe133506ccb96aee
 SHA1: 92534aa64e4203f57931ff56abd95c545e0eab6d
 SHA256: 13b7c5fabc4538b5ee3ea4870d089e2c9cc78032245588b3ff1bbb0da1a26af7
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-watchcat-observer for Armbian
+
+Package: axion-luci-app-watchcat-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-watchcat-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: a9de08ce569c72f1a1400ae1fef01876
+SHA1: 5ac3b498eae103dbe84206cad660f75433c175a0
+SHA256: acf762e56ebd6bf1d2d86ac3dd6fcb8b24275a577f72400a94b4987a4c43a72a
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-watchcat-observer for Armbian
@@ -4072,6 +5416,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-weechat-observer for Armbian
 
+Package: axion-luci-app-weechat-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-weechat-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: f1b7ca7dc9293bb0dc6fc29ab0b98794
+SHA1: 71bc19bbb3222d01e4300567060534fcb2bad703
+SHA256: 5ec132e91592d2bb37ff259c52746b6deb0e34b3beecf301ab2b472fa4265ef9
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-weechat-observer for Armbian
+
 Package: axion-luci-app-wifihistory-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4110,6 +5468,20 @@ Size: 5540
 MD5sum: 189fd451db41543f0adb04a03c227b86
 SHA1: 802a0a7c461edc892c4f6392464e3e37cb98467b
 SHA256: 9f060f1afa1eec43b60f0f324193c951fc179ed6fa1c9d873fb5bd611799fb93
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-wifihistory-observer for Armbian
+
+Package: axion-luci-app-wifihistory-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-wifihistory-observer_0.1.18.1_arm64.deb
+Size: 5540
+MD5sum: 98b4450c514d33a83a945280496d4138
+SHA1: 3352b9e190286a648a5c1c26df36fe13e0ffcce2
+SHA256: 814bcfe88aa14159631668ef9b9903119cda94d52add9104cda43360d65d6aa7
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-wifihistory-observer for Armbian
@@ -4156,6 +5528,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-wifischedule-observer for Armbian
 
+Package: axion-luci-app-wifischedule-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-wifischedule-observer_0.1.18.1_arm64.deb
+Size: 5480
+MD5sum: a30cfeb2921c5cd57a21737cf87907ec
+SHA1: 7a6667f46c080e3cf979994edb7c37928915e43f
+SHA256: a76a83a5b8b3b42ea3602f5a57c50f2e61cde9bcd6025b62c1bbfa63f842eba7
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-wifischedule-observer for Armbian
+
 Package: axion-luci-app-wol-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4194,6 +5580,20 @@ Size: 5468
 MD5sum: 9c9a7683b81ac8b9c47e21573cd7dff5
 SHA1: 1b76ca6ac8d8d6279940dc4c51717be2dde6be93
 SHA256: 2cea2294d11971ae0a2cb29fa4e1020c2c42dbcc34c99566a4cd9dc73c45d2b8
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-wol-observer for Armbian
+
+Package: axion-luci-app-wol-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-wol-observer_0.1.18.1_arm64.deb
+Size: 5468
+MD5sum: 441da00459576677d152e7a445342cd7
+SHA1: f0237e064c85977edb13415af07877eeec54b33d
+SHA256: 1c97e2cca9f146cdb4ae91d5a9e49c5dac0379f1164ba3ab83df798f92c69f50
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-wol-observer for Armbian
@@ -4240,6 +5640,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-xinetd-observer for Armbian
 
+Package: axion-luci-app-xinetd-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-xinetd-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: e639a48d16d96b9f532b2299aa30e729
+SHA1: 5721ee56a438c166c8a73b48faf67f4151f7f211
+SHA256: cc60819aefae45ae3ef76b75e45d438af7e275a1a771d7fe1f52280c890f1642
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-xinetd-observer for Armbian
+
 Package: axion-luci-app-zerotier-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4278,6 +5692,20 @@ Size: 5428
 MD5sum: 8f561a040629d39c83a3b4430fd384de
 SHA1: d9790fa15b6c1580293ddd687ba96acbcd2a52f5
 SHA256: 1d35b2e535a7f0755348845c5e819db067b51d83ad7baa0f5648de44c7ed78f7
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-app-zerotier-observer for Armbian
+
+Package: axion-luci-app-zerotier-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-app-zerotier-observer_0.1.18.1_arm64.deb
+Size: 5428
+MD5sum: aefd9f59b35f8daf8263111432ef31ce
+SHA1: 4460d6f3d59788246d3a7a7501b735d257179634
+SHA256: c02cb8eb9b47d96ebfb3b41a2be48ed98fa47b15c0fa4ea844265f1eb162c498
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-app-zerotier-observer for Armbian
@@ -4324,6 +5752,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-3g-observer for Armbian
 
+Package: axion-luci-proto-3g-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-3g-observer_0.1.18.1_arm64.deb
+Size: 5448
+MD5sum: dce49021ff60d2bbad48f42f899773d9
+SHA1: 48f4908aabae246a3f06ac7c9d86d86747fe4bef
+SHA256: 4649713536f70f81cb634d6c444269c59d9ba1231d2542e19bdf3af9ab12b55e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-3g-observer for Armbian
+
 Package: axion-luci-proto-autoip-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4362,6 +5804,20 @@ Size: 5444
 MD5sum: 271b97ee493adb108bf8368327fb4941
 SHA1: ee79426be91d9282a11befb94e50fc136c691fc3
 SHA256: 30c64bd7d54bea2b3eb941bf3104e2370b096c843820cde025108a44d4188434
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-autoip-observer for Armbian
+
+Package: axion-luci-proto-autoip-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-autoip-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: 73ebe38b8a041f663a327637556843e5
+SHA1: dc7ebcc649851c73a1115defdb4d9579949a9cf0
+SHA256: 816333d2ae1f508728a61f3065d860205fcc8b3bc6e55bc3482ee4eea557d279
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-autoip-observer for Armbian
@@ -4408,6 +5864,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-gre-observer for Armbian
 
+Package: axion-luci-proto-gre-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-gre-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: d541c8af750768c9cd23bcf48b29443c
+SHA1: ea626f36de7c11aef1f9eabf9f4c63e43835de0d
+SHA256: e2253d64ce35b69f16f80deb510667169dd2b666b40ea28f99e525bbd220662e
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-gre-observer for Armbian
+
 Package: axion-luci-proto-ipip-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4446,6 +5916,20 @@ Size: 5460
 MD5sum: 6cd1cb8bbcc06e714b7d0d0943071085
 SHA1: de909564da449bcfe6c27bc0625188ca3cb996af
 SHA256: f72b0a643aacc53708da0a1c4a9e9dc50e9cb05aab278e1b39564d783e53a26a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-ipip-observer for Armbian
+
+Package: axion-luci-proto-ipip-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-ipip-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 75668b3bdc5a1a53baa4191676b3ecc8
+SHA1: 6886994a09d8183655fddcfc2836640ae44db7cc
+SHA256: 908dddc9925e6d68713a8a51215a649877555d9b49852d1f839cf902c3b17873
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-ipip-observer for Armbian
@@ -4492,6 +5976,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-ipv6-observer for Armbian
 
+Package: axion-luci-proto-ipv6-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-ipv6-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: 17337e3f09a2e6030153490e1580e617
+SHA1: 33352a4b3cdb256782271c684b2076a323280319
+SHA256: 13342cf6e1dcbb5914f56a1ca7eda74471c3e6608d00cd5b26406c95334961aa
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-ipv6-observer for Armbian
+
 Package: axion-luci-proto-mbim-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4530,6 +6028,20 @@ Size: 5460
 MD5sum: d70788dffaa10ecd092f416831cb9960
 SHA1: 3817edd9834f04068a5bd9baec4bd35cdf0059ee
 SHA256: 5d3345017e39e88ab8cc60b992106361db588134e428bffb510f21dfd4426949
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-mbim-observer for Armbian
+
+Package: axion-luci-proto-mbim-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-mbim-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: ca4f8a38839e181023f8aa1dd5b5236a
+SHA1: e9830e055d2182e22139cf2954f4810094e63660
+SHA256: fc1f3b5260c4e90e013f95a552cc5446f6befb03eac8a4dc71378adfd1d1aa39
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-mbim-observer for Armbian
@@ -4576,6 +6088,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-modemmanager-observer for Armbian
 
+Package: axion-luci-proto-modemmanager-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-modemmanager-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: 3dc0a456e12dbbd4e23b342281bc3773
+SHA1: 8a90872972ad8488f6b1e48c837ed8a82f0086c8
+SHA256: e1d052315d4e48e7748598da263f67651d83e287df10a083af23d9a8cb2e76cd
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-modemmanager-observer for Armbian
+
 Package: axion-luci-proto-ncm-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4614,6 +6140,20 @@ Size: 5444
 MD5sum: 6d22049a0f47928633ab30797b3146b7
 SHA1: 1165032d11c495d3535932dbcca609bfd0302fd0
 SHA256: 4e422a8836bbf0afb98a1d93bce42079ff101d1a42e945a22b32f2ccab58a6df
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-ncm-observer for Armbian
+
+Package: axion-luci-proto-ncm-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-ncm-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: 3dce0c374ef0adfd049abdaa057b8c52
+SHA1: cc6ed068e8742b41dab8cbfb4e85af49df69dbff
+SHA256: c13adb1b8f9363fa25d8745edd98df0b0f7c2a43a9b4e90823ba2d95f15a99b5
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-ncm-observer for Armbian
@@ -4660,6 +6200,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-nebula-observer for Armbian
 
+Package: axion-luci-proto-nebula-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-nebula-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: 182f2d187c5a6d1ab31be1024bad5964
+SHA1: 82004eef54d45c4c3238094831b5509526447ff9
+SHA256: 1b42c1faae2cf0344e26c2ada8c1a8b6563a4489e9443dc79e6cc85c8d649ca8
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-nebula-observer for Armbian
+
 Package: axion-luci-proto-openconnect-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4698,6 +6252,20 @@ Size: 5496
 MD5sum: 0a9585395007837f54a367535eae27eb
 SHA1: 2270c63c9366c872d8a6864bea805f9b3862f578
 SHA256: 9fd452cedbd30580fda785ce72dadcd8fcd3259403295825c1907a500193d40a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-openconnect-observer for Armbian
+
+Package: axion-luci-proto-openconnect-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-openconnect-observer_0.1.18.1_arm64.deb
+Size: 5496
+MD5sum: 31b546a814646ca965fbed80c0745c3b
+SHA1: 6de6ae9da68b5ae259290bce49de85da7b71447a
+SHA256: 3ee7946aabfb0e787e7dbed7b69ea6b310046cae36f94e5574122037c82e7fad
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-openconnect-observer for Armbian
@@ -4744,6 +6312,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-openfortivpn-observer for Armbian
 
+Package: axion-luci-proto-openfortivpn-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-openfortivpn-observer_0.1.18.1_arm64.deb
+Size: 5444
+MD5sum: ec739cef902dc9e217bbe0fdad892f2f
+SHA1: 85edfa20d12be94f8bf7a8d0b31a651e55adf4e4
+SHA256: c7177f49fb88b43d9cd988cea7a8f7f1efe2736962b2c723a47f2cc5f78cc4b0
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-openfortivpn-observer for Armbian
+
 Package: axion-luci-proto-openvpn-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4782,6 +6364,20 @@ Size: 5432
 MD5sum: 22712f16d9de10fa055bda1985bb4c0a
 SHA1: 8a8f2f571468555d8ab581ce20c7d078e1bf8b33
 SHA256: 141dcd6aae7fe89efe2effbf43441b6945b824cbb4cba38189ce28b173dff218
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-openvpn-observer for Armbian
+
+Package: axion-luci-proto-openvpn-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-openvpn-observer_0.1.18.1_arm64.deb
+Size: 5432
+MD5sum: 9eaabeeaa73ffd997ae1ebf1e4e85157
+SHA1: d591854eff69411d932bd718e15360da48fd5ab7
+SHA256: 12b105026a98114874026670d8bbd11e4f37908a0ec55a50c83250225d59eac9
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-openvpn-observer for Armbian
@@ -4828,6 +6424,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-ppp-observer for Armbian
 
+Package: axion-luci-proto-ppp-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-ppp-observer_0.1.18.1_arm64.deb
+Size: 5420
+MD5sum: fb4970c9f286da69c1d6aaf0c9711765
+SHA1: 2673f990477b5114eb7372f255cd9fbacd50d59a
+SHA256: d41965d9b9746b049a70c14010515d124b3d44523d8dc15a4ca64b0529337b67
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-ppp-observer for Armbian
+
 Package: axion-luci-proto-qmi-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4866,6 +6476,20 @@ Size: 5456
 MD5sum: a33f89fd0ee86cd82894fec2e58e89b9
 SHA1: e99069395519c5a8444977f68f3fc2e5198fa600
 SHA256: 10bfbf4b8127fa35c4c38590a80e1e2d9d183a44f5558e8515d5880eb10edb9b
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-qmi-observer for Armbian
+
+Package: axion-luci-proto-qmi-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-qmi-observer_0.1.18.1_arm64.deb
+Size: 5460
+MD5sum: e1028f4f13c48a5f0afdb07fc9680fae
+SHA1: 8914793514080e677fc4b026c7b9e51271badd9d
+SHA256: 937fc9fbbf05280f7d20cff7c8d18f4a6d8a4ec69ea04f4b1f4ca7a653fbb65a
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-qmi-observer for Armbian
@@ -4912,6 +6536,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-quectel-observer for Armbian
 
+Package: axion-luci-proto-quectel-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-quectel-observer_0.1.18.1_arm64.deb
+Size: 5480
+MD5sum: 267391256d264b8dcc1534e4e71dadae
+SHA1: 74b417fc8d8f9551f00f19f56f3ba43a87919e15
+SHA256: ac7f4b4f0cdb78cee3a01d441896cb6c1c638490d1f4a59a0937920adc2b8f79
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-quectel-observer for Armbian
+
 Package: axion-luci-proto-sstp-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -4950,6 +6588,20 @@ Size: 5464
 MD5sum: 896fe6177583f5cb4382dfe3856e63a1
 SHA1: 7cb45948f33f04daebb1c8deed26fc2580b02286
 SHA256: 838357feeff041b3c3c4cf5b92495500e3be6745e07270e49e83f3aa0cb0bda3
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-sstp-observer for Armbian
+
+Package: axion-luci-proto-sstp-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-sstp-observer_0.1.18.1_arm64.deb
+Size: 5464
+MD5sum: fcc26a7b049fedd7be69fc5b005c3e90
+SHA1: 5593b41cf99250ba55e0bf672da3b743bb18e866
+SHA256: b71c53330180b7c168e33cf1f5ac0f84f6c0f3fd087a95c3456ed5202e4ed248
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-sstp-observer for Armbian
@@ -4996,6 +6648,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-vpnc-observer for Armbian
 
+Package: axion-luci-proto-vpnc-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-vpnc-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: 5aea41d1b2d577ad5f96ba613794fb67
+SHA1: 82f0479d205e7f9e4601565060fc363dadbaae92
+SHA256: bd52adf58743f7c3a328843f4855dc4ca978db267f32b468bd4f0a3a5ee24c8a
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-vpnc-observer for Armbian
+
 Package: axion-luci-proto-vti-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -5034,6 +6700,20 @@ Size: 5440
 MD5sum: 4fda8bd6f9c4af9e90df84e85ea96977
 SHA1: f1ed38dd2c2c23360116dd052545f7d79fa1b5ab
 SHA256: e8e1c8945d4801a22ef99aa46ef727668c0dcd2dec73b8f885fa9da810ca545c
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-vti-observer for Armbian
+
+Package: axion-luci-proto-vti-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-vti-observer_0.1.18.1_arm64.deb
+Size: 5440
+MD5sum: 614259bd89f523c12e3699c029f38738
+SHA1: 057765847d9b0449a0e13c63518eab3e1502e481
+SHA256: dc1be1fce45c988ee9a1d938d607babf642762755d6f8a23ffc8d26fd6eca7ce
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-vti-observer for Armbian
@@ -5080,6 +6760,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-vxlan-observer for Armbian
 
+Package: axion-luci-proto-vxlan-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-vxlan-observer_0.1.18.1_arm64.deb
+Size: 5488
+MD5sum: 9961360d783260e772268db4ec1f7e3f
+SHA1: 64f4aa5900062ede3cf60e9ae20fe07959a23c53
+SHA256: 44338cd5a28cd69dec95d17da4e708d5ad6d7570c83428deea376e9c97458929
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-vxlan-observer for Armbian
+
 Package: axion-luci-proto-wireguard-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -5118,6 +6812,20 @@ Size: 5476
 MD5sum: 55d0f9c590aff2333b7d91812dcae52b
 SHA1: 4fa6eb4438676e5659963894017b0ac0e0d3cf46
 SHA256: c1ec6215278486152aa02fd050aa3596b6dada8579a159901260fdd6a04d4dc9
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-wireguard-observer for Armbian
+
+Package: axion-luci-proto-wireguard-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-wireguard-observer_0.1.18.1_arm64.deb
+Size: 5476
+MD5sum: 3812e12b29ae7a06dd37445d81897eb5
+SHA1: 3b642d2696f8d17ef22bb4a2c09c4db88e74e00d
+SHA256: d1dbcc351ac3a97487598545f4c83b1b5685a0b65a3eaa51bc30e46146fb9239
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-wireguard-observer for Armbian
@@ -5164,6 +6872,20 @@ Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-xfrm-observer for Armbian
 
+Package: axion-luci-proto-xfrm-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-xfrm-observer_0.1.18.1_arm64.deb
+Size: 5432
+MD5sum: 8ed0265a19af27d4356beeabc28d9e33
+SHA1: 4ad4aaae975853ff19b5e2ea7c65b964d2d566cc
+SHA256: bd084b78f07d84828d44258c200c20b3f8a14458b70c9b7bd2e11233da8a5c51
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-xfrm-observer for Armbian
+
 Package: axion-luci-proto-yggdrasil-observer
 Version: 0.1.15.1
 Architecture: arm64
@@ -5202,6 +6924,20 @@ Size: 5444
 MD5sum: 627cbdaec55705c45e445dd67d3a7ed6
 SHA1: 13825172af394099960176aace1f3959ecb4f36a
 SHA256: bcb6ff28d564fdd59d3cbc233a0113fd7d2f07b8507157f59ac1c20d3f018507
+Section: admin
+Priority: optional
+Description: Axion OS TEST axion-luci-proto-yggdrasil-observer for Armbian
+
+Package: axion-luci-proto-yggdrasil-observer
+Version: 0.1.18.1
+Architecture: arm64
+Maintainer: Axion OS <61080503+ManiMaran420@users.noreply.github.com>
+Depends: axion-compat, python3
+Filename: pool/axion-luci-proto-yggdrasil-observer_0.1.18.1_arm64.deb
+Size: 5452
+MD5sum: ec8e51a70ee87a4f3b9d7f65611a2349
+SHA1: 62033318fd2d919bcbb4e64606664d3fa59f2138
+SHA256: c7ba93d2617daa9e4503cddadf6206409b084f43f4f1ddc710527a7fe27836c9
 Section: admin
 Priority: optional
 Description: Axion OS TEST axion-luci-proto-yggdrasil-observer for Armbian
