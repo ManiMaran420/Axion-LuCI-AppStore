@@ -1,0 +1,18 @@
+Architectures: arm64
+Codename: test
+Components: main
+Date: Wed, 30 Dec 2026 00:12:08 +0000
+Origin: Axion
+Suite: test
+MD5Sum:
+ a57374b85ffff12a5ff9db197179d76e            65137 main/binary-arm64/Packages
+ f5c6b86ae1ab42422ca50aa2b819787d            13894 main/binary-arm64/Packages.gz
+SHA1:
+ 2579d681dc4ae0ab623488bb69f3016654e87c04            65137 main/binary-arm64/Packages
+ f7a5940d0f0a758f573b646d4e323acc04c8b621            13894 main/binary-arm64/Packages.gz
+SHA256:
+ 7d13b75ea1c330400c5062df3da870d000dd488e5d005c6f61800a8b97714b4d            65137 main/binary-arm64/Packages
+ c92f78c5377ff9b4256c05306b4b0fae103980cffb6e822401828de3748cd53d            13894 main/binary-arm64/Packages.gz
+SHA512:
+ 70d2952bbc6b88eee6dcb656fd0fd2e601b2c742ff71b407394f0822918bd0c7809cc353e67421baab24321d45602c42e1ef590b45c14eee2d96b40a520b1378            65137 main/binary-arm64/Packages
+ 917caff8893f78cd6206c70e1bb49dda31c9a92b2bef5d60c5d993cdbeca78098a05dc9d80734b9a4861452d6dca9ec37b612a5ebe89a316c90a27d1998ef332            13894 main/binary-arm64/Packages.gz

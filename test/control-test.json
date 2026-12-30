@@ -1,0 +1,1 @@
+{"package": "axion-luci-app-irqbalance", "real_native_service": true, "native_process_args": true, "enable_disable": true, "rollback": true, "restore_native_defaults": true, "invalid_input_refused": true, "physical_hardware": false}

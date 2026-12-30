@@ -1,0 +1,5063 @@
+{
+  "schema": 2,
+  "observer_tests": {
+    "mode": "bounded cached native observations",
+    "exercised": 119,
+    "pending": 0
+  },
+  "generated_utc": "2026-12-29T21:36:16.628215+00:00",
+  "board": {
+    "bpi_r3_mini": false,
+    "armbian": false,
+    "architecture": "aarch64",
+    "kernel": "7.0.0-1020-azure",
+    "emmc_bytes": null,
+    "mmc_ios": {},
+    "nvme_bytes": [],
+    "nvme_apst": "100000",
+    "wireless_phys": 0,
+    "rm520_usb": false,
+    "cdc_wdm": 0,
+    "tty_usb": 0,
+    "physical_validation": "pending; diagnostic evidence only"
+  },
+  "driver_candidates": {
+    "kmod-batman-adv": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BATMAN_ADV": "m"
+      },
+      "modules": {
+        "batman_adv": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-fs-cifs": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_CIFS": "m"
+      },
+      "modules": {
+        "cifs": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-fs-exfat": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_EXFAT_FS": "m"
+      },
+      "modules": {
+        "exfat": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-fs-msdos": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MSDOS_FS": "m"
+      },
+      "modules": {
+        "msdos": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-fs-ntfs3": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NTFS3_FS": "m"
+      },
+      "modules": {
+        "ntfs3": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-ifb": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_IFB": "m"
+      },
+      "modules": {
+        "ifb": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-inet-diag": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_INET_DIAG": "m"
+      },
+      "modules": {
+        "inet_diag": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-macvlan": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MACVLAN": "m"
+      },
+      "modules": {
+        "macvlan": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-md-linear": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MD_LINEAR": "m"
+      },
+      "modules": {
+        "linear": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-md-raid456": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MD_RAID456": "m"
+      },
+      "modules": {
+        "raid456": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nf-reject": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NF_REJECT_IPV4": "m"
+      },
+      "modules": {
+        "nf_reject_ipv4": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nf-reject6": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NF_REJECT_IPV6": "m"
+      },
+      "modules": {
+        "nf_reject_ipv6": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nft-nat": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NFT_NAT": "m",
+        "CONFIG_NF_NAT": "m"
+      },
+      "modules": {
+        "nft_nat": "exact-kernel-module",
+        "nf_nat": "loaded"
+      },
+      "firmware": {}
+    },
+    "kmod-nft-socket": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NFT_SOCKET": "m"
+      },
+      "modules": {
+        "nft_socket": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nft-tproxy": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NFT_TPROXY": "m"
+      },
+      "modules": {
+        "nft_tproxy": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nls-cp932": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NLS_CODEPAGE_932": "m"
+      },
+      "modules": {
+        "nls_cp932": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nls-cp936": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NLS_CODEPAGE_936": "m"
+      },
+      "modules": {
+        "nls_cp936": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nls-cp950": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NLS_CODEPAGE_950": "m"
+      },
+      "modules": {
+        "nls_cp950": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-sched-core": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NET_SCHED": "y"
+      },
+      "modules": {},
+      "firmware": {}
+    },
+    "kmod-tun": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_TUN": "y"
+      },
+      "modules": {
+        "tun": "built-in"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-ledtrig-usbport": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_LEDS_TRIGGER_USBPORT": "unknown-or-disabled"
+      },
+      "modules": {
+        "ledtrig_usbport": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-printer": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_PRINTER": "m"
+      },
+      "modules": {
+        "usblp": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-serial": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_SERIAL": "m"
+      },
+      "modules": {
+        "usbserial": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-serial-option": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_SERIAL_OPTION": "m"
+      },
+      "modules": {
+        "option": "exact-kernel-module",
+        "usb_wwan": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nvme": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BLK_DEV_NVME": "y"
+      },
+      "modules": {
+        "nvme": "loaded",
+        "nvme_core": "loaded"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-net-qmi-wwan": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_NET_QMI_WWAN": "m"
+      },
+      "modules": {
+        "qmi_wwan": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-net-cdc-mbim": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_NET_CDC_MBIM": "m"
+      },
+      "modules": {
+        "cdc_mbim": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-usb-wdm": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_WDM": "m"
+      },
+      "modules": {
+        "cdc_wdm": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-mt7915e": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MT7915E": "m"
+      },
+      "modules": {
+        "mt7915e": "exact-kernel-module",
+        "mt76": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-mac80211": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MAC80211": "m"
+      },
+      "modules": {
+        "mac80211": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-cfg80211": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_CFG80211": "m"
+      },
+      "modules": {
+        "cfg80211": "loaded"
+      },
+      "firmware": {}
+    },
+    "kmod-mt76": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MT76_CORE": "m"
+      },
+      "modules": {
+        "mt76": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nft-core": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NF_TABLES": "m"
+      },
+      "modules": {
+        "nf_tables": "loaded"
+      },
+      "firmware": {}
+    },
+    "kmod-wireguard": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_WIREGUARD": "m"
+      },
+      "modules": {
+        "wireguard": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-nft-offload": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NFT_FLOW_OFFLOAD": "m"
+      },
+      "modules": {
+        "nft_flow_offload": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "kmod-thermal": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_THERMAL": "y"
+      },
+      "modules": {},
+      "firmware": {}
+    },
+    "board-ethernet": {
+      "status": "missing-or-unverified",
+      "config": {
+        "CONFIG_NET_MEDIATEK_SOC": "unknown-or-disabled"
+      },
+      "modules": {
+        "mtk_eth_soc": "unverified"
+      },
+      "firmware": {}
+    },
+    "board-phy-en8811h": {
+      "status": "missing-firmware",
+      "config": {
+        "CONFIG_AIR_EN8811H_PHY": "m"
+      },
+      "modules": {
+        "air_en8811h": "exact-kernel-module"
+      },
+      "firmware": {
+        "airoha/EthMD32.dm.bin": false,
+        "airoha/EthMD32.DSP.bin": false
+      }
+    },
+    "board-emmc": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MMC_MTK": "m",
+        "CONFIG_MMC_BLOCK": "m"
+      },
+      "modules": {
+        "mtk_sd": "exact-kernel-module",
+        "mmc_block": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "board-pcie": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_PCIE_MEDIATEK_GEN3": "m"
+      },
+      "modules": {
+        "pcie_mediatek_gen3": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "board-usb": {
+      "status": "missing-or-unverified",
+      "config": {
+        "CONFIG_USB_XHCI_MTK": "m"
+      },
+      "modules": {
+        "xhci_mtk": "unverified"
+      },
+      "firmware": {}
+    },
+    "board-thermal": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MTK_LVTS_THERMAL": "m"
+      },
+      "modules": {
+        "lvts_thermal": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "board-fan": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_SENSORS_PWM_FAN": "m",
+        "CONFIG_PWM_MEDIATEK": "m"
+      },
+      "modules": {
+        "pwm_fan": "exact-kernel-module",
+        "pwm_mediatek": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "board-spinand": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_MTD_SPI_NAND": "m",
+        "CONFIG_SPI_MTK_SNFI": "m"
+      },
+      "modules": {
+        "spinand": "exact-kernel-module",
+        "spi_mtk_snfi": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "board-eeprom": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_EEPROM_AT24": "m"
+      },
+      "modules": {
+        "at24": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-vlan": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_VLAN_8021Q": "m"
+      },
+      "modules": {
+        "8021q": "loaded"
+      },
+      "firmware": {}
+    },
+    "net-bridge": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BRIDGE": "m"
+      },
+      "modules": {
+        "bridge": "loaded"
+      },
+      "firmware": {}
+    },
+    "net-bonding": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BONDING": "m"
+      },
+      "modules": {
+        "bonding": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-conntrack": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NF_CONNTRACK": "m",
+        "CONFIG_NF_NAT": "m"
+      },
+      "modules": {
+        "nf_conntrack": "loaded",
+        "nf_nat": "loaded"
+      },
+      "firmware": {}
+    },
+    "net-cake": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NET_SCH_CAKE": "m"
+      },
+      "modules": {
+        "sch_cake": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-fq-codel": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NET_SCH_FQ_CODEL": "m"
+      },
+      "modules": {
+        "sch_fq_codel": "loaded"
+      },
+      "firmware": {}
+    },
+    "net-ipsec": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_XFRM": "y",
+        "CONFIG_XFRM_USER": "m",
+        "CONFIG_INET_ESP": "m"
+      },
+      "modules": {
+        "xfrm_user": "loaded",
+        "esp4": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-vxlan": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_VXLAN": "m"
+      },
+      "modules": {
+        "vxlan": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-gre": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NET_IPGRE": "m"
+      },
+      "modules": {
+        "ip_gre": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "net-ipip": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NET_IPIP": "m"
+      },
+      "modules": {
+        "ipip": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "container-network": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_VETH": "m",
+        "CONFIG_NAMESPACES": "y",
+        "CONFIG_CGROUPS": "y",
+        "CONFIG_OVERLAY_FS": "m"
+      },
+      "modules": {
+        "veth": "exact-kernel-module",
+        "overlay": "loaded"
+      },
+      "firmware": {}
+    },
+    "fs-nfs": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_NFS_FS": "m",
+        "CONFIG_NFSD": "m"
+      },
+      "modules": {
+        "nfs": "exact-kernel-module",
+        "nfsd": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "fs-raid": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BLK_DEV_MD": "y"
+      },
+      "modules": {
+        "md_mod": "loaded"
+      },
+      "firmware": {}
+    },
+    "usb-storage": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_USB_STORAGE": "m"
+      },
+      "modules": {
+        "usb_storage": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "fs-ext4": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_EXT4_FS": "y"
+      },
+      "modules": {
+        "ext4": "built-in"
+      },
+      "firmware": {}
+    },
+    "fs-btrfs": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_BTRFS_FS": "m"
+      },
+      "modules": {
+        "btrfs": "exact-kernel-module"
+      },
+      "firmware": {}
+    },
+    "fs-f2fs": {
+      "status": "available-evidence",
+      "config": {
+        "CONFIG_F2FS_FS": "m"
+      },
+      "modules": {
+        "f2fs": "exact-kernel-module"
+      },
+      "firmware": {}
+    }
+  },
+  "live_samples": [
+    {
+      "monotonic": 1608.422,
+      "rx_bytes": 1346637270,
+      "tx_bytes": 9139080,
+      "physical_links": 2,
+      "links_up": 2,
+      "thermal_millidegrees": []
+    },
+    {
+      "monotonic": 1609.423,
+      "rx_bytes": 1346637270,
+      "tx_bytes": 9139080,
+      "physical_links": 2,
+      "links_up": 2,
+      "thermal_millidegrees": []
+    }
+  ],
+  "packages": {
+    "axion-actf": "0.1.15.1",
+    "axion-appstore": "0.1.15.1",
+    "axion-compat": "0.1.15.1",
+    "axion-luci-app-3ginfo-lite-observer": "0.1.15.1",
+    "axion-luci-app-acme-observer": "0.1.15.1",
+    "axion-luci-app-adblock-fast-observer": "0.1.15.1",
+    "axion-luci-app-adblock-observer": "0.1.15.1",
+    "axion-luci-app-adguardhome-observer": "0.1.15.1",
+    "axion-luci-app-airplay2-observer": "0.1.15.1",
+    "axion-luci-app-amule-observer": "0.1.15.1",
+    "axion-luci-app-aria2-observer": "0.1.15.1",
+    "axion-luci-app-arpbind-observer": "0.1.15.1",
+    "axion-luci-app-babeld-observer": "0.1.15.1",
+    "axion-luci-app-banip-observer": "0.1.15.1",
+    "axion-luci-app-bcp38-observer": "0.1.15.1",
+    "axion-luci-app-bird-babel-observer": "0.1.15.1",
+    "axion-luci-app-cd8021x-observer": "0.1.15.1",
+    "axion-luci-app-chrony-observer": "0.1.15.1",
+    "axion-luci-app-cifs-mount-observer": "0.1.15.1",
+    "axion-luci-app-cjdns-observer": "0.1.15.1",
+    "axion-luci-app-clamav-observer": "0.1.15.1",
+    "axion-luci-app-cloudflared-observer": "0.1.15.1",
+    "axion-luci-app-cpufreq-observer": "0.1.15.1",
+    "axion-luci-app-cpulimit-observer": "0.1.15.1",
+    "axion-luci-app-dawn-observer": "0.1.15.1",
+    "axion-luci-app-ddns-observer": "0.1.15.1",
+    "axion-luci-app-diskman-observer": "0.1.15.1",
+    "axion-luci-app-docker-observer": "0.1.15.1",
+    "axion-luci-app-dockerman-observer": "0.1.15.1",
+    "axion-luci-app-dump1090-observer": "0.1.15.1",
+    "axion-luci-app-email-observer": "0.1.15.1",
+    "axion-luci-app-fancontrol-observer": "0.1.15.1",
+    "axion-luci-app-firewall-observer": "0.1.15.1",
+    "axion-luci-app-fwknopd-observer": "0.1.15.1",
+    "axion-luci-app-gps-observer": "0.1.15.1",
+    "axion-luci-app-hd-idle": "0.1.15.1",
+    "axion-luci-app-https-dns-proxy-observer": "0.1.15.1",
+    "axion-luci-app-irqbalance": "0.1.15.1",
+    "axion-luci-app-keepalived-observer": "0.1.15.1",
+    "axion-luci-app-ksmbd-observer": "0.1.15.1",
+    "axion-luci-app-ledtrig-rssi-observer": "0.1.15.1",
+    "axion-luci-app-ledtrig-switch-observer": "0.1.15.1",
+    "axion-luci-app-ledtrig-usbport-observer": "0.1.15.1",
+    "axion-luci-app-libreswan-observer": "0.1.15.1",
+    "axion-luci-app-lldpd-observer": "0.1.15.1",
+    "axion-luci-app-lxc-observer": "0.1.15.1",
+    "axion-luci-app-microsocks-observer": "0.1.15.1",
+    "axion-luci-app-minidlna-observer": "0.1.15.1",
+    "axion-luci-app-modemband-observer": "0.1.15.1",
+    "axion-luci-app-mosquitto-observer": "0.1.15.1",
+    "axion-luci-app-music-remote-center-observer": "0.1.15.1",
+    "axion-luci-app-mwan3-observer": "0.1.15.1",
+    "axion-luci-app-netdata-observer": "0.1.15.1",
+    "axion-luci-app-nfs-observer": "0.1.15.1",
+    "axion-luci-app-nlbwmon-observer": "0.1.15.1",
+    "axion-luci-app-nut-observer": "0.1.15.1",
+    "axion-luci-app-ocserv-observer": "0.1.15.1",
+    "axion-luci-app-olsr-observer": "0.1.15.1",
+    "axion-luci-app-openvpn-server-observer": "0.1.15.1",
+    "axion-luci-app-p910nd-observer": "0.1.15.1",
+    "axion-luci-app-package-manager-observer": "0.1.15.1",
+    "axion-luci-app-pbr-observer": "0.1.15.1",
+    "axion-luci-app-pppoe-relay-observer": "0.1.15.1",
+    "axion-luci-app-pppoe-server-observer": "0.1.15.1",
+    "axion-luci-app-privoxy-observer": "0.1.15.1",
+    "axion-luci-app-qbittorrent-observer": "0.1.15.1",
+    "axion-luci-app-qos-legacy-observer": "0.1.15.1",
+    "axion-luci-app-qosify-observer": "0.1.15.1",
+    "axion-luci-app-radicale3-observer": "0.1.15.1",
+    "axion-luci-app-ramfree-observer": "0.1.15.1",
+    "axion-luci-app-rclone-observer": "0.1.15.1",
+    "axion-luci-app-rp-pppoe-server-observer": "0.1.15.1",
+    "axion-luci-app-samba4-observer": "0.1.15.1",
+    "axion-luci-app-ser2net-observer": "0.1.15.1",
+    "axion-luci-app-sfp-info-observer": "0.1.15.1",
+    "axion-luci-app-smartdns-observer": "0.1.15.1",
+    "axion-luci-app-sms-tool-js-observer": "0.1.15.1",
+    "axion-luci-app-snmpd-observer": "0.1.15.1",
+    "axion-luci-app-sqm-observer": "0.1.15.1",
+    "axion-luci-app-squid-observer": "0.1.15.1",
+    "axion-luci-app-sshtunnel-observer": "0.1.15.1",
+    "axion-luci-app-statistics-observer": "0.1.15.1",
+    "axion-luci-app-strongswan-swanctl-observer": "0.1.15.1",
+    "axion-luci-app-syncthing-observer": "0.1.15.1",
+    "axion-luci-app-tailscale-community-observer": "0.1.15.1",
+    "axion-luci-app-tinyproxy-observer": "0.1.15.1",
+    "axion-luci-app-tor-observer": "0.1.15.1",
+    "axion-luci-app-transmission-observer": "0.1.15.1",
+    "axion-luci-app-travelmate-observer": "0.1.15.1",
+    "axion-luci-app-unbound-observer": "0.1.15.1",
+    "axion-luci-app-upnp-observer": "0.1.15.1",
+    "axion-luci-app-usteer-observer": "0.1.15.1",
+    "axion-luci-app-ustreamer-observer": "0.1.15.1",
+    "axion-luci-app-vnstat2-observer": "0.1.15.1",
+    "axion-luci-app-vsftpd-observer": "0.1.15.1",
+    "axion-luci-app-watchcat-observer": "0.1.15.1",
+    "axion-luci-app-weechat-observer": "0.1.15.1",
+    "axion-luci-app-wifihistory-observer": "0.1.15.1",
+    "axion-luci-app-wifischedule-observer": "0.1.15.1",
+    "axion-luci-app-wol-observer": "0.1.15.1",
+    "axion-luci-app-xinetd-observer": "0.1.15.1",
+    "axion-luci-app-zerotier-observer": "0.1.15.1",
+    "axion-luci-proto-3g-observer": "0.1.15.1",
+    "axion-luci-proto-autoip-observer": "0.1.15.1",
+    "axion-luci-proto-gre-observer": "0.1.15.1",
+    "axion-luci-proto-ipip-observer": "0.1.15.1",
+    "axion-luci-proto-ipv6-observer": "0.1.15.1",
+    "axion-luci-proto-mbim-observer": "0.1.15.1",
+    "axion-luci-proto-modemmanager-observer": "0.1.15.1",
+    "axion-luci-proto-ncm-observer": "0.1.15.1",
+    "axion-luci-proto-nebula-observer": "0.1.15.1",
+    "axion-luci-proto-openconnect-observer": "0.1.15.1",
+    "axion-luci-proto-openfortivpn-observer": "0.1.15.1",
+    "axion-luci-proto-openvpn-observer": "0.1.15.1",
+    "axion-luci-proto-ppp-observer": "0.1.15.1",
+    "axion-luci-proto-qmi-observer": "0.1.15.1",
+    "axion-luci-proto-quectel-observer": "0.1.15.1",
+    "axion-luci-proto-sstp-observer": "0.1.15.1",
+    "axion-luci-proto-vpnc-observer": "0.1.15.1",
+    "axion-luci-proto-vti-observer": "0.1.15.1",
+    "axion-luci-proto-vxlan-observer": "0.1.15.1",
+    "axion-luci-proto-wireguard-observer": "0.1.15.1",
+    "axion-luci-proto-xfrm-observer": "0.1.15.1",
+    "axion-luci-proto-yggdrasil-observer": "0.1.15.1"
+  },
+  "applications": [
+    {
+      "name": "luci-app-3cat",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-3ginfo-lite",
+      "scope": "native-observer",
+      "package": "axion-luci-app-3ginfo-lite-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-serial-option": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-acl",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-acme",
+      "scope": "native-observer",
+      "package": "axion-luci-app-acme-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "certbot": false
+        },
+        "service_checks": {
+          "certbot.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "os": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-adblock",
+      "scope": "native-observer",
+      "package": "axion-luci-app-adblock-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "dnsmasq": false
+        },
+        "service_checks": {
+          "dnsmasq.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-adblock-fast",
+      "scope": "native-observer",
+      "package": "axion-luci-app-adblock-fast-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "dnsmasq": false
+        },
+        "service_checks": {
+          "dnsmasq.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-adguardhome",
+      "scope": "native-observer",
+      "package": "axion-luci-app-adguardhome-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "adguardhome": false
+        },
+        "service_checks": {
+          "AdGuardHome.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-advanced-reboot",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-airplay2",
+      "scope": "native-observer",
+      "package": "axion-luci-app-airplay2-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "shairport-sync": false,
+          "alsa-utils": false
+        },
+        "service_checks": {
+          "shairport-sync.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "audio": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-amule",
+      "scope": "native-observer",
+      "package": "axion-luci-app-amule-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "amule-daemon": false
+        },
+        "service_checks": {
+          "amule-daemon.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-antiblock",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-apinger",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-appfilter",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-aria2",
+      "scope": "native-observer",
+      "package": "axion-luci-app-aria2-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "aria2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-arpbind",
+      "scope": "native-observer",
+      "package": "axion-luci-app-arpbind-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "neighbors": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-attendedsysupgrade",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-autoreboot",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-babeld",
+      "scope": "native-observer",
+      "package": "axion-luci-app-babeld-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "babeld": false
+        },
+        "service_checks": {
+          "babeld.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-banip",
+      "scope": "native-observer",
+      "package": "axion-luci-app-banip-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nftables": true
+        },
+        "service_checks": {
+          "nftables.service": {
+            "LoadState": "loaded",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "firewall": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-bcp38",
+      "scope": "native-observer",
+      "package": "axion-luci-app-bcp38-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nftables": true
+        },
+        "service_checks": {
+          "nftables.service": {
+            "LoadState": "loaded",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "firewall": "unavailable",
+          "rules": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-bird-babel",
+      "scope": "native-observer",
+      "package": "axion-luci-app-bird-babel-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "bird2": false
+        },
+        "service_checks": {
+          "bird.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-bitsrunlogin-go",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-bmx6",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-bmx7",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cd8021x",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cd8021x-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "wpasupplicant": false,
+          "network-manager": false
+        },
+        "service_checks": {
+          "NetworkManager.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wired": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-chrony",
+      "scope": "native-observer",
+      "package": "axion-luci-app-chrony-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "chrony": true
+        },
+        "service_checks": {
+          "chrony.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "time": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cifs-mount",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cifs-mount-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-fs-cifs": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "cifs-utils": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cjdns",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cjdns-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "cjdns": false
+        },
+        "service_checks": {
+          "cjdns.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-clamav",
+      "scope": "native-observer",
+      "package": "axion-luci-app-clamav-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "clamav": false,
+          "clamav-daemon": false
+        },
+        "service_checks": {
+          "clamav-daemon.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          },
+          "clamav-freshclam.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cloudflared",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cloudflared-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "cloudflared": false
+        },
+        "service_checks": {
+          "cloudflared.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-commands",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-coovachilli",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cpufreq",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cpufreq-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "linux-cpupower": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "cpufreq": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-cpulimit",
+      "scope": "native-observer",
+      "package": "axion-luci-app-cpulimit-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "cpulimit": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "load": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-crowdsec-firewall-bouncer",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-csshnpd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-dae",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-daed",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-dawn",
+      "scope": "native-observer",
+      "package": "axion-luci-app-dawn-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-cfg80211": "available-evidence",
+        "kmod-mac80211": "available-evidence",
+        "kmod-mt7915e": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iw": false,
+          "hostapd": false
+        },
+        "service_checks": {
+          "hostapd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wifi": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ddns",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ddns-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ddclient": false
+        },
+        "service_checks": {
+          "ddclient.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ddns-go",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-diskman",
+      "scope": "native-observer",
+      "package": "axion-luci-app-diskman-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "board-emmc": "available-evidence",
+        "fs-ext4": "available-evidence",
+        "kmod-fs-exfat": "available-evidence",
+        "kmod-fs-msdos": "available-evidence",
+        "kmod-fs-ntfs3": "available-evidence",
+        "kmod-md-linear": "available-evidence",
+        "kmod-md-raid456": "available-evidence",
+        "kmod-nls-cp932": "available-evidence",
+        "kmod-nls-cp936": "available-evidence",
+        "kmod-nls-cp950": "available-evidence",
+        "kmod-nvme": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "util-linux": true,
+          "smartmontools": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-docker",
+      "scope": "native-observer",
+      "package": "axion-luci-app-docker-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "container-network": "available-evidence",
+        "net-bridge": "available-evidence",
+        "net-conntrack": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "docker.io": false
+        },
+        "service_checks": {
+          "docker.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable",
+          "load": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-dockerman",
+      "scope": "native-observer",
+      "package": "axion-luci-app-dockerman-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "container-network": "available-evidence",
+        "net-bridge": "available-evidence",
+        "net-conntrack": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "docker.io": false
+        },
+        "service_checks": {
+          "docker.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable",
+          "load": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-dufs",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-dump1090",
+      "scope": "native-observer",
+      "package": "axion-luci-app-dump1090-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "dump1090-mutability": false
+        },
+        "service_checks": {
+          "dump1090-mutability.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-email",
+      "scope": "native-observer",
+      "package": "axion-luci-app-email-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "emailrelay": false
+        },
+        "service_checks": {
+          "emailrelay.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-eoip",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-eqos",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-ifb": "available-evidence",
+        "kmod-sched-core": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-example",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-fancontrol",
+      "scope": "native-observer",
+      "package": "axion-luci-app-fancontrol-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "board-fan": "available-evidence",
+        "board-thermal": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "fancontrol": false
+        },
+        "service_checks": {
+          "r3-control@fan.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          },
+          "r3-fan-web.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "thermal": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-filebrowser",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-filebrowser-go",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-filemanager",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-firewall",
+      "scope": "native-observer",
+      "package": "axion-luci-app-firewall-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-nft-core": "available-evidence",
+        "net-conntrack": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nftables": true
+        },
+        "service_checks": {
+          "nftables.service": {
+            "LoadState": "loaded",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "firewall": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-frpc",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-frps",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-fwknopd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-fwknopd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "fwknop-server": false
+        },
+        "service_checks": {
+          "fwknop-server.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "firewall": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-gost",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-gps",
+      "scope": "native-observer",
+      "package": "axion-luci-app-gps-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "gpsd": false
+        },
+        "service_checks": {
+          "gpsd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          },
+          "gpsd.socket": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "serial": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-hd-idle",
+      "scope": "upstream-partial",
+      "package": "axion-luci-app-hd-idle",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-hnet",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-homeproxy",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-nft-tproxy": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-https-dns-proxy",
+      "scope": "native-observer",
+      "package": "axion-luci-app-https-dns-proxy-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {},
+        "service_checks": {
+          "https-dns-proxy.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ipsec-vpnd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-irqbalance",
+      "scope": "upstream-partial",
+      "package": "axion-luci-app-irqbalance",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": {
+        "native_dependency_installed": true,
+        "service_active": true,
+        "adapter_present": true,
+        "managed_dropin_present": false,
+        "live_write_test": "not performed by read-only preflight"
+      },
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-k3screenctrl",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-keepalived",
+      "scope": "native-observer",
+      "package": "axion-luci-app-keepalived-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "keepalived": false
+        },
+        "service_checks": {
+          "keepalived.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ksmbd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ksmbd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ksmbd-tools": false
+        },
+        "service_checks": {
+          "ksmbd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ledtrig-rssi",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ledtrig-rssi-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iw": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "leds": "readable",
+          "wifi": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ledtrig-switch",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ledtrig-switch-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "leds": "readable",
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ledtrig-usbport",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ledtrig-usbport-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-ledtrig-usbport": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {},
+        "service_checks": {},
+        "probe_checks": {
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-librespeed",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-libreswan",
+      "scope": "native-observer",
+      "package": "axion-luci-app-libreswan-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "libreswan": false
+        },
+        "service_checks": {
+          "ipsec.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "xfrm": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-lldpd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-lldpd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "lldpd": false
+        },
+        "service_checks": {
+          "lldpd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "lldp": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-lorawan-basicstation",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-lxc",
+      "scope": "native-observer",
+      "package": "axion-luci-app-lxc-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "lxc": false
+        },
+        "service_checks": {
+          "lxc.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "load": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-microsocks",
+      "scope": "native-observer",
+      "package": "axion-luci-app-microsocks-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "microsocks": false
+        },
+        "service_checks": {
+          "microsocks.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-minidlna",
+      "scope": "native-observer",
+      "package": "axion-luci-app-minidlna-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "minidlna": false
+        },
+        "service_checks": {
+          "minidlna.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-modemband",
+      "scope": "native-observer",
+      "package": "axion-luci-app-modemband-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-serial-option": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-mosquitto",
+      "scope": "native-observer",
+      "package": "axion-luci-app-mosquitto-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "mosquitto": false
+        },
+        "service_checks": {
+          "mosquitto.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-music-remote-center",
+      "scope": "native-observer",
+      "package": "axion-luci-app-music-remote-center-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "owntone": false,
+          "alsa-utils": false
+        },
+        "service_checks": {
+          "owntone.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "audio": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-mwan3",
+      "scope": "native-observer",
+      "package": "axion-luci-app-mwan3-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-n2n",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-natmap",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-netdata",
+      "scope": "native-observer",
+      "package": "axion-luci-app-netdata-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "netdata": false
+        },
+        "service_checks": {
+          "netdata.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "load": "readable",
+          "thermal": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-nextdns",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-nfs",
+      "scope": "native-observer",
+      "package": "axion-luci-app-nfs-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "fs-nfs": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nfs-kernel-server": false
+        },
+        "service_checks": {
+          "nfs-server.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ngrokc",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-njitclient",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-nlbwmon",
+      "scope": "native-observer",
+      "package": "axion-luci-app-nlbwmon-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "vnstat": false
+        },
+        "service_checks": {
+          "vnstat.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-nps",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-nut",
+      "scope": "native-observer",
+      "package": "axion-luci-app-nut-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nut": false
+        },
+        "service_checks": {
+          "nut-monitor.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          },
+          "nut-server.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "thermal": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ocserv",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ocserv-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ocserv": false
+        },
+        "service_checks": {
+          "ocserv.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-oled",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-olsr",
+      "scope": "native-observer",
+      "package": "axion-luci-app-olsr-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "olsrd": false
+        },
+        "service_checks": {
+          "olsrd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-olsr-services",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-olsr-viz",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-olsrd2",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-omcproxy",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-openclash",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-inet-diag": "available-evidence",
+        "kmod-nft-tproxy": "available-evidence",
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-openlist",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-openthread",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-openvpn-server",
+      "scope": "native-observer",
+      "package": "axion-luci-app-openvpn-server-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "openvpn": false
+        },
+        "service_checks": {
+          "openvpn.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-openwisp",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-oscam",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-p910nd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-p910nd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "p910nd": false
+        },
+        "service_checks": {
+          "p910nd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "printer": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-package-manager",
+      "scope": "native-observer",
+      "package": "axion-luci-app-package-manager-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "apt": true,
+          "dpkg": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "os": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-pagekitec",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-passwall",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-nf-reject": "available-evidence",
+        "kmod-nf-reject6": "available-evidence",
+        "kmod-nft-nat": "available-evidence",
+        "kmod-nft-socket": "available-evidence",
+        "kmod-nft-tproxy": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-pbr",
+      "scope": "native-observer",
+      "package": "axion-luci-app-pbr-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "routes": "readable",
+          "rules": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-pppoe-relay",
+      "scope": "native-observer",
+      "package": "axion-luci-app-pppoe-relay-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "pppoe": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-pppoe-server",
+      "scope": "native-observer",
+      "package": "axion-luci-app-pppoe-server-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "pppoe": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-privoxy",
+      "scope": "native-observer",
+      "package": "axion-luci-app-privoxy-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "privoxy": false
+        },
+        "service_checks": {
+          "privoxy.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ps3netsrv",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-qbittorrent",
+      "scope": "native-observer",
+      "package": "axion-luci-app-qbittorrent-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "qbittorrent-nox": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-qos-legacy",
+      "scope": "native-observer",
+      "package": "axion-luci-app-qos-legacy-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "qdisc": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-qosify",
+      "scope": "native-observer",
+      "package": "axion-luci-app-qosify-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "qdisc": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-radicale3",
+      "scope": "native-observer",
+      "package": "axion-luci-app-radicale3-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "radicale": false
+        },
+        "service_checks": {
+          "radicale.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ramfree",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ramfree-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "procps": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "load": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-rclone",
+      "scope": "native-observer",
+      "package": "axion-luci-app-rclone-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "rclone": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-rp-pppoe-server",
+      "scope": "native-observer",
+      "package": "axion-luci-app-rp-pppoe-server-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "pppoe": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-rtp2httpd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-rustdesk-server",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-samba4",
+      "scope": "native-observer",
+      "package": "axion-luci-app-samba4-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "net-bridge": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "samba": false
+        },
+        "service_checks": {
+          "smbd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          },
+          "nmbd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-scutclient",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ser2net",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ser2net-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ser2net": false
+        },
+        "service_checks": {
+          "ser2net.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "serial": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-sfp-info",
+      "scope": "native-observer",
+      "package": "axion-luci-app-sfp-info-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ethtool": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-shunt",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-smartdns",
+      "scope": "native-observer",
+      "package": "axion-luci-app-smartdns-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "smartdns": false
+        },
+        "service_checks": {
+          "smartdns.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-sms-tool-js",
+      "scope": "native-observer",
+      "package": "axion-luci-app-sms-tool-js-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-serial": "available-evidence",
+        "kmod-usb-serial-option": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-snmpd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-snmpd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "snmpd": false
+        },
+        "service_checks": {
+          "snmpd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-softether",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-softethervpn",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-spotifyd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-sqm",
+      "scope": "native-observer",
+      "package": "axion-luci-app-sqm-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-ifb": "available-evidence",
+        "kmod-sched-core": "available-evidence",
+        "net-cake": "available-evidence",
+        "net-fq-codel": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "qdisc": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-squid",
+      "scope": "native-observer",
+      "package": "axion-luci-app-squid-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "squid": false
+        },
+        "service_checks": {
+          "squid.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-sshtunnel",
+      "scope": "native-observer",
+      "package": "axion-luci-app-sshtunnel-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "openssh-client": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-statistics",
+      "scope": "native-observer",
+      "package": "axion-luci-app-statistics-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "collectd": false,
+          "rrdtool": false
+        },
+        "service_checks": {
+          "collectd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "load": "readable",
+          "thermal": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-strongswan-swanctl",
+      "scope": "native-observer",
+      "package": "axion-luci-app-strongswan-swanctl-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "strongswan-swanctl": false
+        },
+        "service_checks": {
+          "strongswan.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "xfrm": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-syncdial",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-macvlan": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-syncthing",
+      "scope": "native-observer",
+      "package": "axion-luci-app-syncthing-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "syncthing": false
+        },
+        "service_checks": {
+          "syncthing.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-sysuh3c",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-tailscale-community",
+      "scope": "native-observer",
+      "package": "axion-luci-app-tailscale-community-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "tailscale": false
+        },
+        "service_checks": {
+          "tailscaled.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-timewol",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-tinyproxy",
+      "scope": "native-observer",
+      "package": "axion-luci-app-tinyproxy-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "tinyproxy": false
+        },
+        "service_checks": {
+          "tinyproxy.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-tor",
+      "scope": "native-observer",
+      "package": "axion-luci-app-tor-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "tor": false
+        },
+        "service_checks": {
+          "tor.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-transmission",
+      "scope": "native-observer",
+      "package": "axion-luci-app-transmission-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "transmission-daemon": false
+        },
+        "service_checks": {
+          "transmission-daemon.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "storage": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-travelmate",
+      "scope": "native-observer",
+      "package": "axion-luci-app-travelmate-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-cfg80211": "available-evidence",
+        "kmod-mac80211": "available-evidence",
+        "kmod-mt7915e": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "network-manager": false,
+          "wpasupplicant": false
+        },
+        "service_checks": {
+          "NetworkManager.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wifi": "readable",
+          "wired": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ttyd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ua2f",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-uapi",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-udpxy",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-uhttpd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-unblockneteasemusic",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-unbound",
+      "scope": "native-observer",
+      "package": "axion-luci-app-unbound-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "unbound": false
+        },
+        "service_checks": {
+          "unbound.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "dns": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-upnp",
+      "scope": "native-observer",
+      "package": "axion-luci-app-upnp-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "miniupnpd": false
+        },
+        "service_checks": {
+          "miniupnpd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "firewall": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-usb-printer",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-usb-printer": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-usteer",
+      "scope": "native-observer",
+      "package": "axion-luci-app-usteer-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-cfg80211": "available-evidence",
+        "kmod-mac80211": "available-evidence",
+        "kmod-mt7915e": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iw": false,
+          "hostapd": false
+        },
+        "service_checks": {
+          "hostapd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wifi": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-ustreamer",
+      "scope": "native-observer",
+      "package": "axion-luci-app-ustreamer-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ustreamer": false
+        },
+        "service_checks": {
+          "ustreamer.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "video": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-v2raya",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-vlmcsd",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-vnstat2",
+      "scope": "native-observer",
+      "package": "axion-luci-app-vnstat2-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "vnstat": false,
+          "vnstati": false
+        },
+        "service_checks": {
+          "vnstat.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "traffic": "readable",
+          "vnstat": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-vsftpd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-vsftpd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "vsftpd": false
+        },
+        "service_checks": {
+          "vsftpd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-watchcat",
+      "scope": "native-observer",
+      "package": "axion-luci-app-watchcat-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iputils-ping": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-wechatpush",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-weechat",
+      "scope": "native-observer",
+      "package": "axion-luci-app-weechat-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "weechat": false
+        },
+        "service_checks": {},
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-wifihistory",
+      "scope": "native-observer",
+      "package": "axion-luci-app-wifihistory-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-cfg80211": "available-evidence",
+        "kmod-mac80211": "available-evidence",
+        "kmod-mt7915e": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iw": false,
+          "hostapd": false
+        },
+        "service_checks": {
+          "hostapd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wifi": "readable",
+          "traffic": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-wifischedule",
+      "scope": "native-observer",
+      "package": "axion-luci-app-wifischedule-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-cfg80211": "available-evidence",
+        "kmod-mac80211": "available-evidence",
+        "kmod-mt7915e": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iw": false,
+          "hostapd": false
+        },
+        "service_checks": {
+          "hostapd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "wifi": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-wol",
+      "scope": "native-observer",
+      "package": "axion-luci-app-wol-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "wakeonlan": false,
+          "ethtool": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-xfrpc",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-xinetd",
+      "scope": "native-observer",
+      "package": "axion-luci-app-xinetd-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "xinetd": false
+        },
+        "service_checks": {
+          "xinetd.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {}
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-xlnetacc",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-app-zerotier",
+      "scope": "native-observer",
+      "package": "axion-luci-app-zerotier-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "zerotier-one": false
+        },
+        "service_checks": {
+          "zerotier-one.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-3g",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-3g-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true,
+          "ppp": false
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "serial": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-autoip",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-autoip-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "avahi-autoipd": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-batman-adv",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {
+        "kmod-batman-adv": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-external",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-gre",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-gre-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "net-gre": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-hnet",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-ipip",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-ipip-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "net-ipip": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-ipv6",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-ipv6-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "ipv6": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-mbim",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-mbim-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-net-cdc-mbim": "available-evidence",
+        "kmod-usb-serial-option": "available-evidence",
+        "kmod-usb-wdm": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "libmbim-utils": true,
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-minieap",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-modemmanager",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-modemmanager-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-net-cdc-mbim": "available-evidence",
+        "kmod-usb-net-qmi-wwan": "available-evidence",
+        "kmod-usb-serial-option": "available-evidence",
+        "kmod-usb-wdm": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-ncm",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-ncm-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-nebula",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-nebula-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "nebula": false
+        },
+        "service_checks": {
+          "nebula.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-openconnect",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-openconnect-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "openconnect": false,
+          "network-manager-openconnect": false
+        },
+        "service_checks": {
+          "NetworkManager.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "wired": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-openfortivpn",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-openfortivpn-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "openfortivpn": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-openthread",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-openvpn",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-openvpn-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-tun": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "openvpn": false
+        },
+        "service_checks": {
+          "openvpn.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-ppp",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-ppp-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "ppp": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-pppossh",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-qmi",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-qmi-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-net-qmi-wwan": "available-evidence",
+        "kmod-usb-serial-option": "available-evidence",
+        "kmod-usb-wdm": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "libqmi-utils": true,
+          "modemmanager": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-quectel",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-quectel-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-usb-serial-option": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "modemmanager": true,
+          "libmbim-utils": true,
+          "libqmi-utils": true
+        },
+        "service_checks": {
+          "ModemManager.service": {
+            "LoadState": "loaded",
+            "ActiveState": "active",
+            "SubState": "running"
+          }
+        },
+        "probe_checks": {
+          "modem": "readable",
+          "usbdrivers": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-relay",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-sstp",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-sstp-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "sstp-client": false,
+          "network-manager-sstp": false
+        },
+        "service_checks": {
+          "NetworkManager.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "wired": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-unet",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-vpnc",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-vpnc-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "vpnc": false,
+          "network-manager-vpnc": false
+        },
+        "service_checks": {
+          "NetworkManager.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "wired": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-vti",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-vti-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "xfrm": "readable",
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-vxlan",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-vxlan-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "net-vxlan": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-wireguard",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-wireguard-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {
+        "kmod-wireguard": "available-evidence"
+      },
+      "drivers_ready": true,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "wireguard-tools": false
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "links": "readable",
+          "wireguard": "unavailable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-xfrm",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-xfrm-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "iproute2": true
+        },
+        "service_checks": {},
+        "probe_checks": {
+          "xfrm": "readable",
+          "links": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-proto-yggdrasil",
+      "scope": "native-observer",
+      "package": "axion-luci-proto-yggdrasil-observer",
+      "installed_version": "0.1.15.1",
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": {
+        "status": "read-only-exercised",
+        "package_checks": {
+          "yggdrasil": false
+        },
+        "service_checks": {
+          "yggdrasil.service": {
+            "LoadState": "not-found",
+            "ActiveState": "inactive",
+            "SubState": "dead"
+          }
+        },
+        "probe_checks": {
+          "links": "readable",
+          "routes": "readable"
+        }
+      },
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-theme-argon",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-theme-bootstrap",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-theme-footstrap",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    },
+    {
+      "name": "luci-theme-material",
+      "scope": "unported",
+      "package": null,
+      "installed_version": null,
+      "driver_candidates": {},
+      "drivers_ready": null,
+      "full_port_certified": false,
+      "observer_test": null,
+      "control_evidence": null,
+      "read_write_control": "requires individual functional test"
+    }
+  ],
+  "certification": "none; local read-only preflight"
+}
