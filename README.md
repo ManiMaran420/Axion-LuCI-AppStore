@@ -1,19 +1,19 @@
 # Axion OS · Compatibility dashboard
 
-[Run 52851303620](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52851303620) · ARM64 smoke passed · Runtime CVE gate: passed · Signed APT: signed
+[Run 52953310280](https://github.com/ManiMaran420/Axion-LuCI-AppStore/actions/runs/52953310280) · ARM64 smoke passed · Runtime CVE gate: passed · Signed APT: signed
 
 | LuCI source entries | Count |
 |---|---:|
-| Discovered | 349 |
-| Distinct names | 209 |
+| Discovered | 350 |
+| Distinct names | 210 |
 | Full upstream ports validated | 0 |
 | Partial upstream ports | 2 |
 | Native read-only observers | 119 |
-| Distinct names still awaiting full port validation | 209 |
+| Distinct names still awaiting full port validation | 210 |
 | Built | 121 |
 | Passed smoke suite | 121 |
 | Eligible for TEST publication after security | 121 |
-| Incompatible or unreviewed, including duplicate sources | 228 |
+| Incompatible or unreviewed, including duplicate sources | 229 |
 | Published in signed TEST | 121 |
 
 [Unique application catalogue](apps.json) · [Dependency assessment](assessment.json) · [Runtime dependency inventory](dependency-inventory.json) · [Security summary](security-summary.json) · [Individual ACTF contracts](contracts.json) · [Observer dynamic traces](trace-results.json) · [Full port work queue](migration-queue.json) · [Observer tests](observer-tests.json) · [Board recommendations](recommended.json) · [Category illustrations](categories.webp) · [Catalogue and quarantine reasons](catalog.json) · [Source pins and security-related commit candidates](discovery.json) · [Metadata changes](changes.json)
