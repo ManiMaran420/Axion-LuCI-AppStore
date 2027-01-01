@@ -1248,10 +1248,10 @@
   "scope": "native-observer",
   "surfaces": [
    "ubus_rpc",
-   "acl",
    "uci",
-   "process_execution",
-   "procd_service"
+   "acl",
+   "procd_service",
+   "hardware_access"
   ],
   "requirements": [
    "native backend and integration tests",
