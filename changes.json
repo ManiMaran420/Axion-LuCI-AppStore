@@ -3,19 +3,6 @@
     {
       "package": [
         "openwrt/luci",
-        "applications/luci-app-cjdns",
-        "luci-app-cjdns"
-      ],
-      "changed": [
-        "version",
-        "release",
-        "dependencies",
-        "license"
-      ]
-    },
-    {
-      "package": [
-        "openwrt/luci",
         "applications/luci-app-mdns-gate",
         "luci-app-mdns-gate"
       ],
